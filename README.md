@@ -145,6 +145,8 @@ Organisations can block the feature with the Group Policy value `DisableAiAssist
 
 **Full step-by-step guide: [docs/GUIDE.md](docs/GUIDE.md)** · **Examples for AI assistants, setup, policy and errors: [docs/EXAMPLES.md](docs/EXAMPLES.md)**
 
+**History of screen capture and the shift to AI agents: [docs/HISTORY.md](docs/HISTORY.md)**
+
 ## Verify the download
 
 In PowerShell, in the folder where you saved the file:
