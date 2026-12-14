@@ -204,6 +204,67 @@ If you prefer to edit the config yourself, the command is `snipwell-mcp.exe` for
 { "mcpServers": { "snipwell": { "command": "C:\\Users\\you\\AppData\\Local\\Programs\\Snipwell\\snipwell-mcp.exe" } } }
 ```
 
+
+### Claude Desktop, Claude Code and GitHub Copilot: setup by assistant
+
+Whichever way you connect, first turn on **Let AI assistants use Snipwell** in **Settings > AI assistants**. Every capture still asks you first.
+
+**Claude Desktop: install the .mcpb (easiest)**
+
+1. Download [snipwell-1.3.0.mcpb](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.0/snipwell-1.3.0.mcpb) (3.4 MB) from the [v1.3.0 release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.3.0).
+2. Double-click it, or drag it onto Claude Desktop, and click **Install**. The package contains Snipwell's connector (`snipwell-mcp.exe`, the same file the 1.3.0 installer installs), so you don't need to type a path.
+3. Restart Claude Desktop if it asks, then ask Claude to take a screenshot and approve the Snipwell prompt.
+
+You can check the download first: `Get-FileHash .\snipwell-1.3.0.mcpb -Algorithm SHA256` should give `ecdf8acdfa1c2468d991b620983d71d37954eea7951943b5b7f8a8204426eaa7`.
+
+**Claude Desktop: edit the config instead**
+
+Open **Settings > Developer > Edit Config** (`claude_desktop_config.json`), add Snipwell, then quit and restart Claude Desktop:
+
+```json
+{
+  "mcpServers": {
+    "snipwell": { "command": "C:\\Users\\you\\AppData\\Local\\Programs\\Snipwell\\snipwell-mcp.exe" }
+  }
+}
+```
+
+Replace `you` with your Windows user name. For the Microsoft Store version, use `"command": "snipwell-mcp.exe"`. Or click **Connect** next to Claude Desktop in Snipwell's settings.
+
+**Claude Code**
+
+In PowerShell, from any folder:
+
+```powershell
+claude mcp add snipwell -- "$env:LOCALAPPDATA\Programs\Snipwell\snipwell-mcp.exe"
+```
+
+For the Microsoft Store version, run `claude mcp add snipwell -- snipwell-mcp.exe`. Then run `claude mcp list` to check that `snipwell` is listed, and start Claude Code.
+
+**GitHub Copilot in VS Code**
+
+1. Install the [Snipwell extension](https://marketplace.visualstudio.com/items?itemName=krishna-venkataraman.snipwell) (`krishna-venkataraman.snipwell`). It registers Snipwell's connector as an MCP server in VS Code by itself; **MCP: List Servers** shows it. See the [picture guide](docs/INSTALL-VSCODE-EXTENSION.md).
+2. Or add Snipwell by hand in the workspace file `.vscode/mcp.json` (or your user `mcp.json`, through **MCP: Open User Configuration**):
+
+```json
+{
+  "servers": {
+    "snipwell": {
+      "type": "stdio",
+      "command": "C:\\Users\\you\\AppData\\Local\\Programs\\Snipwell\\snipwell-mcp.exe"
+    }
+  }
+}
+```
+
+3. Or install from the MCP registry: run **MCP: Browse MCP Servers** in VS Code (or search `@mcp snipwell` in the Extensions view), pick **Snipwell** (`io.github.KrishnaDistributedcomputing/snipwell`) and click **Install**. This works once Snipwell is listed in the registry.
+
+Then open Copilot Chat, switch to **Agent** mode, and make sure the Snipwell tools are ticked in the tools list. Trust the workspace and the MCP server if VS Code asks. See [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md).
+
+**MCP registry**
+
+Snipwell's registry name is `io.github.KrishnaDistributedcomputing/snipwell`. The registry entry points to the `.mcpb` package above, and [server.json](server.json) in this repository describes it.
+
 **What an assistant can do:** list displays and windows, capture a display, a window or an area, read text with on-device OCR (including where each word is, or where a phrase appears), search, list and open your captures, and make new files from them: marked-up copies with arrows, boxes, numbered steps, callouts, spotlight, magnify, blur and redaction (it can black out email addresses, card numbers and similar text it finds), crops, resized copies and JPG or PNG exports. It can also compare two captures and point out what changed, and read colours. Marked-up copies are always new files; the original is never changed. An assistant can pick a window by its app (for example *"capture my Chrome window"*), by title, or as *"the window I'm working in"*. Window captures show only that window, even when other windows are on top of it. A minimized window is captured only if the assistant asks Snipwell to restore it; Snipwell restores it without switching to it, captures it after you approve, and minimizes it again.
 
 **Snipwell only looks; it never takes control.** An assistant can't click, type, scroll or control any app through Snipwell, can't record video, can't change Snipwell's settings, and can't read files outside your captures folder.
