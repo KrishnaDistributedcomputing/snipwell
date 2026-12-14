@@ -11,20 +11,20 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 | Get | Download |
 | --- | --- |
 | **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.0.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.0.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.0.exe.sha256) |
-| **Snipwell for VS Code (preview)** | [snipwell-0.2.2.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.2.vsix) |
+| **Snipwell for VS Code (preview)** | [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.3.vsix) |
 
 All downloads are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
 
-**Guides:** [Help guide for the VS Code extension](vscode/media/help/help.md) · [Extension README](vscode/README.md) · [New developer guide](docs/NEW-DEVELOPER-GUIDE.md) · [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md) · [Publishing the VS Code extension](docs/PUBLISHING-VSCODE.md) · [User guide](docs/GUIDE.md)
+**Guides:** [Help guide for the VS Code extension](vscode/media/help/help.md) · [Extension README](vscode/README.md) · [New developer guide](docs/NEW-DEVELOPER-GUIDE.md) · [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md) · [Security best practices](docs/SECURITY-BEST-PRACTICES.md) · [Publishing the VS Code extension](docs/PUBLISHING-VSCODE.md) · [User guide](docs/GUIDE.md)
 
 ### Install the VS Code extension (preview)
 
-1. Download [snipwell-0.2.2.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.2.vsix).
+1. Download [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.3.vsix).
 2. In VS Code, open the **Extensions** view (Ctrl+Shift+X), click the **...** menu at the top of the view, and choose **Install from VSIX...**.
 3. Pick the downloaded file. Reload VS Code if it asks.
 4. Open **Snipwell** in the activity bar and follow the walkthrough. To let an assistant use Snipwell, also set up the connector as described in the [new developer guide](docs/NEW-DEVELOPER-GUIDE.md).
 
-You can check the download first: `Get-FileHash .\snipwell-0.2.2.vsix -Algorithm SHA256` should give `54aaf5005fd1b6a3f5d91487865fc079f917288292d524e90da5e662f3c72d93`.
+You can check the download first: `Get-FileHash .\snipwell-0.2.3.vsix -Algorithm SHA256` should give `7e219d3b5baa3ce9ee0b38f360867e198f0610ac1922347a637e4d4109604305`.
 
 
 ## Why teams choose Snipwell
@@ -67,6 +67,7 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 | [New developer guide](docs/NEW-DEVELOPER-GUIDE.md) | Follow a step-by-step, explained path from installing Snipwell to connecting an AI assistant and writing specs with tagged screenshots in VS Code |
 | [VS Code extension](vscode/README.md) | Use the Snipwell extension for VS Code: spec images with tags, references, the figure index and Copilot |
 | [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md) | Configure Workspace Trust, MCP server trust, tool approvals and MCP policies in VS Code and Visual Studio 2022 |
+| [Security best practices](docs/SECURITY-BEST-PRACTICES.md) | Step-by-step hardening with ready-to-copy samples: settings, team policy, consent, redaction, untrusted screen text, audit log, installer checks, incident checklist, and checklists for individuals and IT |
 | [Publishing the VS Code extension](docs/PUBLISHING-VSCODE.md) | Package and publish the VS Code extension to the Visual Studio Marketplace, update, unpublish or remove it |
 
 ## Feedback
@@ -77,6 +78,9 @@ Snipwell has no telemetry and sends nothing from your PC, so GitHub Issues is ho
 - **Want something new?** Open a feature request.
 - **Just want to say something?** Use the general feedback form.
 - **Please do not attach screenshots that contain personal information.**
+- **Report a bug or suggest a feature:** [open an issue](https://github.com/KrishnaDistributedcomputing/snipwell/issues/new/choose).
+- **VS Code extension questions and reviews:** the Q & A and Ratings & Review tabs of the [Marketplace page](https://marketplace.visualstudio.com/items?itemName=krishna-venkataraman.snipwell).
+- **In the app:** **Help > Send feedback** opens the same GitHub issue chooser.
 - Security problems: do not use a public issue. See [docs/SECURITY.md](docs/SECURITY.md).
 
 Details are in [docs/FEEDBACK.md](docs/FEEDBACK.md).
@@ -244,3 +248,7 @@ This installer is not yet code-signed. Windows SmartScreen may show "Windows pro
 ## Privacy
 
 Snipwell is offline. It has no telemetry, no account and no network connections. The only link to the internet is the LinkedIn link on the About page, which opens in your browser only when you click it. See [PRIVACY.md](PRIVACY.md).
+
+## Connect
+
+Created by [Krishna Venkataraman](https://www.linkedin.com/in/krishnavenk/), connect on LinkedIn.

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.3
+
+- New icon: the Snipwell capture frame with a sparkle, four small assistant heads, scissors and a dashed cut line. The icon is now 256 x 256 with transparent corners and stays readable at small sizes.
+- New title: "Snipwell: Snip & Share Screenshots with AI Agents". The extension ID is unchanged.
+- The Snipwell activity bar icon is now a simple outline icon, so it no longer shows as a grey square.
+- Updated all README and help screenshots to show the new icon and title.
+- Fixed the help page: its screenshots showed as plain text in the Markdown preview. They are now embedded and display normally.
+- Added links to the new [Security best practices](https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/SECURITY-BEST-PRACTICES.md) guide in the README and the help page.
+- Added Feedback and Connect sections to the README and the help page. The package now lists the public docs repository as its home page and GitHub Issues as its bug tracker.
+
 ## 0.2.2
 
 - Workspace Trust: the extension now declares limited support for untrusted workspaces. In Restricted Mode it does not offer Snipwell as an MCP server, and the spec commands that add, edit, rename, delete, insert or generate files are turned off until the workspace is trusted. Browsing, preview, hover and diagnostics keep working.

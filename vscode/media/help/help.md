@@ -236,6 +236,10 @@ These choices appear in Snipwell's own prompt when an assistant asks for a captu
 
 Only one prompt shows at a time. Other requests wait their turn.
 
+## Security best practices
+
+For a step-by-step guide with ready-to-copy settings, team policy, redaction prompts and checklists, read [Security best practices](https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/SECURITY-BEST-PRACTICES.md). VS Code settings are in [VS Code and Visual Studio security](https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/VSCODE-SECURITY.md).
+
 ## Privacy
 
 - **Local only.** Spec images and metadata stay in your workspace. Nothing is uploaded.
@@ -303,3 +307,14 @@ If the workspace is not trusted, the extension runs with limited support. It doe
 | `APP_NOT_RUNNING` | Snipwell didn't pick up a request to show a capture. Open the app and try again. |
 
 Check **Snipwell: Show assistant activity log** to see what was asked and why it was refused.
+
+## Feedback
+
+- [Report a bug or suggest a feature](https://github.com/KrishnaDistributedcomputing/snipwell/issues/new/choose) on GitHub. Please remove private details first and do not attach screenshots that contain personal information.
+- Questions and reviews: use the **Q & A** and **Ratings & Review** tabs of the [Marketplace page](https://marketplace.visualstudio.com/items?itemName=krishna-venkataraman.snipwell).
+- In the Snipwell app, **Help > Send feedback** opens the same GitHub issue chooser.
+- Security problems: do not use a public issue. See [Reporting a vulnerability](https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/SECURITY.md#15-reporting-a-vulnerability).
+
+## Connect
+
+Created by [Krishna Venkataraman](https://www.linkedin.com/in/krishnavenk/), connect on LinkedIn.

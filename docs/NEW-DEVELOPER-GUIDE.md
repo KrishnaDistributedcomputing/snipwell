@@ -2,7 +2,7 @@
 
 This guide takes a developer who has never used Snipwell from a fresh Windows PC to writing a spec with tagged screenshots in VS Code, and to letting an AI assistant take screenshots with their permission. Every step says **what to do**, **why** it matters, and **what you should see**.
 
-It covers Snipwell 1.3 and the VS Code extension 0.2.2. If you only want to use the Snipwell app yourself, the [user guide](GUIDE.md) is shorter.
+It covers Snipwell 1.3 and the VS Code extension 0.2.3. If you only want to use the Snipwell app yourself, the [user guide](GUIDE.md) is shorter.
 
 ## Contents
 
@@ -163,7 +163,7 @@ flowchart TD
 ### 4.1 VS Code with Copilot agent mode, using the extension
 
 - **Do:**
-  1. Install the Snipwell extension. Until it is on the Marketplace, download `snipwell-0.2.2.vsix` from the GitHub release and run **Extensions: Install from VSIX...** in the Command Palette (Ctrl+Shift+P).
+  1. Install the Snipwell extension. Until it is on the Marketplace, download `snipwell-0.2.3.vsix` from the GitHub release and run **Extensions: Install from VSIX...** in the Command Palette (Ctrl+Shift+P).
   2. Open a folder or workspace, and trust it if VS Code asks. In Restricted Mode the extension does not offer Snipwell as an MCP server.
   3. Run **Snipwell: Check status**.
   4. Open Copilot Chat, choose **Agent** mode, open the tools list and make sure the Snipwell tools are ticked.

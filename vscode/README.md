@@ -109,7 +109,7 @@ These use Snipwell's capture tools (see below). Tool names show what happens beh
 
 Safety: access is off by default; Snipwell asks you before every capture in its own window; a Snipwell icon shows in the notification area while an assistant is connected; every request is written to a local activity log; assistants work only inside Snipwell's captures folder and are rate limited; organisations can turn access off with Group Policy.
 
-**Restricted Mode.** If the workspace is not trusted, the extension offers limited support: it does not offer Snipwell as an MCP server, and the spec commands that add, change, rename, delete, insert or generate files are turned off until you trust the workspace. Browsing, preview, hover and diagnostics keep working. See [VS Code and Visual Studio security configuration](https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/VSCODE-SECURITY.md).
+**Restricted Mode.** If the workspace is not trusted, the extension offers limited support: it does not offer Snipwell as an MCP server, and the spec commands that add, change, rename, delete, insert or generate files are turned off until you trust the workspace. Browsing, preview, hover and diagnostics keep working. For step-by-step hardening with samples, see [Security best practices](https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/SECURITY-BEST-PRACTICES.md). See [VS Code and Visual Studio security configuration](https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/VSCODE-SECURITY.md).
 
 ## Requirements
 
@@ -159,4 +159,16 @@ Run **Snipwell: Open help** for the full guide, or open **Help > Welcome > Get s
 ## Links
 
 - [Snipwell on GitHub](https://github.com/KrishnaDistributedcomputing/snipwell) (docs, releases, feedback)
+- [Security best practices](https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/SECURITY-BEST-PRACTICES.md) (step-by-step, with samples)
 - [Report a problem or give feedback](https://github.com/KrishnaDistributedcomputing/snipwell/issues/new/choose)
+
+## Feedback
+
+- [Report a bug or suggest a feature](https://github.com/KrishnaDistributedcomputing/snipwell/issues/new/choose) on GitHub. Please remove private details first and do not attach screenshots that contain personal information.
+- Questions and reviews: use the **Q & A** and **Ratings & Review** tabs of the [Marketplace page](https://marketplace.visualstudio.com/items?itemName=krishna-venkataraman.snipwell).
+- In the Snipwell app, **Help > Send feedback** opens the same GitHub issue chooser.
+- Security problems: do not use a public issue. See [Reporting a vulnerability](https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/SECURITY.md#15-reporting-a-vulnerability).
+
+## Connect
+
+Created by [Krishna Venkataraman](https://www.linkedin.com/in/krishnavenk/), connect on LinkedIn.

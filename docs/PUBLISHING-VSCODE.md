@@ -42,13 +42,13 @@ npx vsce package --allow-missing-repository --no-dependencies --baseImagesUrl ht
 
 **Why `publisher` in `package.json` must match the publisher ID.** The Marketplace identifies an extension as `<publisher>.<name>`. Here that is `krishna-venkataraman.snipwell`. The `publisher` field must be exactly the publisher **ID** (`krishna-venkataraman`), not the display name ("Krishna Venkataraman"). If it does not match a publisher you own, the upload is rejected. The ID cannot be changed after the publisher is created.
 
-**See:** `snipwell-0.2.2.vsix` in the project folder (about 1.2 MB). Check it:
+**See:** `snipwell-0.2.3.vsix` in the project folder (about 2.2 MB). Check it:
 
 ```powershell
-Get-FileHash .\snipwell-0.2.2.vsix -Algorithm SHA256
+Get-FileHash .\snipwell-0.2.3.vsix -Algorithm SHA256
 ```
 
-The 0.2.2 package has SHA-256 `54aaf5005fd1b6a3f5d91487865fc079f917288292d524e90da5e662f3c72d93`. If you rebuild, the hash can change; record the new one.
+The 0.2.3 package has SHA-256 `7e219d3b5baa3ce9ee0b38f360867e198f0610ac1922347a637e4d4109604305`. If you rebuild, the hash can change; record the new one.
 
 **Before uploading:** push the docs to GitHub, then open one README image address in a browser, for example `https://raw.githubusercontent.com/KrishnaDistributedcomputing/snipwell/main/vscode/media/docs/01-install.png`, and check that the picture loads.
 
@@ -96,7 +96,7 @@ This step is already done. It is included so it can be repeated or checked.
 **Do:**
 
 1. On the publisher page, choose **+ New extension**, then **Visual Studio Code**.
-2. In **Upload Visual Studio Code extension**, drag `snipwell-0.2.2.vsix` into the box, or click to choose it.
+2. In **Upload Visual Studio Code extension**, drag `snipwell-0.2.3.vsix` into the box, or click to choose it.
 3. Choose **Upload**.
 4. Wait for verification. It usually takes a few minutes. Refresh the page to see the status.
 
@@ -156,7 +156,7 @@ Cursor, VSCodium and some other editors install extensions from the Open VSX Reg
 4. Publish the packaged file:
 
 ```powershell
-npx ovsx publish snipwell-0.2.2.vsix -p <token>
+npx ovsx publish snipwell-0.2.3.vsix -p <token>
 ```
 
 The same token rules apply: never put it in files or chat.
