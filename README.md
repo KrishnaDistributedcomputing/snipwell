@@ -107,7 +107,7 @@ Details are in [docs/FEEDBACK.md](docs/FEEDBACK.md).
 
 ## Download
 
-**[Download Snipwell-Setup-1.3.0.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.0/Snipwell-Setup-1.3.0.exe)** (Windows x64, TOKEN_MB MB, TOKEN_BYTES bytes). Earlier versions are on the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases): [1.1.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.1.0), and [1.0.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) under its old name, Krishna Capture.
+**[Download Snipwell-Setup-1.3.0.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.0/Snipwell-Setup-1.3.0.exe)** (Windows x64, 37 MB, 39,171,800 bytes). Earlier versions are on the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases): [1.1.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.1.0), and [1.0.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) under its old name, Krishna Capture.
 
 All releases: https://github.com/KrishnaDistributedcomputing/snipwell/releases
 
@@ -232,7 +232,7 @@ Get-FileHash .\Snipwell-Setup-1.3.0.exe -Algorithm SHA256
 The hash should be:
 
 ```
-TOKEN_SHA
+9884f62527669d77f4884c5ce54cca1316c778d11f7719b84ff9097acafc948e
 ```
 
 The same checksum is published as `Snipwell-Setup-1.3.0.exe.sha256` on the release page.

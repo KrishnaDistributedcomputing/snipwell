@@ -64,7 +64,7 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
    Get-FileHash .\Snipwell-Setup-1.3.0.exe -Algorithm SHA256
    ```
 
-   The result must be `TOKEN_SHA`. If it is different, do not run the file.
+   The result must be `9884f62527669d77f4884c5ce54cca1316c778d11f7719b84ff9097acafc948e`. If it is different, do not run the file.
 3. Double-click the installer. The installer is not code-signed yet, so Windows SmartScreen may show **Windows protected your PC**. If the checksum matched, click **More info**, then **Run anyway**.
 4. Follow the installer. It does not need administrator rights and installs to `%LOCALAPPDATA%\Programs\Snipwell`. It adds a Start menu shortcut, and offers an optional desktop shortcut.
 5. Leave **Launch Snipwell** ticked on the last page, or start it from the Start menu.
