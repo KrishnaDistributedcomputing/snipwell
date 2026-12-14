@@ -11,6 +11,14 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 - **Captures stay on your PC**, in folders you control.
 - **A SHA-256 checksum is published for every release**, so you can check your download.
 
+## What's new in 1.3.0
+
+- **A full toolkit for AI agents.** Assistants can add numbered steps, callouts, spotlight and magnify to a capture, put a box around a button just by naming its text, and save the result as a new file.
+- **Redact before sharing.** An assistant can black out email addresses, card numbers, phone numbers, keys and URLs it finds, or any text you name.
+- **Compare, search and organise.** Spot what changed between two captures; search, tag, pin, rename, export and open captures in Snipwell.
+- **You decide what assistants may do.** New switches in Settings > AI assistants. Copying to your clipboard and changing or recycling your own captures are off by default and ask every time. See [17. Use with AI assistants](#17-use-with-ai-assistants).
+- **Still only looking.** Snipwell never clicks, types or controls other apps, and stays local-only.
+
 ## What's new in 1.2.0
 
 - **Clean window captures for AI assistants.** A window is captured on its own, even when other windows cover it.
@@ -341,9 +349,19 @@ If you prefer to edit the config yourself, the command is `snipwell-mcp.exe` for
 { "mcpServers": { "snipwell": { "command": "C:\\Users\\you\\AppData\\Local\\Programs\\Snipwell\\snipwell-mcp.exe" } } }
 ```
 
-**What an assistant can do:** list displays and windows, capture a display, a window or an area, read text with on-device OCR, list and open recent captures, and add arrows, boxes, highlights, text labels and blur to a capture (saved as a new copy). An assistant can pick a window by its app (for example *"capture my Chrome window"*), by title, or as *"the window I'm working in"*. Window captures show only that window, even when other windows are on top of it. A minimized window is captured only if the assistant asks Snipwell to restore it; Snipwell restores it without switching to it, captures it after you approve, and minimizes it again. It cannot record video, change settings, or read files outside your captures folder.
+**What an assistant can do:** list displays and windows, capture a display, a window or an area, read text with on-device OCR (including where each word is, or where a phrase appears), search, list and open your captures, and make new files from them: marked-up copies with arrows, boxes, numbered steps, callouts, spotlight, magnify, blur and redaction (it can black out email addresses, card numbers and similar text it finds), crops, resized copies and JPG or PNG exports. It can also compare two captures and point out what changed, and read colours. Marked-up copies are always new files; the original is never changed. An assistant can pick a window by its app (for example *"capture my Chrome window"*), by title, or as *"the window I'm working in"*. Window captures show only that window, even when other windows are on top of it. A minimized window is captured only if the assistant asks Snipwell to restore it; Snipwell restores it without switching to it, captures it after you approve, and minimizes it again.
 
-Organisations can block the feature with the Group Policy value `DisableAiAssistants = 1` (REG_DWORD) under `HKLM\SOFTWARE\Policies\Flick` (the key in the shipped Group Policy template) or `HKLM\SOFTWARE\Policies\Snipwell`. The same values under HKCU work too.
+**Snipwell only looks; it never takes control.** An assistant can't click, type, scroll or control any app through Snipwell, can't record video, can't change Snipwell's settings, and can't read files outside your captures folder.
+
+**What assistants may do** (Settings > AI assistants):
+
+- **Make new files from captures** (on): marked-up copies, exports and comparisons, saved in your captures folder and marked as made by an assistant.
+- **Open a capture in Snipwell** (on): the assistant can ask Snipwell to show a capture in the editor or the Library.
+- **Copy to my clipboard** (off): when on, Snipwell asks you every time.
+- **Move captures an assistant made to the Recycle Bin** (off): when on, Snipwell asks you first.
+- **Rename, tag or recycle my own captures** (off): when on, Snipwell asks you every time. Nothing is ever permanently deleted; files go to the Recycle Bin.
+
+Organisations can block the feature with the Group Policy value `DisableAiAssistants = 1` (REG_DWORD) under `HKLM\SOFTWARE\Policies\Flick` (the key in the shipped Group Policy template) or `HKLM\SOFTWARE\Policies\Snipwell`. The same values under HKCU work too. From 1.3, each switch above can also be set by policy (`AllowCreate`, `AllowOpenInApp`, `AllowClipboardWrite`, `AllowDeleteOwnCaptures`, `AllowModifyUserCaptures`), and `AllowedTools` or `DisabledTools` can limit the tools assistants see.
 
 ### Try it (5 minutes)
 
