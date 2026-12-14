@@ -43,6 +43,9 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 | [Changelog](CHANGELOG.md) | See what changed in each version |
 | [Privacy](PRIVACY.md) | Read the privacy policy |
 | [History](docs/HISTORY.md) | Read the project history |
+| [New developer guide](docs/NEW-DEVELOPER-GUIDE.md) | Follow a step-by-step, explained path from installing Snipwell to connecting an AI assistant and writing specs with tagged screenshots in VS Code |
+| [VS Code extension](vscode/README.md) | Use the Snipwell extension for VS Code: spec images with tags, references, the figure index and Copilot |
+| [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md) | Configure Workspace Trust, MCP server trust, tool approvals and MCP policies in VS Code and Visual Studio 2022 |
 
 ## Feedback
 

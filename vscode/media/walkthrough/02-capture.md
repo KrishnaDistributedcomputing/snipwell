@@ -1,0 +1,13 @@
+# Capture the screen with Snipwell
+
+1. Install Snipwell 1.3 or newer from the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest) if you haven't.
+2. Press **PrintScreen** (the default key) and drag an area, or press **Space** and click a window.
+3. Snipwell saves the capture in its captures folder, usually `Pictures\Snipwell`.
+
+You can also ask an AI assistant to capture a window through Snipwell. It asks you first with a permission prompt.
+
+[Open captures folder](command:snipwell.openCapturesFolder)
+
+![The getting started walkthrough](../docs/02-walkthrough.png)
+
+*This walkthrough, step by step.*

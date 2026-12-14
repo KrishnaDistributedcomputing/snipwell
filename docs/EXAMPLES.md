@@ -359,7 +359,7 @@ Windows Registry Editor Version 5.00
 
 With Group Policy, copy `packaging/admx/Flick.admx` and its `.adml` to your PolicyDefinitions folder and enable **Block AI assistant access**. While the policy is on, every tool returns *"AI assistant access to Snipwell is turned off by your organisation's policy."* and the request is logged as `blocked_by_policy`. The user can't override it in Settings.
 
-The other Snipwell policies in the ADMX (`DisableRecording`, `ForceSaveFolder`, `ForceAuditLog`, `DisableHistory`, `MaxHistoryRetentionDays`, `DisableStartWithWindows`, `DisableNetwork`) are read from `SOFTWARE\Policies\Flick` only. See [SECURITY.md](../SECURITY.md).
+The other Snipwell policies in the ADMX (`DisableRecording`, `ForceSaveFolder`, `ForceAuditLog`, `DisableHistory`, `MaxHistoryRetentionDays`, `DisableStartWithWindows`, `DisableNetwork`) are read from `SOFTWARE\Policies\Flick` only. See [SECURITY.md](SECURITY.md).
 
 ## 5. Errors and what to do
 
