@@ -15,7 +15,7 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 
 All downloads are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
 
-**Guides:** [Help guide for the VS Code extension](vscode/media/help/help.md) · [Extension README](vscode/README.md) · [New developer guide](docs/NEW-DEVELOPER-GUIDE.md) · [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md) · [User guide](docs/GUIDE.md)
+**Guides:** [Help guide for the VS Code extension](vscode/media/help/help.md) · [Extension README](vscode/README.md) · [New developer guide](docs/NEW-DEVELOPER-GUIDE.md) · [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md) · [Publishing the VS Code extension](docs/PUBLISHING-VSCODE.md) · [User guide](docs/GUIDE.md)
 
 ### Install the VS Code extension (preview)
 
@@ -67,6 +67,7 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 | [New developer guide](docs/NEW-DEVELOPER-GUIDE.md) | Follow a step-by-step, explained path from installing Snipwell to connecting an AI assistant and writing specs with tagged screenshots in VS Code |
 | [VS Code extension](vscode/README.md) | Use the Snipwell extension for VS Code: spec images with tags, references, the figure index and Copilot |
 | [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md) | Configure Workspace Trust, MCP server trust, tool approvals and MCP policies in VS Code and Visual Studio 2022 |
+| [Publishing the VS Code extension](docs/PUBLISHING-VSCODE.md) | Package and publish the VS Code extension to the Visual Studio Marketplace, update, unpublish or remove it |
 
 ## Feedback
 
