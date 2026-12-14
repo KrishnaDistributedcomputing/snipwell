@@ -11,6 +11,13 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 - **Captures stay on your PC**, in folders you control.
 - **A SHA-256 checksum is published for every release**, so you can check your download.
 
+## What's new in 1.2.0
+
+- **Clean window captures for AI assistants.** A window is captured on its own, even when other windows cover it.
+- **"Capture my Chrome window."** Assistants can pick a window by app name, or ask for the window you're working in. Minimized windows can be restored briefly, captured and minimized again, after you approve.
+- **Connect in one click.** Settings > AI assistants has Connect and Disconnect for Claude Desktop, Cursor and VS Code, plus **Copy config** for any other local MCP client. See [17. Use with AI assistants](#17-use-with-ai-assistants).
+- **Still local-only.** No network connection, ever. Every capture still asks you first.
+
 ## What's new in 1.1.0
 
 - **Use Snipwell from your AI assistant** with a permission prompt for every capture. See [17. Use with AI assistants](#17-use-with-ai-assistants).
@@ -42,14 +49,14 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 
 ## 1. Install and verify
 
-1. Download `Snipwell-Setup-1.1.0.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.1.0/Snipwell-Setup-1.1.0.exe).
+1. Download `Snipwell-Setup-1.2.0.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.2.0/Snipwell-Setup-1.2.0.exe).
 2. **Verify it (recommended).** In PowerShell, in the folder you saved it to, run:
 
    ```powershell
-   Get-FileHash .\Snipwell-Setup-1.1.0.exe -Algorithm SHA256
+   Get-FileHash .\Snipwell-Setup-1.2.0.exe -Algorithm SHA256
    ```
 
-   The result must be `dc95d752dc9c9d86832c6c5bf844f5a7a25970b80d4834637515ae2bc0d52284`. If it is different, do not run the file.
+   The result must be `64ea75d56b4c7fd5be2528cecdddcb7f7e0fc3c65a99b1b5bc9b83b58b06fd16`. If it is different, do not run the file.
 3. Double-click the installer. The installer is not code-signed yet, so Windows SmartScreen may show **Windows protected your PC**. If the checksum matched, click **More info**, then **Run anyway**.
 4. Follow the installer. It does not need administrator rights and installs to `%LOCALAPPDATA%\Programs\Snipwell`. It adds a Start menu shortcut, and offers an optional desktop shortcut.
 5. Leave **Launch Snipwell** ticked on the last page, or start it from the Start menu.
@@ -305,10 +312,14 @@ flowchart LR
 - **Every capture asks you first.** A Snipwell prompt says which assistant wants what. Choose **Allow once**, **Allow for this session** (until the assistant disconnects), or **Deny**. Unanswered prompts are denied after 60 seconds.
 - **You can see when an assistant is connected.** A Snipwell icon appears in the notification area. Right-click it to revoke session permissions, open the activity log, or disconnect the assistant.
 - **Everything is logged on your PC.** **Settings > AI assistants > View activity log** lists every request and whether it was allowed.
-- **Offline.** The connector is a small local program (`snipwell-mcp.exe`) that the assistant starts on your PC. It opens no network port and Snipwell never uploads anything. An image goes only to the assistant that asked for it, after you approve, and that assistant's own privacy terms then apply.
+- **Offline.** The connector is a small local program (`snipwell-mcp.exe`) that the assistant starts on your PC. It opens no network port and Snipwell never uploads anything. Snipwell is local-only by design and will never add a network connection. An image goes only to the assistant that asked for it, after you approve, and that assistant's own privacy terms then apply.
 - **Only your captures folder.** Assistants can read saved captures in your Snipwell folder and nowhere else.
 
 | ![Settings > AI assistants](images/07-ai-assistants.png) | ![Consent prompt](images/08-consent-prompt.png) |
+
+![Connect buttons for Claude Desktop, Cursor and VS Code](images/10-ai-connect.png)
+
+More examples (prompts to try, tool calls with sample results, manual config, policy and error messages): [EXAMPLES.md](EXAMPLES.md).
 |---|---|
 | **Settings > AI assistants**: turn access on, choose how prompts work, and copy the setup for your assistant. | **The consent prompt**: every capture asks first. Allow once, allow for this session, or deny. |
 | ![Activity log](images/09-activity-log.png) | |
@@ -317,12 +328,12 @@ flowchart LR
 **Set it up (about a minute):**
 
 1. Open Snipwell, go to **Settings > AI assistants**, and turn on **Let AI assistants use Snipwell**.
-2. Under **Set up an assistant**, click your assistant. Snipwell copies the right settings to the clipboard and tells you where to paste them:
-   - **Claude Desktop:** Settings > Developer > Edit config, paste into `claude_desktop_config.json`, restart Claude Desktop.
-   - **Cursor:** Cursor Settings > MCP > Add new global MCP server (`%USERPROFILE%\.cursor\mcp.json`).
-   - **VS Code:** paste into `.vscode\mcp.json` (or run **MCP: Add Server**), then use Copilot Chat in Agent mode.
-   - **Claude Code:** run the copied `claude mcp add snipwell -- ...` command in a terminal.
-3. Ask your assistant to take a screenshot. Approve the Snipwell prompt.
+2. Next to **Claude Desktop**, **Cursor** or **VS Code**, click **Connect**. Snipwell adds itself to that assistant's settings file on this PC, keeps everything else in it, and saves the old file as `.bak`. Assistants that aren't installed show **Not installed**. **Disconnect** removes only Snipwell.
+3. Restart the assistant, ask it to take a screenshot, and approve the Snipwell prompt.
+
+Connecting doesn't turn on the switch in step 1, and captures only work while it's on. For any other local MCP client, including ones that run a local AI model, click **Copy config** and paste the snippet into that client's MCP settings. For Claude Code, click **Copy Claude Code command** and run it in a terminal. You can also do this from a terminal: `snipwell-mcp --connect cursor` (or `claude`, `vscode`), `--disconnect`, `--status` and `--print-config`.
+
+If Snipwell can't change a settings file (for example one that contains comments), it leaves the file alone and tells you; use **Copy config** instead. With the Microsoft Store version, open Claude Desktop or VS Code once before clicking Connect so their settings file exists.
 
 If you prefer to edit the config yourself, the command is `snipwell-mcp.exe` for the Microsoft Store version, or `%LOCALAPPDATA%\Programs\Snipwell\snipwell-mcp.exe` for the installer version. For example, Claude Desktop:
 
@@ -330,17 +341,18 @@ If you prefer to edit the config yourself, the command is `snipwell-mcp.exe` for
 { "mcpServers": { "snipwell": { "command": "C:\\Users\\you\\AppData\\Local\\Programs\\Snipwell\\snipwell-mcp.exe" } } }
 ```
 
-**What an assistant can do:** list displays and windows, capture a display, a window or an area, read text with on-device OCR, list and open recent captures, and add arrows, boxes, highlights, text labels and blur to a capture (saved as a new copy). It cannot record video, change settings, or read files outside your captures folder.
+**What an assistant can do:** list displays and windows, capture a display, a window or an area, read text with on-device OCR, list and open recent captures, and add arrows, boxes, highlights, text labels and blur to a capture (saved as a new copy). An assistant can pick a window by its app (for example *"capture my Chrome window"*), by title, or as *"the window I'm working in"*. Window captures show only that window, even when other windows are on top of it. A minimized window is captured only if the assistant asks Snipwell to restore it; Snipwell restores it without switching to it, captures it after you approve, and minimizes it again. It cannot record video, change settings, or read files outside your captures folder.
 
 Organisations can block the feature with the Group Policy value `DisableAiAssistants = 1` (REG_DWORD) under `HKLM\SOFTWARE\Policies\Flick` (the key in the shipped Group Policy template) or `HKLM\SOFTWARE\Policies\Snipwell`. The same values under HKCU work too.
 
 ### Try it (5 minutes)
 
 1. Turn on **Settings > AI assistants > Let AI assistants use Snipwell**.
-2. Set up your assistant with the matching button and restart the assistant.
+2. Click **Connect** next to your assistant and restart the assistant.
 3. Ask: *"Use Snipwell to list my windows."* No prompt appears, because listing doesn't capture anything.
-4. Ask: *"Capture my Notepad window and read the text in it."* The Snipwell prompt appears. Click **Allow once**. The assistant gets the image and text, and the capture appears in your Library.
+4. Ask: *"Capture my Notepad window and read the text in it."* (Put another window partly over Notepad first: the capture still shows only Notepad.) The Snipwell prompt appears. Click **Allow once**. The assistant gets the image and text, and the capture appears in your Library.
 5. Ask: *"Draw a red box around the first line and blur the last line."* The assistant saves an annotated copy.
 6. Ask for another capture and click **Deny**. The assistant is told you declined.
 7. Open **Settings > AI assistants > View activity log** and check that all of the above is listed.
-8. Right-click the Snipwell icon in the notification area and choose **Disconnect assistant**.
+8. Minimize Notepad and ask: *"Restore my Notepad window briefly and capture it."* Approve the prompt. Notepad flashes back, is captured, and is minimized again.
+9. Right-click the Snipwell icon in the notification area and choose **Disconnect assistant**.
