@@ -1,16 +1,46 @@
-# Krishna Capture: Screenshot & Screen Recorder
+# Snipwell: Screenshot & Screen Recorder
 
-A fast, secure, offline screen capture and screen recording app for Windows 10/11, by Krishna Venkataraman.
+**The screenshot tool your AI assistant can safely use.**
 
-Capture a region, a window or the full screen, mark it up in the built-in editor, and record the screen to MP4. It works fully offline, has no telemetry, and keeps your captures on your PC. See [PRIVACY.md](PRIVACY.md).
+AI assistants like Claude, Cursor and VS Code can capture, read and annotate your screen through Snipwell's local MCP connector. You stay in control: a consent prompt before every capture, an activity log of every request, file access sandboxed to your captures folder, and an IT off switch through Group Policy. It's 100% local, with no telemetry.
+
+Snipwell is also a complete screen capture and screen recording app for Windows 10/11, by Krishna Venkataraman: capture a region, a window or the full screen, mark it up in the built-in editor, and record the screen to MP4. (Snipwell was called Krishna Capture before version 1.1.0.) See [PRIVACY.md](PRIVACY.md).
+
+## Why teams choose Snipwell
+
+- **Consent-first AI access.** Assistant access is off until you turn it on, and every capture needs Allow once, Allow for this session, or Deny.
+- **Auditable.** Every assistant request is written to a local activity log you can read in Settings, and a tray icon shows when an assistant is connected.
+- **Locked down by design.** The connector talks over stdio only and opens no network port. Assistants can open image files only inside the Snipwell captures folder.
+- **Manageable by IT.** A Group Policy value (`DisableAiAssistants`) turns assistant access off across managed PCs.
+- **Free and private.** No account, no uploads and no telemetry. Captures stay on your PC, and every release ships with a SHA-256 checksum.
+
+## Why Snipwell?
+
+AI assistants are great at explaining errors, reviewing designs and walking you through software, but they can't see your screen. Pasting screenshots by hand is slow, cloud screen-sharing assistants send your whole screen away, and Windows' built-in snipping tool and the paid capture suites weren't built for assistants at all. Snipwell fills that gap: your assistant can ask for a screenshot of a window, an area or a display, read its text with on-device OCR and mark it up, while you approve every capture, see when an assistant is connected, and keep a log of every request. And it's still a complete capture app for you: annotation, scrolling capture, screen recording and a searchable library, free, fully offline, with no telemetry.
+
+- **Made for AI assistants.** Works with Claude Desktop, Cursor, VS Code (Copilot) and Claude Code through the open Model Context Protocol (MCP).
+- **Consent-based.** Off until you turn it on, a prompt before every capture, a visible "connected" icon, and a local activity log.
+- **100% offline, with no telemetry.** No account, no uploads, no network connections from Snipwell.
+- **Free, and everything in one app.** Capture, markup, scrolling capture, recording, OCR and a searchable library.
+- **Captures stay on your PC**, in folders you control.
+- **A SHA-256 checksum is published for every release**, so you can check your download.
+
+## What's new in 1.1.0
+
+- **Use Snipwell from your AI assistant.** Claude Desktop, Cursor, VS Code and Claude Code can capture and read your screen through Snipwell, with a permission prompt for every capture. See [Use with AI assistants](#use-with-ai-assistants).
+- **New name: Snipwell** (formerly Krishna Capture), with a new icon. On first run it copies your settings and captures from the old Krishna Capture folders into new Snipwell folders. Nothing is deleted.
+- **Blur and Pixelate now work.** They hide the real pixels under the box, on screen and in the saved copy.
+- **Clean canvas for every capture.** Annotations and undo history no longer carry over to the next capture.
+- **Text tool fixed.** Click, type in the box, and the text is saved with the image.
+- **Save copy** now includes arrows, shapes, Blur and Pixelate.
 
 ## Download
 
-**[Download KrishnaCapture-Setup-1.0.0.exe](https://github.com/KrishnaDistributedcomputing/krishna-capture/releases/download/v1.0.0/KrishnaCapture-Setup-1.0.0.exe)** (Windows x64, 80.5 MB)
+**[Download Snipwell-Setup-1.1.0.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.1.0/Snipwell-Setup-1.1.0.exe)** (Windows x64, 68 MB). Version 1.0.0 is still available on the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) under its old name, Krishna Capture.
 
-All releases: https://github.com/KrishnaDistributedcomputing/krishna-capture/releases
+All releases: https://github.com/KrishnaDistributedcomputing/snipwell/releases
 
-The installer needs no administrator rights. It installs per user to `%LOCALAPPDATA%\Programs\KrishnaCapture`, adds a Start menu shortcut and an uninstaller, and includes the .NET and Windows App SDK runtimes, so nothing else needs to be installed.
+The installer needs no administrator rights. It installs per user to `%LOCALAPPDATA%\Programs\Snipwell`, adds a Start menu shortcut and an uninstaller, and includes the .NET and Windows App SDK runtimes, so nothing else needs to be installed.
 
 ## What it looks like
 
@@ -23,17 +53,78 @@ The installer needs no administrator rights. It installs per user to `%LOCALAPPD
 | ![Settings](docs/images/05-settings.png) | ![About and Help](docs/images/06-about-help.png) |
 | **Settings**: skin, font, text size, shortcuts. | **About & Help**: searchable help and the privacy summary. |
 
-All screenshots are real captures of Krishna Capture 1.0.0. The sample "Quarterly Overview" window in the editor shots is a made-up demo window, not real data.
+The Capture, Settings, About & Help and AI assistant screenshots are from Snipwell 1.1.0 (the Recent captures thumbnails are pixelated for privacy). The three editor screenshots are from version 1.0.0, when the app was called Krishna Capture, and still show the old name and icon. The sample "Quarterly Overview" window in the editor shots is a made-up demo window, not real data.
 
 ## What it does
 
 - **Capture** a region, a window or the full screen. Optional delay, cursor, scrolling capture and "repeat last".
-- **Edit** with arrows, lines, shapes, numbered steps, highlighter, pen, text, callouts, tags and crop.
+- **Edit** with arrows, lines, shapes, numbered steps, highlighter, pen, text, callouts, tags, crop, and **Blur and Pixelate** to hide private details.
 - **Record** the screen as an H.264 MP4.
 - **Copy Text (OCR)** from anywhere on screen, using Windows OCR on your PC.
 - **Mini window**: a small always-on-top panel for capturing without the main window.
 - **Library** of all your captures with search and tags.
+- **AI assistant connector**: assistants can capture, read and annotate your screen with your permission (see below).
 - Optional offline **voice commands**, nine skins, and adjustable text size.
+
+## Use with AI assistants
+
+Snipwell is the screenshot tool your AI assistant can use. Claude Desktop, Cursor, VS Code (GitHub Copilot Chat in Agent mode) and Claude Code can ask Snipwell to capture your screen, a window or an area, read the text in it, and mark it up, so you can say things like *"screenshot the VS Code window and tell me why the build failed"* or *"capture the dashboard, box the number that dropped and blur the customer names"*.
+
+**How it works:**
+
+```mermaid
+flowchart LR
+    subgraph Agent["AI assistant (Claude Desktop, Cursor, VS Code)"]
+        LLM[Assistant] --> Client[MCP client]
+    end
+    Client <-->|"stdio, local only, no network"| MCP
+    subgraph PC["Your Windows PC"]
+        MCP["snipwell-mcp.exe (headless)"]
+        MCP --> Guard["Safety layer: off by default, IT policy check, rate limits"]
+        Guard --> Consent{"Consent prompt: allow once, allow for session, or deny"}
+        Consent -->|allowed| Core["Snipwell core: capture, OCR, annotate"]
+        Core --> Screen[(Screens and windows)]
+        Core --> Lib[(Captures folder, sandboxed)]
+        MCP --> Audit[(Local activity log)]
+        MCP --> Tray[Tray icon while connected]
+        App["Snipwell app: Settings, AI assistants"] -.->|turns on and off| Guard
+    end
+```
+
+**You stay in control:**
+
+- **Off until you turn it on** in **Settings > AI assistants**.
+- **Every capture asks you first.** A Snipwell prompt says which assistant wants what. Choose **Allow once**, **Allow for this session** (until the assistant disconnects), or **Deny**. Unanswered prompts are denied after 60 seconds.
+- **You can see when an assistant is connected.** A Snipwell icon appears in the notification area. Right-click it to revoke session permissions, open the activity log, or disconnect the assistant.
+- **Everything is logged on your PC.** **Settings > AI assistants > View activity log** lists every request and whether it was allowed.
+- **Offline.** The connector is a small local program (`snipwell-mcp.exe`) that the assistant starts on your PC. It opens no network port and Snipwell never uploads anything. An image goes only to the assistant that asked for it, after you approve, and that assistant's own privacy terms then apply.
+- **Only your captures folder.** Assistants can read saved captures in your Snipwell folder and nowhere else.
+
+| ![Settings > AI assistants](docs/images/07-ai-assistants.png) | ![Consent prompt](docs/images/08-consent-prompt.png) |
+|---|---|
+| **Settings > AI assistants**: turn access on, choose how prompts work, and copy the setup for your assistant. | **The consent prompt**: every capture asks first. Allow once, allow for this session, or deny. |
+| ![Activity log](docs/images/09-activity-log.png) | |
+| **Activity log**: every request, and whether it was allowed, denied or refused. | |
+
+**Set it up (about a minute):**
+
+1. Open Snipwell, go to **Settings > AI assistants**, and turn on **Let AI assistants use Snipwell**.
+2. Under **Set up an assistant**, click your assistant. Snipwell copies the right settings to the clipboard and tells you where to paste them:
+   - **Claude Desktop:** Settings > Developer > Edit config, paste into `claude_desktop_config.json`, restart Claude Desktop.
+   - **Cursor:** Cursor Settings > MCP > Add new global MCP server (`%USERPROFILE%\.cursor\mcp.json`).
+   - **VS Code:** paste into `.vscode\mcp.json` (or run **MCP: Add Server**), then use Copilot Chat in Agent mode.
+   - **Claude Code:** run the copied `claude mcp add snipwell -- ...` command in a terminal.
+3. Ask your assistant to take a screenshot. Approve the Snipwell prompt.
+
+If you prefer to edit the config yourself, the command is `snipwell-mcp.exe` for the Microsoft Store version, or `%LOCALAPPDATA%\Programs\Snipwell\snipwell-mcp.exe` for the installer version. For example, Claude Desktop:
+
+```json
+{ "mcpServers": { "snipwell": { "command": "C:\\Users\\you\\AppData\\Local\\Programs\\Snipwell\\snipwell-mcp.exe" } } }
+```
+
+**What an assistant can do:** list displays and windows, capture a display, a window or an area, read text with on-device OCR, list and open recent captures, and add arrows, boxes, highlights, text labels and blur to a capture (saved as a new copy). It cannot record video, change settings, or read files outside your captures folder.
+
+Organisations can block the feature with the Group Policy value `DisableAiAssistants = 1` (REG_DWORD) under `HKLM\SOFTWARE\Policies\Flick` (the key in the shipped Group Policy template) or `HKLM\SOFTWARE\Policies\Snipwell`. The same values under HKCU work too.
 
 ## Quick start
 
@@ -48,16 +139,16 @@ All screenshots are real captures of Krishna Capture 1.0.0. The sample "Quarterl
 In PowerShell, in the folder where you saved the file:
 
 ```powershell
-Get-FileHash .\KrishnaCapture-Setup-1.0.0.exe -Algorithm SHA256
+Get-FileHash .\Snipwell-Setup-1.1.0.exe -Algorithm SHA256
 ```
 
 The hash should be:
 
 ```
-97d6b66c30b0d4ff3ca199ed03ab7181d473b4edd0b99201b8f9e7ee484e3bbe
+dc95d752dc9c9d86832c6c5bf844f5a7a25970b80d4834637515ae2bc0d52284
 ```
 
-The same checksum is published as `KrishnaCapture-Setup-1.0.0.exe.sha256` on the release page.
+The same checksum is published as `Snipwell-Setup-1.1.0.exe.sha256` on the release page.
 
 ## A note about SmartScreen
 
@@ -65,4 +156,4 @@ This installer is not yet code-signed. Windows SmartScreen may show "Windows pro
 
 ## Privacy
 
-Krishna Capture is offline. It has no telemetry, no account and no network connections. The only link to the internet is the LinkedIn link on the About page, which opens in your browser only when you click it. See [PRIVACY.md](PRIVACY.md).
+Snipwell is offline. It has no telemetry, no account and no network connections. The only link to the internet is the LinkedIn link on the About page, which opens in your browser only when you click it. See [PRIVACY.md](PRIVACY.md).

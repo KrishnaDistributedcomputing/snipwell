@@ -1,8 +1,24 @@
-# Krishna Capture: User Guide
+# Snipwell: User Guide
 
-Krishna Capture is a screenshot and screen recorder for Windows 10/11. This guide walks through install, capturing, editing, recording, shortcuts, settings and uninstall.
+## Why Snipwell?
 
-Screenshots are real captures of Krishna Capture 1.0.0. Areas that are not pictured (the region overlay, the mini window, recording and the Library) are described in text only.
+AI assistants are great at explaining errors, reviewing designs and walking you through software, but they can't see your screen. Pasting screenshots by hand is slow, cloud screen-sharing assistants send your whole screen away, and Windows' built-in snipping tool and the paid capture suites weren't built for assistants at all. Snipwell fills that gap: your assistant can ask for a screenshot of a window, an area or a display, read its text with on-device OCR and mark it up, while you approve every capture, see when an assistant is connected, and keep a log of every request. And it's still a complete capture app for you: annotation, scrolling capture, screen recording and a searchable library, free, fully offline, with no telemetry.
+
+- **Made for AI assistants.** Works with Claude Desktop, Cursor, VS Code (Copilot) and Claude Code through the open Model Context Protocol (MCP).
+- **Consent-based.** Off until you turn it on, a prompt before every capture, a visible "connected" icon, and a local activity log.
+- **100% offline, with no telemetry.** No account, no uploads, no network connections from Snipwell.
+- **Free, and everything in one app.** Capture, markup, scrolling capture, recording, OCR and a searchable library.
+- **Captures stay on your PC**, in folders you control.
+- **A SHA-256 checksum is published for every release**, so you can check your download.
+
+## What's new in 1.1.0
+
+- **Use Snipwell from your AI assistant** with a permission prompt for every capture. See [17. Use with AI assistants](#17-use-with-ai-assistants).
+- **New name and icon.** Krishna Capture is now Snipwell. See [Moving from Krishna Capture](#15-moving-from-krishna-capture).
+- **Blur and Pixelate work.** They hide the real pixels under the box, on screen and in the saved copy. See [Hide private details](#hide-private-details-blur-and-pixelate).
+- **Clean canvas.** Each new capture opens with no old annotations and an empty undo history.
+- **Text tool fixed.** Click, type in the box, and the text is saved with the image. See [Add text](#add-text).
+- **Save copy** now includes arrows, shapes, Blur and Pixelate.
 
 ## Contents
 
@@ -20,20 +36,23 @@ Screenshots are real captures of Krishna Capture 1.0.0. Areas that are not pictu
 12. [Where your files are saved](#12-where-your-files-are-saved)
 13. [Uninstall](#13-uninstall)
 14. [Privacy](#14-privacy)
+15. [Moving from Krishna Capture](#15-moving-from-krishna-capture)
+16. [Hands-on practice (10 minutes)](#16-hands-on-practice-10-minutes)
+17. [Use with AI assistants](#17-use-with-ai-assistants)
 
 ## 1. Install and verify
 
-1. Download `KrishnaCapture-Setup-1.0.0.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/krishna-capture/releases/download/v1.0.0/KrishnaCapture-Setup-1.0.0.exe).
+1. Download `Snipwell-Setup-1.1.0.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.1.0/Snipwell-Setup-1.1.0.exe).
 2. **Verify it (recommended).** In PowerShell, in the folder you saved it to, run:
 
    ```powershell
-   Get-FileHash .\KrishnaCapture-Setup-1.0.0.exe -Algorithm SHA256
+   Get-FileHash .\Snipwell-Setup-1.1.0.exe -Algorithm SHA256
    ```
 
-   The result must be `97d6b66c30b0d4ff3ca199ed03ab7181d473b4edd0b99201b8f9e7ee484e3bbe`. If it is different, do not run the file.
+   The result must be `dc95d752dc9c9d86832c6c5bf844f5a7a25970b80d4834637515ae2bc0d52284`. If it is different, do not run the file.
 3. Double-click the installer. The installer is not code-signed yet, so Windows SmartScreen may show **Windows protected your PC**. If the checksum matched, click **More info**, then **Run anyway**.
-4. Follow the installer. It does not need administrator rights and installs to `%LOCALAPPDATA%\Programs\KrishnaCapture`. It adds a Start menu shortcut, and offers an optional desktop shortcut.
-5. Leave **Launch Krishna Capture** ticked on the last page, or start it from the Start menu.
+4. Follow the installer. It does not need administrator rights and installs to `%LOCALAPPDATA%\Programs\Snipwell`. It adds a Start menu shortcut, and offers an optional desktop shortcut.
+5. Leave **Launch Snipwell** ticked on the last page, or start it from the Start menu.
 
 If your computer is managed by an organisation, its security policy may block unsigned apps. In that case ask your IT team; do not turn security features off.
 
@@ -49,9 +68,9 @@ The main window has an icon bar on the left:
 - **Settings**: shortcuts, appearance, mini window and voice.
 - **About & Help** (the ? at the bottom, or F1): help topics, your shortcuts and troubleshooting.
 
-On first launch a short welcome tip appears. Closing the window keeps Krishna Capture running in the notification area so your hotkeys keep working.
+On first launch a short welcome tip appears. Closing the window keeps Snipwell running in the notification area so your hotkeys keep working.
 
-The **HOTKEY** line shows the key that is really in use. The default Capture key is PrintScreen. If another app already owns a key, Krishna Capture picks a free one and tells you once. (In the screenshot above, another app held PrintScreen, so it shows Ctrl+Shift+PrintScreen.)
+The **HOTKEY** line shows the key that is really in use. The default Capture key is PrintScreen. If another app already owns a key, Snipwell picks a free one and tells you once. (In the screenshot above, another app held PrintScreen, so it shows Ctrl+Shift+PrintScreen.)
 
 ## 3. Take a screenshot
 
@@ -76,7 +95,7 @@ The **HOTKEY** line shows the key that is really in use. The default Capture key
 Other buttons on the Capture page:
 
 - **Repeat last**: captures the same rectangle again.
-- **Scrolling capture**: select a region; Krishna Capture scrolls it and stitches the pages into one tall image. You can also scroll by hand while it samples.
+- **Scrolling capture**: select a region; Snipwell scrolls it and stitches the pages into one tall image. You can also scroll by hand while it samples.
 - **Copy Text**: see [Copy Text (OCR)](#8-copy-text-ocr-colour-picker-and-screen-draw).
 - **Record**: starts a video recording.
 - **Mini window**: opens the small always-on-top panel.
@@ -99,12 +118,34 @@ The Editor opens your capture fitted to the window and centred. It refits when y
 
 - **Arrow, Line, Rectangle, Ellipse, Pen, Highlight**: drag on the image.
 - **Step**: click the image to place the next numbered stamp (1, 2, 3...).
-- **Text and Tag**: click the image to place them, then type.
+- **Text and Tag**: click the image to place them, then type (see [Add text](#add-text)).
 - **Callout**: a note box with a pointer.
+- **Blur and Pixelate**: drag a box over what to hide (see [Hide private details](#hide-private-details-blur-and-pixelate)).
 - **Crop**: drag the area to keep.
 - **Select**: click an item to move it, change it or delete it.
 
 ![Editor annotations](images/03-editor-annotations.png)
+
+### Hide private details (Blur and Pixelate)
+
+Use these to hide an email, a card number, a password or a face before you share a capture.
+
+1. Take a capture so it opens in the Editor.
+2. Click **Blur** or **Pixelate** on the toolbar.
+3. Drag a box over the text or area to hide, and let go. The area is blurred or turned into large blocks straight away.
+4. Repeat for every item you want to hide. Click **Undo** (Ctrl+Z) to remove the last one.
+5. Click **Save copy**. The saved PNG contains the blurred or pixelated pixels, so the hidden text cannot be recovered from it.
+
+Tips: Pixelate is the strongest choice for short text such as card numbers and passwords. Draw the box a little larger than the text. Open the saved copy once and check that nothing readable is left. The original capture file is never changed, so keep it private or delete it.
+
+### Add text
+
+1. Click **Text** in the **...** menu.
+2. Click on the image where the text should start. A text box appears with its text selected.
+3. Type your text. It shows on the image as you type.
+4. Click an empty part of the image (or press Esc) to finish. Double-click the text at any time to edit it again.
+5. Use the options row to change the font, size, bold, italic and colour. Drag the text to move it. Select it and click **Delete** to remove it.
+6. Click **Save copy**. The text is saved with the image.
 
 **Tool options.** The slim row under the toolbar shows only what the current tool needs: arrow style (straight or double), colour, stroke width, font, size, bold and italic. When an annotation is selected you can also edit its text or delete it.
 
@@ -114,9 +155,9 @@ The Editor opens your capture fitted to the window and centred. It refits when y
 
 ## 5. Copy, save and export
 
-- Captures are saved automatically to `Pictures\Krishna Capture` when they are taken.
+- Captures are saved automatically to `Pictures\Snipwell` when they are taken. Each new capture opens in the Editor with a clean canvas: annotations and undo history from the previous capture are cleared.
 - **Copy to clipboard** on the Capture page copies each new capture.
-- **Save copy** writes the annotated image as a new PNG next to the original, named like `Krishna Capture 13 Dec 2026 3.14 PM_annotated.png`. The original is not changed.
+- **Save copy** writes the annotated image as a new PNG next to the original, named like `Snipwell 13 Dec 2026 3.14 PM_annotated.png`. It includes your text, arrows, shapes, Blur and Pixelate. The original is not changed.
 - **Copy path** copies the file's path. **Open folder** shows it in File Explorer.
 - **Save project** (in the **...** menu) writes an editable `.kcap` file (the image plus the annotation list) so you can keep editing later.
 
@@ -176,7 +217,7 @@ The Library shows every capture, newest first. Search matches names, tags and fo
 | Overlay: lock square / 16:9 / 4:3 | Hold Shift / Ctrl / Ctrl+Shift while dragging |
 | Overlay: magnifier | M |
 
-If another app already owns a key, Krishna Capture picks a free one and tells you once. Your live keys always show on the Capture page, in the mini window and in Help.
+If another app already owns a key, Snipwell picks a free one and tells you once. Your live keys always show on the Capture page, in the mini window and in Help.
 
 ## 11. Settings
 
@@ -193,15 +234,113 @@ Help is in the app too: press **F1** or click the **?** at the bottom of the ico
 
 ## 12. Where your files are saved
 
-- **Captures**: `Pictures\Krishna Capture`. Names are built from the source app, the window title and the date, for example `Notepad - 13 Dec 2026 8.28 AM.png`. When the app or title is unknown it is left out, for example `Krishna Capture 13 Dec 2026 8.28 AM.png`.
+- **Captures**: `Pictures\Snipwell`. Names are built from the source app, the window title and the date, for example `Notepad - 13 Dec 2026 8.28 AM.png`. When the app or title is unknown it is left out, for example `Snipwell 13 Dec 2026 8.28 AM.png`.
 - **Tags**: each capture has a small `.kcap.json` file next to it that stores its tags.
-- **Settings**: `%APPDATA%\Krishna Capture`.
-- **Logs**: `%LOCALAPPDATA%\Krishna Capture\logs`. They hold technical messages only and are never sent anywhere.
+- **Settings**: `%APPDATA%\Snipwell`.
+- **Logs**: `%LOCALAPPDATA%\Snipwell\logs`. They hold technical messages only and are never sent anywhere.
 
 ## 13. Uninstall
 
-Open **Settings > Apps > Installed apps**, find **Krishna Capture**, and choose **Uninstall**. Uninstalling removes the program files. Your captures stay in your Pictures folder until you delete them.
+Open **Settings > Apps > Installed apps**, find **Snipwell**, and choose **Uninstall**. Uninstalling removes the program files. Your captures stay in your Pictures folder until you delete them.
 
 ## 14. Privacy
 
-Krishna Capture is offline. It has no telemetry, analytics, crash upload, account or advertising, and makes no network connections. The only link to the internet is the LinkedIn link on the About page, which opens in your browser only when you click it. See [PRIVACY.md](../PRIVACY.md).
+Snipwell is offline. It has no telemetry, analytics, crash upload, account or advertising, and makes no network connections. The only link to the internet is the LinkedIn link on the About page, which opens in your browser only when you click it. See [PRIVACY.md](../PRIVACY.md).
+
+## 15. Moving from Krishna Capture
+
+Snipwell is the new name of Krishna Capture (version 1.0.0). To upgrade:
+
+1. Run the new installer. It upgrades an old Krishna Capture install in place, replaces its Start menu and desktop shortcuts, and keeps your "Start with Windows" choice.
+2. Start Snipwell. On first run it copies your settings from `%APPDATA%\Krishna Capture`, your logs and history from `%LOCALAPPDATA%\Krishna Capture`, and your captures from `Pictures\Krishna Capture` into new `Snipwell` folders.
+3. Nothing is deleted. The old folders stay where they are. Once you have checked that your captures are in `Pictures\Snipwell`, you can delete the old folder yourself.
+
+If you chose your own capture folder in Settings, Snipwell keeps using it. Version 1.0.0 stays available on the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) if you ever need it.
+
+## 16. Hands-on practice (10 minutes)
+
+Work through this once to learn every main feature. You only need a window with some text on it (a Notepad window with made-up text is perfect).
+
+1. **Capture a region.** Press your Capture hotkey. Drag over the Notepad text and let go. The capture opens in the Editor.
+2. **Add an arrow.** Click **Arrow**, then drag from empty space toward a word.
+3. **Highlight.** Click **Highlight** and drag across a line of text.
+4. **Add text.** Click **Text** (in the **...** menu), click an empty spot, type "Look here", and click away to finish.
+5. **Number a step.** Click **Step** and click the image twice to place 1 and 2.
+6. **Hide something.** Type a made-up number such as 1234 5678 in Notepad and capture again. Click **Pixelate** and drag over the number. Try **Blur** on a second line. Check that neither can be read.
+7. **Undo and redo.** Press Ctrl+Z to remove the last mark and Ctrl+Y to bring it back.
+8. **Save.** Click **Save copy**, then **Open folder**. Open the `_annotated.png` file and check your marks and the hidden text.
+9. **Start a new capture.** Take another capture. It opens with a clean canvas, with none of the earlier marks.
+10. **Record.** Click **Video**, then **Record** (or press Shift+F9), drag a region, wait a few seconds, then press Shift+F10 to stop. Find the MP4 in `Pictures\Snipwell`.
+11. **Copy Text (OCR).** Press Ctrl+Shift+T and drag across some words. Paste into Notepad to see the text.
+12. **Find it again.** Open the **Library**, search for a word from the file name, and double-click a thumbnail to reopen it.
+
+## 17. Use with AI assistants
+
+Snipwell is the screenshot tool your AI assistant can use. Claude Desktop, Cursor, VS Code (GitHub Copilot Chat in Agent mode) and Claude Code can ask Snipwell to capture your screen, a window or an area, read the text in it, and mark it up, so you can say things like *"screenshot the VS Code window and tell me why the build failed"* or *"capture the dashboard, box the number that dropped and blur the customer names"*.
+
+**How it works:**
+
+```mermaid
+flowchart LR
+    subgraph Agent["AI assistant (Claude Desktop, Cursor, VS Code)"]
+        LLM[Assistant] --> Client[MCP client]
+    end
+    Client <-->|"stdio, local only, no network"| MCP
+    subgraph PC["Your Windows PC"]
+        MCP["snipwell-mcp.exe (headless)"]
+        MCP --> Guard["Safety layer: off by default, IT policy check, rate limits"]
+        Guard --> Consent{"Consent prompt: allow once, allow for session, or deny"}
+        Consent -->|allowed| Core["Snipwell core: capture, OCR, annotate"]
+        Core --> Screen[(Screens and windows)]
+        Core --> Lib[(Captures folder, sandboxed)]
+        MCP --> Audit[(Local activity log)]
+        MCP --> Tray[Tray icon while connected]
+        App["Snipwell app: Settings, AI assistants"] -.->|turns on and off| Guard
+    end
+```
+
+**You stay in control:**
+
+- **Off until you turn it on** in **Settings > AI assistants**.
+- **Every capture asks you first.** A Snipwell prompt says which assistant wants what. Choose **Allow once**, **Allow for this session** (until the assistant disconnects), or **Deny**. Unanswered prompts are denied after 60 seconds.
+- **You can see when an assistant is connected.** A Snipwell icon appears in the notification area. Right-click it to revoke session permissions, open the activity log, or disconnect the assistant.
+- **Everything is logged on your PC.** **Settings > AI assistants > View activity log** lists every request and whether it was allowed.
+- **Offline.** The connector is a small local program (`snipwell-mcp.exe`) that the assistant starts on your PC. It opens no network port and Snipwell never uploads anything. An image goes only to the assistant that asked for it, after you approve, and that assistant's own privacy terms then apply.
+- **Only your captures folder.** Assistants can read saved captures in your Snipwell folder and nowhere else.
+
+| ![Settings > AI assistants](images/07-ai-assistants.png) | ![Consent prompt](images/08-consent-prompt.png) |
+|---|---|
+| **Settings > AI assistants**: turn access on, choose how prompts work, and copy the setup for your assistant. | **The consent prompt**: every capture asks first. Allow once, allow for this session, or deny. |
+| ![Activity log](images/09-activity-log.png) | |
+| **Activity log**: every request, and whether it was allowed, denied or refused. | |
+
+**Set it up (about a minute):**
+
+1. Open Snipwell, go to **Settings > AI assistants**, and turn on **Let AI assistants use Snipwell**.
+2. Under **Set up an assistant**, click your assistant. Snipwell copies the right settings to the clipboard and tells you where to paste them:
+   - **Claude Desktop:** Settings > Developer > Edit config, paste into `claude_desktop_config.json`, restart Claude Desktop.
+   - **Cursor:** Cursor Settings > MCP > Add new global MCP server (`%USERPROFILE%\.cursor\mcp.json`).
+   - **VS Code:** paste into `.vscode\mcp.json` (or run **MCP: Add Server**), then use Copilot Chat in Agent mode.
+   - **Claude Code:** run the copied `claude mcp add snipwell -- ...` command in a terminal.
+3. Ask your assistant to take a screenshot. Approve the Snipwell prompt.
+
+If you prefer to edit the config yourself, the command is `snipwell-mcp.exe` for the Microsoft Store version, or `%LOCALAPPDATA%\Programs\Snipwell\snipwell-mcp.exe` for the installer version. For example, Claude Desktop:
+
+```json
+{ "mcpServers": { "snipwell": { "command": "C:\\Users\\you\\AppData\\Local\\Programs\\Snipwell\\snipwell-mcp.exe" } } }
+```
+
+**What an assistant can do:** list displays and windows, capture a display, a window or an area, read text with on-device OCR, list and open recent captures, and add arrows, boxes, highlights, text labels and blur to a capture (saved as a new copy). It cannot record video, change settings, or read files outside your captures folder.
+
+Organisations can block the feature with the Group Policy value `DisableAiAssistants = 1` (REG_DWORD) under `HKLM\SOFTWARE\Policies\Flick` (the key in the shipped Group Policy template) or `HKLM\SOFTWARE\Policies\Snipwell`. The same values under HKCU work too.
+
+### Try it (5 minutes)
+
+1. Turn on **Settings > AI assistants > Let AI assistants use Snipwell**.
+2. Set up your assistant with the matching button and restart the assistant.
+3. Ask: *"Use Snipwell to list my windows."* No prompt appears, because listing doesn't capture anything.
+4. Ask: *"Capture my Notepad window and read the text in it."* The Snipwell prompt appears. Click **Allow once**. The assistant gets the image and text, and the capture appears in your Library.
+5. Ask: *"Draw a red box around the first line and blur the last line."* The assistant saves an annotated copy.
+6. Ask for another capture and click **Deny**. The assistant is told you declined.
+7. Open **Settings > AI assistants > View activity log** and check that all of the above is listed.
+8. Right-click the Snipwell icon in the notification area and choose **Disconnect assistant**.
