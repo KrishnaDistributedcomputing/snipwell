@@ -6,6 +6,27 @@ AI assistants like Claude, Cursor and VS Code can capture, read and annotate you
 
 Snipwell is also a complete screen capture and screen recording app for Windows 10/11, by Krishna Venkataraman: capture a region, a window or the full screen, mark it up in the built-in editor, and record the screen to MP4. (Snipwell was called Krishna Capture before version 1.1.0.) See [PRIVACY.md](PRIVACY.md).
 
+## Download & set up
+
+| Get | Download |
+| --- | --- |
+| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.0.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.0.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.0.exe.sha256) |
+| **Snipwell for VS Code (preview)** | [snipwell-0.2.2.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.2.vsix) |
+
+All downloads are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
+
+**Guides:** [Help guide for the VS Code extension](vscode/media/help/help.md) · [Extension README](vscode/README.md) · [New developer guide](docs/NEW-DEVELOPER-GUIDE.md) · [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md) · [User guide](docs/GUIDE.md)
+
+### Install the VS Code extension (preview)
+
+1. Download [snipwell-0.2.2.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.2.vsix).
+2. In VS Code, open the **Extensions** view (Ctrl+Shift+X), click the **...** menu at the top of the view, and choose **Install from VSIX...**.
+3. Pick the downloaded file. Reload VS Code if it asks.
+4. Open **Snipwell** in the activity bar and follow the walkthrough. To let an assistant use Snipwell, also set up the connector as described in the [new developer guide](docs/NEW-DEVELOPER-GUIDE.md).
+
+You can check the download first: `Get-FileHash .\snipwell-0.2.2.vsix -Algorithm SHA256` should give `54aaf5005fd1b6a3f5d91487865fc079f917288292d524e90da5e662f3c72d93`.
+
+
 ## Why teams choose Snipwell
 
 - **Consent-first AI access.** Assistant access is off until you turn it on, and every capture needs Allow once, Allow for this session, or Deny.
