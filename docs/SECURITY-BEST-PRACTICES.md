@@ -489,7 +489,7 @@ $actual   = (Get-FileHash .\Snipwell-Setup-1.3.0.exe -Algorithm SHA256).Hash
 if ($actual -eq $expected) { 'MATCH: safe to run' } else { 'MISMATCH: do not run this file' }
 ```
 
-The published SHA-256 for 1.3.0 is `9884f62527669d77f4884c5ce54cca1316c778d11f7719b84ff9097acafc948e`, also on the release page. Do the same for the VS Code extension package if you install it from a file (`Get-FileHash .\snipwell-<version>.vsix -Algorithm SHA256` against the value in the release notes), or install it from the Marketplace. If Windows SmartScreen warns about the installer and the checksum matched, choose **More info**, then **Run anyway**. On a managed PC, ask IT instead of turning security features off.
+The published SHA-256 for 1.3.0 is `9884f62527669d77f4884c5ce54cca1316c778d11f7719b84ff9097acafc948e`, also on the release page. Do the same for the VS Code extension package if you install it from a file (`Get-FileHash .\snipwell-<version>.vsix -Algorithm SHA256` against the value in the release notes), or install it from the Marketplace (see the [picture guide to installing the VS Code extension](INSTALL-VSCODE-EXTENSION.md)). If Windows SmartScreen warns about the installer and the checksum matched, choose **More info**, then **Run anyway**. On a managed PC, ask IT instead of turning security features off.
 
 ### Step 18. If something looks wrong
 
@@ -562,6 +562,7 @@ flowchart TD
 - [Troubleshooting](TROUBLESHOOTING.md)
 - [Tools reference](TOOLS-REFERENCE.md)
 - [New developer guide](NEW-DEVELOPER-GUIDE.md)
+- [Install the VS Code extension: picture guide](INSTALL-VSCODE-EXTENSION.md)
 
 ## Connect
 

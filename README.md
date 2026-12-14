@@ -15,9 +15,11 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 
 All downloads are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
 
-**Guides:** [Help guide for the VS Code extension](vscode/media/help/help.md) · [Extension README](vscode/README.md) · [New developer guide](docs/NEW-DEVELOPER-GUIDE.md) · [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md) · [Security best practices](docs/SECURITY-BEST-PRACTICES.md) · [Publishing the VS Code extension](docs/PUBLISHING-VSCODE.md) · [User guide](docs/GUIDE.md)
+**Guides:** [Help guide for the VS Code extension](vscode/media/help/help.md) · [Extension README](vscode/README.md) · [New developer guide](docs/NEW-DEVELOPER-GUIDE.md) · [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md) · [Security best practices](docs/SECURITY-BEST-PRACTICES.md) · [Publishing the VS Code extension](docs/PUBLISHING-VSCODE.md) · [Install the VS Code extension: picture guide](docs/INSTALL-VSCODE-EXTENSION.md) · [User guide](docs/GUIDE.md)
 
 ### Install the VS Code extension (preview)
+
+**Picture guide, step by step: [Install the VS Code extension](docs/INSTALL-VSCODE-EXTENSION.md).** It shows three ways to install: from the Extensions view (search for Snipwell and pick the one by **Apps By Krishna**), with the Quick Open command, or from the .vsix file.
 
 1. Download [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.3.vsix).
 2. In VS Code, open the **Extensions** view (Ctrl+Shift+X), click the **...** menu at the top of the view, and choose **Install from VSIX...**.
@@ -68,6 +70,7 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 | [VS Code extension](vscode/README.md) | Use the Snipwell extension for VS Code: spec images with tags, references, the figure index and Copilot |
 | [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md) | Configure Workspace Trust, MCP server trust, tool approvals and MCP policies in VS Code and Visual Studio 2022 |
 | [Security best practices](docs/SECURITY-BEST-PRACTICES.md) | Step-by-step hardening with ready-to-copy samples: settings, team policy, consent, redaction, untrusted screen text, audit log, installer checks, incident checklist, and checklists for individuals and IT |
+| [Install the VS Code extension](docs/INSTALL-VSCODE-EXTENSION.md) | Follow a picture-by-picture guide to install the Snipwell extension in VS Code, check it works, and fix common problems |
 | [Publishing the VS Code extension](docs/PUBLISHING-VSCODE.md) | Package and publish the VS Code extension to the Visual Studio Marketplace, update, unpublish or remove it |
 
 ## Feedback

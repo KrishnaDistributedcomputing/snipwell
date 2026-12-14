@@ -111,6 +111,10 @@ Safety: access is off by default; Snipwell asks you before every capture in its 
 
 **Restricted Mode.** If the workspace is not trusted, the extension offers limited support: it does not offer Snipwell as an MCP server, and the spec commands that add, change, rename, delete, insert or generate files are turned off until you trust the workspace. Browsing, preview, hover and diagnostics keep working. For step-by-step hardening with samples, see [Security best practices](https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/SECURITY-BEST-PRACTICES.md). See [VS Code and Visual Studio security configuration](https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/VSCODE-SECURITY.md).
 
+## Install
+
+For a step-by-step picture guide, see [Install the VS Code extension](https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/INSTALL-VSCODE-EXTENSION.md). In short: open the **Extensions** view in VS Code (Ctrl+Shift+X), search for `snipwell`, pick **Snipwell: Snip & Share Screenshots with AI Agents** by **Apps By Krishna**, and click **Install**. You can also press Ctrl+P and run `ext install krishna-venkataraman.snipwell`, or install the `.vsix` file from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest).
+
 ## Requirements
 
 - VS Code 1.101 or newer.
@@ -159,6 +163,7 @@ Run **Snipwell: Open help** for the full guide, or open **Help > Welcome > Get s
 ## Links
 
 - [Snipwell on GitHub](https://github.com/KrishnaDistributedcomputing/snipwell) (docs, releases, feedback)
+- [Install the VS Code extension: picture guide](https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/INSTALL-VSCODE-EXTENSION.md)
 - [Security best practices](https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/SECURITY-BEST-PRACTICES.md) (step-by-step, with samples)
 - [Report a problem or give feedback](https://github.com/KrishnaDistributedcomputing/snipwell/issues/new/choose)
 
