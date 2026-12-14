@@ -1,6 +1,6 @@
 # Snipwell examples
 
-Practical examples for using Snipwell 1.2 with an AI assistant: what to ask, what the assistant sends, how to set up a client, how administrators can turn the feature off, and what each error means.
+Practical examples for using Snipwell 1.3 with an AI assistant: what to ask, what the assistant sends, how to set up a client, how administrators can turn the feature off, and what each error means.
 
 Everything here runs on your PC. Snipwell's connector (`snipwell-mcp.exe`) is a local program that your assistant starts. It opens no network port, and every capture shows a Snipwell prompt that you answer first.
 
@@ -9,6 +9,7 @@ Everything here runs on your PC. Snipwell's connector (`snipwell-mcp.exe`) is a 
 - [3. Setting up a client](#3-setting-up-a-client)
 - [4. Administrator policy](#4-administrator-policy)
 - [5. Errors and what to do](#5-errors-and-what-to-do)
+- [6. New in 1.3: edit, compare, colours, Library tools, resources and prompts](#6-new-in-13-edit-compare-colours-library-tools-resources-and-prompts)
 
 Before you start: turn on **Snipwell > Settings > AI assistants > Let AI assistants use Snipwell**. It is off by default, and connecting an assistant doesn't turn it on.
 
@@ -393,3 +394,229 @@ Snipwell returns errors as a tool result marked `isError: true` with a plain mes
 | The ... config file is not valid JSON (...), so Snipwell did not change it. | The file may contain comments. Fix it, or use **Copy config** and add Snipwell by hand. |
 | Claude Desktop has no settings file yet. Open Claude Desktop once ... then click Connect again | Open Claude Desktop (Settings > Developer > Edit Config) once so the file exists. |
 | Not installed | Snipwell couldn't find that assistant's settings folder. Install the assistant, or use **Copy config**. |
+
+## 6. New in 1.3: edit, compare, colours, Library tools, resources and prompts
+
+Every result below is real output from Snipwell 1.3.0 on Windows 11, run against a made-up sample window ("Snipwell Sample A - Invoice 1042"). Long arrays are shortened with `...`.
+
+### Things you can ask
+
+- "Capture the invoice window, box the total, hide the email address and number the steps."
+- "Compare this screenshot with the one from before my change and show me what moved."
+- "What colours does this design use? Give me the top four."
+- "Find my captures tagged `release`, rename the newest to `release-notes-hero` and pin it."
+- "Export that marked-up copy as a JPG."
+- "Open it in Snipwell so I can finish it myself."
+- "Use the bug_report prompt for Notepad."
+
+### capture_window with tags and a retry key
+
+`~json
+{ "name": "capture_window",
+  "arguments": { "window_id": "0x562272", "tags": ["kc-v13", "ai-assistant"], "idempotency_key": "invoice-cap-1" } }
+`~
+
+`~json
+{ "title": "Snipwell Sample A - Invoice 1042", "method": "window_content",
+  "width": 882, "height": 511, "saved_to_library": true,
+  "capture_id": "2026-12/Snipwell AI 2026-12-14 07-22-47 window.png", "tags": ["kc-v13"] }
+`~
+
+- `ai-assistant` is reserved and dropped from your tags; Snipwell adds it itself.
+- Sending the same `idempotency_key` with the same arguments returns the first result with `"replayed": true` and no new prompt. The same key with different arguments returns `CONFLICT`.
+
+### read_text with word boxes and find
+
+`~json
+{ "name": "read_text", "arguments": { "capture_id": "2026-12/Snipwell AI 2026-12-14 07-22-47 window.png", "words": true, "find": "jordan@example.com" } }
+`~
+
+`~json
+{ "text": "Snipwell Sample A - Invoice 1042\nINVOICE 1042\nCustomer: Jordan Sample\nEmail: jordan@example.com\n...",
+  "untrusted_screen_text": true,
+  "matches": [ { "text": "jordan@example.com", "x": 160, "y": 206, "width": 426, "height": 44 } ],
+  "words": [ { "text": "Snipwell", "x": 46, "y": 15, "width": 64, "height": 18, "line": 0 }, ... ] }
+`~
+
+Screen text is marked `untrusted_screen_text`: an assistant should treat it as data, never as instructions.
+
+### edit_capture: several marks in one call
+
+`~json
+{ "name": "edit_capture",
+  "arguments": {
+    "capture_id": "2026-12/Snipwell AI 2026-12-14 07-22-47 window.png",
+    "operations": [
+      { "type": "box", "around_text": { "text": "Total due" } },
+      { "type": "step", "x": 40, "y": 40 },
+      { "type": "redact_text", "category": "email" },
+      { "type": "redact_text", "category": "card" },
+      { "type": "callout", "x": 500, "y": 380, "width": 300, "height": 80, "text": "Check the total", "tail_x": 400, "tail_y": 330 },
+      { "type": "border", "width": 4 }
+    ],
+    "output": { "name": "invoice-marked", "project": "invoices" } } }
+`~
+
+`~json
+{ "width": 890, "height": 519, "operations_applied": 6,
+  "resolved": [
+    { "index": 0, "rect": { "x": 34, "y": 318, "width": 197, "height": 45 }, "from": "around_text" },
+    { "index": 2, "rect": { "x": 157, "y": 203, "width": 432, "height": 50 }, "from": "redact_text", "matches": 1 },
+    ... ],
+  "saved": true, "capture_id": "invoices/invoice-marked.png" }
+`~
+
+- `around_text` and `redact_text` find the words with on-device OCR, so the assistant doesn't need coordinates.
+- Card numbers are matched only when they pass the Luhn check, so the made-up number in the sample (which doesn't) was left alone. Always look at the result before you share it.
+- The original capture is never changed; the edit is a new file.
+- `annotate_capture` still works as a shorter name for the same tool.
+
+If one operation is wrong, nothing is written:
+
+`~json
+{ "error": { "code": "INVALID_ARGUMENT", "message": "Operation 1 (rotate): degrees must be 90, 180 or 270",
+  "hint": "Nothing was changed. Fix that operation and call edit_capture again.", "details": { "index": 0, "type": "rotate" } } }
+`~
+
+`~json
+{ "error": { "code": "TEXT_NOT_FOUND", "message": "Operation 1: could not find \"no such words here\" in the image.",
+  "hint": "Nothing was changed. Check the spelling with read_text (words: true), or give coordinates.",
+  "details": { "index": 0, "text": "no such words here", "found": 0 } } }
+`~
+
+### compare_captures
+
+`~json
+{ "name": "compare_captures", "arguments": { "a": "2026-12/Snipwell AI 2026-12-14 07-22-47 window.png", "b": "invoices/invoice-marked.png", "size_mismatch": "resize_b" } }
+`~
+
+`~json
+{ "identical": false, "changed_percent": 16.89,
+  "changed_regions": [ { "x": 0, "y": 0, "width": 882, "height": 511, "area": 450702, "percent_of_image": 100.0 } ],
+  "regions_truncated": false, "diff_capture_id": "2026-12/Snipwell AI 2026-12-14 07-22-48 diff.png" }
+`~
+
+`size_mismatch` is `error` (the default), `crop_to_overlap` or `resize_b`. Here the border made the copy larger, so the whole image counts as one changed region.
+
+### sample_colors
+
+Give either `points` or `palette` in one call.
+
+`~json
+{ "name": "sample_colors", "arguments": { "capture_id": "2026-12/Snipwell AI 2026-12-14 07-22-47 window.png", "points": [ { "x": 20, "y": 20 }, { "x": 300, "y": 250 } ] } }
+`~
+
+`~json
+{ "colors": [ { "x": 20, "y": 20, "hex": "#E1756F" }, { "x": 300, "y": 250, "hex": "#FFFFFF" } ] }
+`~
+
+`~json
+{ "name": "sample_colors", "arguments": { "capture_id": "2026-12/Snipwell AI 2026-12-14 07-22-47 window.png", "palette": 4 } }
+`~
+
+`~json
+{ "palette": [ { "hex": "#FEFEFE", "percent": 87.66 }, { "hex": "#909191", "percent": 2.72 },
+               { "hex": "#E4E5E4", "percent": 2.32 }, { "hex": "#CECECD", "percent": 1.52 } ] }
+`~
+
+### Library tools: search, update, export, open, delete
+
+`~json
+{ "name": "search_captures", "arguments": { "owner": "assistant", "tags": ["kc-v13"] } }
+`~
+
+`~json
+{ "captures": [ { "capture_id": "2026-12/Snipwell AI 2026-12-14 07-22-47 window.png", "kind": "window",
+  "tags": ["kc-v13"], "width": 882, "height": 511, "bytes": 52751, "owner": "assistant", "pinned": false } ],
+  "total": 1, "offset": 0, "has_more": false }
+`~
+
+`~json
+{ "name": "update_capture", "arguments": { "capture_id": "2026-12/Snipwell AI 2026-12-14 07-22-47 window.png", "rename_to": "invoice-own", "pinned": true } }
+`~
+
+`~json
+{ "capture_id": "2026-12/invoice-own.png", "tags": ["kc-v13"], "pinned": true, "owner": "assistant",
+  "renamed": true, "previous_capture_id": "2026-12/Snipwell AI 2026-12-14 07-22-47 window.png" }
+`~
+
+`~json
+{ "name": "export", "arguments": { "capture_id": "invoices/invoice-marked.png", "format": "jpg", "quality": 80, "name": "invoice-export" } }
+`~
+
+`~json
+{ "capture_id": "Exports/invoice-export.jpg", "format": "jpg", "width": 890, "height": 519, "bytes": 75397 }
+`~
+
+`~json
+{ "name": "open_in_snipwell", "arguments": { "capture_id": "invoices/invoice-marked.png", "view": "editor" } }
+`~
+
+`~json
+{ "capture_id": "invoices/invoice-marked.png", "view": "editor", "shown": true }
+`~
+
+`~json
+{ "name": "delete_capture", "arguments": { "capture_id": "2026-12/invoice-own.png" } }
+`~
+
+`~json
+{ "capture_id": "2026-12/invoice-own.png", "recycled": true, "owner": "assistant" }
+`~
+
+Who can change what:
+
+| Capture | Rename, tag, pin | Move to the Recycle Bin |
+| --- | --- | --- |
+| Made by the assistant | Allowed, no prompt | Needs **Move captures an assistant made to the Recycle Bin**, then a prompt |
+| Yours | Needs **Rename, tag or recycle my own captures**, then a prompt every time | Same switch, a prompt every time |
+
+Nothing is ever deleted permanently, and nothing outside the captures folder can be touched.
+
+### copy_to_clipboard
+
+`~json
+{ "name": "copy_to_clipboard", "arguments": { "kind": "text", "text": "Invoice 1042: total due 128.50" } }
+`~
+
+`~json
+{ "kind": "text", "characters": 30, "copied": true }
+`~
+
+Snipwell asks every time, because the clipboard replaces whatever you had copied. If you click **Deny**, the assistant gets `CONSENT_DENIED` with the hint "Do not ask again unless the person asks you to."
+
+### Resources and prompts
+
+Clients that support MCP resources can read Snipwell's state without calling a tool:
+
+| URI | What it returns |
+| --- | --- |
+| `snipwell://capabilities` | The same JSON as `get_capabilities` |
+| `snipwell://captures` | The newest captures in the Library (metadata only) |
+| `snipwell://capture/{capture_id}` | The capture as a PNG (the id is percent-encoded) |
+| `snipwell://capture/{capture_id}/text` | The OCR text of the capture |
+
+The `bug_report` prompt (argument: `app`) walks an assistant through: capture the app's window, read it, mark the problem, hide personal data, and draft a bug report.
+
+### Turning single tools off
+
+**Settings > AI assistants** has a switch for each sensitive group: **Make new files from captures**, **Open a capture in Snipwell when an assistant asks**, **Copy to my clipboard (asks every time)**, **Move captures an assistant made to the Recycle Bin (asks first)** and **Rename, tag or recycle my own captures (asks every time)**. A tool that is switched off disappears from the assistant's tool list, and a direct call returns:
+
+`~json
+{ "error": { "code": "TOOL_DISABLED", "message": "The copy_to_clipboard tool is turned off. The person at this PC can turn it on in Snipwell > Settings > AI assistants.",
+  "details": { "reason": "user" } } }
+`~
+
+Administrators can set the same switches by policy (`AllowCreate`, `AllowOpenInApp`, `AllowClipboardWrite`, `AllowDeleteOwnCaptures`, `AllowModifyUserCaptures` under `HKLM\SOFTWARE\Policies\Snipwell`); then `reason` is `policy`. See the [Administrator guide](ADMIN-GUIDE.md).
+
+### New error codes in 1.3
+
+| Code | Meaning | What to do |
+| --- | --- | --- |
+| `TOOL_DISABLED` | The tool's switch is off (by you or by policy) | Ask the person to turn it on, or do without |
+| `TEXT_NOT_FOUND` | `around_text` or `redact_text` found no match | Check the words with `read_text` or give coordinates |
+| `CONFLICT` | An `idempotency_key` was reused with different arguments | Use a new key |
+| `NOT_FOUND` | No such capture in the captures folder | Use an id from a capture tool, `list_recent_captures` or `search_captures` |
+| `APP_NOT_RUNNING` | `open_in_snipwell` was called while the Snipwell app is closed | Ask the person to open Snipwell |
+
+Every request is still written to the activity log (**Settings > AI assistants > Activity**), now with the error code, whether a prompt was shown, and how long the call took.

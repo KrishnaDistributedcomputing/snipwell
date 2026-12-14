@@ -1,0 +1,111 @@
+name: Bug report
+description: Something in Snipwell is broken or behaves wrongly
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report this. Snipwell has no telemetry and sends nothing, so your report is the only way we find out.
+
+        **Before you start:**
+        - Check docs/TROUBLESHOOTING.md and docs/FAQ.md for a known fix.
+        - Do not report a security weakness here. Issues are public. Follow docs/SECURITY.md instead.
+        - Do not attach screenshots or files that contain personal information.
+  - type: input
+    id: version
+    attributes:
+      label: Snipwell version
+      description: "Shown in the app under About & Help (the ? at the bottom of the icon bar). Example: 1.3.0"
+      placeholder: "1.3.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you install Snipwell?
+      options:
+        - Installer (Snipwell-Setup)
+        - Store (MSIX) package
+        - Built from source
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and build
+      description: "Press the Windows key, type winver and press Enter. Example: Windows 11 version 24H2, build 26100"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does the problem happen?
+      options:
+        - Capture (region, window, full screen, scrolling)
+        - Editor and markup
+        - Library and saved files
+        - Recording
+        - Copy Text (OCR) or colour picker
+        - AI assistant connector (snipwell-mcp)
+        - Connecting an assistant (Connect, Copy config)
+        - Group Policy or administrator settings
+        - Installer or Store package
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Number the steps. Say which capture mode, hotkey or button you used.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Quote any message exactly, including error codes such as CONSENT_DENIED or APP_NOT_RUNNING.
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: AI assistant and version (if an assistant was involved)
+      description: "For example Claude Desktop, Cursor or VS Code, with its version. Leave blank if no assistant was involved."
+  - type: input
+    id: tool
+    attributes:
+      label: Tool and error code (if an assistant was involved)
+      description: "For example capture_window and TARGET_MINIMIZED"
+  - type: textarea
+    id: auditlog
+    attributes:
+      label: Activity log lines (private details removed)
+      description: |
+        Settings > AI assistants > View activity log, or the file %LOCALAPPDATA%\Snipwell\mcp-audit.log. Paste only the lines around the problem.
+        **Remove or replace window titles, file names and anything else that identifies you or your work.**
+      render: text
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else we should know?
+      description: "Several monitors, display scaling above 100%, a managed or work PC, a security product that blocks programs."
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have not attached screenshots, captures or logs that contain personal information, and I removed private details from anything I pasted.
+          required: true

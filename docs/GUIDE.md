@@ -57,14 +57,14 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 
 ## 1. Install and verify
 
-1. Download `Snipwell-Setup-1.2.0.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.2.0/Snipwell-Setup-1.2.0.exe).
+1. Download `Snipwell-Setup-1.3.0.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.0/Snipwell-Setup-1.3.0.exe).
 2. **Verify it (recommended).** In PowerShell, in the folder you saved it to, run:
 
    ```powershell
-   Get-FileHash .\Snipwell-Setup-1.2.0.exe -Algorithm SHA256
+   Get-FileHash .\Snipwell-Setup-1.3.0.exe -Algorithm SHA256
    ```
 
-   The result must be `64ea75d56b4c7fd5be2528cecdddcb7f7e0fc3c65a99b1b5bc9b83b58b06fd16`. If it is different, do not run the file.
+   The result must be `TOKEN_SHA`. If it is different, do not run the file.
 3. Double-click the installer. The installer is not code-signed yet, so Windows SmartScreen may show **Windows protected your PC**. If the checksum matched, click **More info**, then **Run anyway**.
 4. Follow the installer. It does not need administrator rights and installs to `%LOCALAPPDATA%\Programs\Snipwell`. It adds a Start menu shortcut, and offers an optional desktop shortcut.
 5. Leave **Launch Snipwell** ticked on the last page, or start it from the Start menu.
@@ -81,9 +81,9 @@ The main window has an icon bar on the left:
 - **Library**: every capture as a thumbnail.
 - **Editor**: annotate the current capture.
 - **Settings**: shortcuts, appearance, mini window and voice.
-- **About & Help** (the ? at the bottom, or F1): help topics, your shortcuts and troubleshooting.
+- **About & Help** (the ? at the bottom, or F1): help topics, your shortcuts and troubleshooting. **Send feedback** there opens the GitHub issue forms in your browser; the app itself sends nothing.
 
-On first launch a short welcome tip appears. Closing the window keeps Snipwell running in the notification area so your hotkeys keep working.
+On first launch a short welcome tip appears. Your hotkeys work while Snipwell is open; closing the window quits Snipwell. To keep it out of the way, use the mini window (**Settings > Start in mini window**).
 
 The **HOTKEY** line shows the key that is really in use. The default Capture key is PrintScreen. If another app already owns a key, Snipwell picks a free one and tells you once. (In the screenshot above, another app held PrintScreen, so it shows Ctrl+Shift+PrintScreen.)
 
@@ -206,7 +206,7 @@ Recordings are H.264 MP4 files made with the Windows media encoder. The control 
 
 ## 9. The Library
 
-The Library shows every capture, newest first. Search matches names, tags and folders, and you can group by folder or by month. Click a thumbnail to select it, double-click to open it in the Editor, and use **Rename** or **Delete** for the selected file.
+The Library shows every capture, newest first. Search matches names, tags and folders, and you can group by folder or by month. Click a thumbnail to select it, double-click to open it in the Editor, and use **Rename** or **Delete** for the selected file. Delete moves the image and its tag file to the Recycle Bin; Rename renames both.
 
 ## 10. Keyboard shortcuts
 
@@ -249,7 +249,7 @@ Help is in the app too: press **F1** or click the **?** at the bottom of the ico
 
 ## 12. Where your files are saved
 
-- **Captures**: `Pictures\Snipwell`. Names are built from the source app, the window title and the date, for example `Notepad - 13 Dec 2026 8.28 AM.png`. When the app or title is unknown it is left out, for example `Snipwell 13 Dec 2026 8.28 AM.png`.
+- **Captures**: `Pictures\Snipwell`. Names follow the template `{app} - {title} - {date_long} {time_12h}`, for example `Notepad - notes.txt - 13 Dec 2026 8.28 AM.png`. Parts that are unknown are left out, and when neither the app nor the title is known the name starts with Snipwell, for example `Snipwell 13 Dec 2026 8.28 AM.png`. Captures an assistant asks for are named like `Snipwell AI 2026-12-14 07-22-47 window.png`.
 - **Tags**: each capture has a small `.kcap.json` file next to it that stores its tags.
 - **Settings**: `%APPDATA%\Snipwell`.
 - **Logs**: `%LOCALAPPDATA%\Snipwell\logs`. They hold technical messages only and are never sent anywhere.

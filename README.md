@@ -25,6 +25,37 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 - **Captures stay on your PC**, in folders you control.
 - **A SHA-256 checksum is published for every release**, so you can check your download.
 
+## Documentation
+
+| Read this | When you want to |
+| --- | --- |
+| [User guide](docs/GUIDE.md) | Install Snipwell, take and edit captures, and set up an AI assistant |
+| [Capture guide](docs/CAPTURE-GUIDE.md) | Follow step-by-step capture instructions, and learn where captures are stored and how files are organised |
+| [Examples](docs/EXAMPLES.md) | See things to ask an assistant and sample tool calls |
+| [Tools reference](docs/TOOLS-REFERENCE.md) | Look up every assistant tool, its parameters, results, errors and consent rules |
+| [Security](docs/SECURITY.md) | Understand the threat model, consent prompts, sandbox, limits, audit log, and how to report a vulnerability |
+| [Administrator guide](docs/ADMIN-GUIDE.md) | Deploy Snipwell, set Group Policy or Intune policy, turn tools off, and collect the audit log |
+| [Architecture](docs/ARCHITECTURE.md) | See how the parts fit together, with diagrams |
+| [Troubleshooting](docs/TROUBLESHOOTING.md) | Fix connection, consent, capture and policy problems |
+| [FAQ](docs/FAQ.md) | Get quick answers |
+| [Feedback](docs/FEEDBACK.md) | Report a bug, ask for a feature or share what you think |
+| [Building](docs/BUILDING.md) | Build, test and package Snipwell from source |
+| [Changelog](CHANGELOG.md) | See what changed in each version |
+| [Privacy](PRIVACY.md) | Read the privacy policy |
+| [History](docs/HISTORY.md) | Read the project history |
+
+## Feedback
+
+Snipwell has no telemetry and sends nothing from your PC, so GitHub Issues is how you tell us what works and what does not.
+
+- **Found a bug?** [Open a bug report](https://github.com/KrishnaDistributedcomputing/snipwell/issues/new/choose). Include your Snipwell version, Windows build, the steps, the AI assistant you used, and any activity log lines with private details removed.
+- **Want something new?** Open a feature request.
+- **Just want to say something?** Use the general feedback form.
+- **Please do not attach screenshots that contain personal information.**
+- Security problems: do not use a public issue. See [docs/SECURITY.md](docs/SECURITY.md).
+
+Details are in [docs/FEEDBACK.md](docs/FEEDBACK.md).
+
 ## What's new in 1.3.0
 
 - **A full toolkit for AI agents.** Assistants can add numbered steps, callouts, spotlight and magnify to a capture, put a box around a button just by naming its text, and save the result as a new file.
@@ -51,7 +82,7 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 
 ## Download
 
-**[Download Snipwell-Setup-1.2.0.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.2.0/Snipwell-Setup-1.2.0.exe)** (Windows x64, 68 MB, 70,915,083 bytes). Earlier versions are on the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases): [1.1.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.1.0), and [1.0.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) under its old name, Krishna Capture.
+**[Download Snipwell-Setup-1.3.0.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.0/Snipwell-Setup-1.3.0.exe)** (Windows x64, TOKEN_MB MB, TOKEN_BYTES bytes). Earlier versions are on the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases): [1.1.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.1.0), and [1.0.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) under its old name, Krishna Capture.
 
 All releases: https://github.com/KrishnaDistributedcomputing/snipwell/releases
 
@@ -170,16 +201,16 @@ Organisations can block the feature with the Group Policy value `DisableAiAssist
 In PowerShell, in the folder where you saved the file:
 
 ```powershell
-Get-FileHash .\Snipwell-Setup-1.2.0.exe -Algorithm SHA256
+Get-FileHash .\Snipwell-Setup-1.3.0.exe -Algorithm SHA256
 ```
 
 The hash should be:
 
 ```
-64ea75d56b4c7fd5be2528cecdddcb7f7e0fc3c65a99b1b5bc9b83b58b06fd16
+TOKEN_SHA
 ```
 
-The same checksum is published as `Snipwell-Setup-1.2.0.exe.sha256` on the release page.
+The same checksum is published as `Snipwell-Setup-1.3.0.exe.sha256` on the release page.
 
 ## A note about SmartScreen
 

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/SECURITY.md
+    about: Please do not report security problems in a public issue. Read docs/SECURITY.md for how to report one privately.
+  - name: Troubleshooting guide
+    url: https://github.com/KrishnaDistributedcomputing/snipwell/blob/main/docs/TROUBLESHOOTING.md
+    about: Fixes for connection, consent, capture and policy problems.

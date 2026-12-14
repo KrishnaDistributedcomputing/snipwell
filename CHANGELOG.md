@@ -1,0 +1,107 @@
+# Changelog
+
+All notable changes to Snipwell, newest first. Version numbers follow the pattern major.minor.patch. Dates are 2026.
+
+```mermaid
+flowchart LR
+    A["1.0.0<br/>13 Dec<br/>First release"] --> B["1.1.0<br/>13 Dec<br/>AI assistant connector,<br/>new name Snipwell"]
+    B --> C["1.2.0<br/>14 Dec<br/>Clean window capture,<br/>one-click Connect"]
+    C --> D["1.3.0<br/>Dec, pending<br/>19 tools, edit_capture,<br/>admin policy"]
+    D -.-> E["1.4 planned<br/>Recording and<br/>scroll capture"]
+    class A,B,C safe
+    class D core
+    class E ext
+    classDef core fill:#E8F1FF,stroke:#2F6FDB,stroke-width:1.5px,color:#0B1F44
+    classDef safe fill:#E6F6EC,stroke:#2E8B57,stroke-width:1.5px,color:#0B3D20
+    classDef warn fill:#FFF4DB,stroke:#D18A00,stroke-width:1.5px,color:#4A3200
+    classDef bad fill:#FDE8E8,stroke:#C73B3B,stroke-width:1.5px,color:#4A0F0F
+    classDef ext fill:#F1F1F4,stroke:#6B6B7B,stroke-width:1.5px,color:#222233
+```
+
+## 1.3.0 (December 2026, release pending)
+
+### Added
+- **Agent tools for AI assistants.** `get_capabilities`, `edit_capture` (21 operations including numbered steps, callouts, spotlight, magnify, redaction by text or by kind such as email and card numbers, crop, resize and rotate; boxes can follow on-screen text), `compare_captures`, `sample_colors`, `search_captures`, `update_capture`, `delete_capture` (Recycle Bin only), `export`, `open_in_snipwell` and `copy_to_clipboard`.
+- `read_text` can return word boxes, find a phrase, read part of a capture and use a chosen OCR language.
+- Structured results with output schemas, stable error codes, and idempotency keys, so a retried request never makes a second file or a second prompt.
+- MCP resources (recent captures, capabilities, each capture and its text) and prompts (bug report, how-to guide, UI review).
+- **Settings > AI assistants > What assistants may do:** make new files, open captures in Snipwell, copy to the clipboard, recycle captures an assistant made, change my captures. The last three are off by default.
+- Group Policy: `AllowCreate`, `AllowOpenInApp`, `AllowClipboardWrite`, `AllowDeleteOwnCaptures`, `AllowModifyUserCaptures`, `AllowedTools` and `DisabledTools` (ADMX updated).
+
+### Changed
+- `annotate_capture` is now an alias of `edit_capture`.
+- Captures made by an assistant are marked in the Library (auto tag `ai-assistant`); only those can be changed without asking.
+- The activity log records the connection, client version, result code, how consent was given, duration and bytes returned.
+- Consent prompts explain what each kind of request does (capture, read, change, recycle, clipboard).
+
+### Security
+- Snipwell observes and never controls the PC: a build test fails if the connector uses input, focus, UI Automation action, process or network APIs that are not on a short reviewed list.
+- Changing or recycling a capture you made asks every time, and so does the clipboard.
+
+
+### Known limits in 1.3
+- Recording for assistants and passive scroll capture are planned for 1.4. Snipwell will never scroll or send input for you.
+- `edit_capture` draws text with a basic 5x7 pixel font.
+- A consent prompt that times out is reported to the assistant as `CONSENT_DENIED`.
+- The capture tools take no name, project or delay. `search_captures` does not search text inside images.
+- Releases are not yet code-signed. On PCs that block unsigned programs, use the Store (MSIX) package.
+
+### Documentation
+- New guides: [Tools reference](docs/TOOLS-REFERENCE.md), [Security](docs/SECURITY.md), [Administrator guide](docs/ADMIN-GUIDE.md), [Architecture](docs/ARCHITECTURE.md), [Troubleshooting](docs/TROUBLESHOOTING.md), [FAQ](docs/FAQ.md) and [Building](docs/BUILDING.md).
+
+
+## 1.2.0 (14 December 2026)
+
+### Added
+- **Clean window captures.** When an AI assistant captures a window, Snipwell now uses Windows.Graphics.Capture, so the image shows only that window even if other windows are on top of it. On Windows 11 there is no yellow capture border. If window capture isn't available, Snipwell falls back to the on-screen method and says so in the result.
+- **Pick a window by app or "the active window".** `capture_window` accepts `app` (for example `chrome` or `Code.exe`; the front-most window is captured and the other matches are listed) and `target: "active"` (the window you're working in, never Snipwell itself). Exactly one of `window_id`, `title`, `app` or `target` is required.
+- **Minimized windows.** Refused with a clear message by default. With `restore: true`, and only after you approve, Snipwell restores the window without switching to it, captures it, and minimizes it again.
+- `list_windows` now includes each window's process id and the active window.
+- **One-click Connect** in **Settings > AI assistants** for Claude Desktop (including the Store build), Cursor and VS Code, with Disconnect and a "Not installed" state. Snipwell edits only its own "snipwell" entry, keeps every other server, saves a `.bak` copy, and refuses to touch a file it can't read as JSON. **Copy config** gives a snippet for any other local MCP client. Connecting never turns on the AI assistants switch. The same is available from a terminal: `snipwell-mcp --connect|--disconnect|--status|--print-config`.
+
+### Changed
+- The activity log records how the window was chosen and how it was captured.
+- Snipwell is local-only by decision (December 13, 2026): no network transport will be added to the product.
+
+
+## 1.1.0 (13 December 2026)
+
+### Added
+- **Use Snipwell from your AI assistant.** New `snipwell-mcp.exe` connector (Model Context Protocol over stdio, no network) lets Claude Desktop, Cursor, VS Code and Claude Code list displays and windows, capture a display, window or area, read text with on-device OCR, list and open recent captures, and annotate captures (arrows, boxes, highlights, text, blur).
+- Off by default. **Settings > AI assistants** has the on/off switch, prompt options, a captures-per-minute limit, live "connected" status, copy-ready setup for each assistant, and an activity log viewer.
+- Every capture asks first (Allow once, Allow for this session, Deny; denied after 60 seconds). A tray icon shows while an assistant is connected. Assistants can read only the captures folder. Group Policy `DisableAiAssistants` turns it off.
+- The Store package adds the `snipwell-mcp.exe` app execution alias.
+
+### Changed
+- **The app is now called Snipwell** (it was Krishna Capture). It has a new icon with no letters, installs as `Snipwell.exe`, and shows in the Start menu as Snipwell.
+- On first run, Snipwell copies your settings from `%APPDATA%\Krishna Capture` and `%LOCALAPPDATA%\Krishna Capture`, and your captures from `Pictures\Krishna Capture` into the new `Snipwell` folders. The old folders are left untouched.
+- The installer upgrades an existing Krishna Capture install in place and keeps your "Start with Windows" setting.
+
+### Fixed
+- Blur and Pixelate now hide the pixels under the region on screen and in saved images. They no longer show a see-through teal box.
+- Annotations and undo history from the previous capture no longer carry over when a new capture opens.
+- The Text tool places an editable text box where you click; typing shows on the image and it is saved with the copy.
+- Save copy now includes arrows, shapes, Blur and Pixelate drawn with the markup tools.
+
+## 1.0.0 (13 December 2026)
+
+First public release.
+
+### Added
+- Region, window, full-screen and scrolling capture with a frozen-screen overlay, marching-ants border and magnifier.
+- Mini window: a compact always-on-top capture window with Image/Video modes, Region/Window/Fullscreen, a delay (off, 3 s, 5 s) and one big Capture/Record/Stop button. It hides itself during captures and can be the start-up window.
+- Editor: one compact icon toolbar with an overflow menu, a contextual options row per tool, automatic fit-to-window with centering, Fit and 100% buttons (Ctrl+0, Ctrl+1).
+- Screen recording to H.264 MP4 through Media Foundation, with pause, resume and stop hotkeys.
+- Copy Text (OCR), colour picker, Screen Draw, Library, skins, app fonts, text sizes and offline voice commands.
+- Busy-hotkey detection that picks a free key and tells you once.
+
+### Fixed
+- Global hotkeys stopped working after the first capture.
+- The capture overlay closed instantly, or was invisible, on some PCs.
+- The app froze after a region capture.
+- MP4 recordings failed to write.
+- The Editor failed to open captures.
+- Saved file names such as "-  - 13 Dec 2026 8.28 AM.png". Empty name tokens now collapse cleanly, for example "Snipwell 13 Dec 2026 8.28 AM.png".
+
+### Changed
+- The release package ships without debug symbols and debug logging.
