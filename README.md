@@ -10,7 +10,7 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 
 | Get | Download |
 | --- | --- |
-| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.0.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.0.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.0.exe.sha256) |
+| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.1.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.1.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.1.exe.sha256) |
 | **Snipwell for VS Code (preview)** | [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.3.vsix) |
 
 All downloads are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
@@ -88,6 +88,26 @@ Snipwell has no telemetry and sends nothing from your PC, so GitHub Issues is ho
 
 Details are in [docs/FEEDBACK.md](docs/FEEDBACK.md).
 
+## What's new in 1.3.1
+
+### Fixed: Snipwell didn't open on some PCs
+On some Windows PCs, clicking Snipwell in the Start menu or on the desktop did nothing: the app closed straight away and no window appeared. This affected the version installed with the Windows installer. Snipwell now opens normally, and its protection against loading files from untrusted folders is still in place.
+
+If 1.3.0 never opened for you, install 1.3.1 over it. Your settings and captures are kept.
+
+### New: Snipwell gets out of the way while you capture
+When you start a capture, Snipwell now hides its own windows first, so they don't cover what you want to capture and don't show up in the image. They come back when the capture finishes, including when you cancel or press Esc. If the editor is set to open after a capture, it opens as usual.
+
+- It works for every kind of capture: region, window, scrolling, repeat last capture, text grab (OCR) and video, whether you start it from the main window, the mini window, a shortcut key or the tray.
+- For video, Snipwell stays hidden until the recording stops.
+- Captures that AI assistants take of a screen or an area also leave Snipwell's windows out. Window captures already showed only the chosen window.
+- Snipwell waits until its windows are fully gone from the screen before it takes the picture, so no faded outline ends up in the shot.
+
+You can turn this off under **Capture > Hide Snipwell while capturing**. It's on by default.
+
+### Fixed: Start with Windows in the Microsoft Store version
+In the Microsoft Store (packaged) version, turning on "Start with Windows" could create a startup entry that doesn't work. That version now leaves startup to Windows: turn Snipwell on or off under **Windows Settings > Apps > Startup**. The installer version still uses the Snipwell setting.
+
 ## What's new in 1.3.0
 
 - **A full toolkit for AI agents.** Assistants can add numbered steps, callouts, spotlight and magnify to a capture, put a box around a button just by naming its text, and save the result as a new file.
@@ -114,7 +134,7 @@ Details are in [docs/FEEDBACK.md](docs/FEEDBACK.md).
 
 ## Download
 
-**[Download Snipwell-Setup-1.3.0.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.0/Snipwell-Setup-1.3.0.exe)** (Windows x64, 37 MB, 39,171,800 bytes). Earlier versions are on the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases): [1.1.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.1.0), and [1.0.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) under its old name, Krishna Capture.
+**[Download Snipwell-Setup-1.3.1.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.1.exe)** (Windows x64, 37 MB, 39,181,984 bytes). Earlier versions are on the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases): [1.1.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.1.0), and [1.0.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) under its old name, Krishna Capture.
 
 All releases: https://github.com/KrishnaDistributedcomputing/snipwell/releases
 
@@ -294,16 +314,16 @@ Organisations can block the feature with the Group Policy value `DisableAiAssist
 In PowerShell, in the folder where you saved the file:
 
 ```powershell
-Get-FileHash .\Snipwell-Setup-1.3.0.exe -Algorithm SHA256
+Get-FileHash .\Snipwell-Setup-1.3.1.exe -Algorithm SHA256
 ```
 
 The hash should be:
 
 ```
-9884f62527669d77f4884c5ce54cca1316c778d11f7719b84ff9097acafc948e
+ca615e198d42a7200b12b2ed6a8fda89b5c09973fbaa79348c123578a281c608
 ```
 
-The same checksum is published as `Snipwell-Setup-1.3.0.exe.sha256` on the release page.
+The same checksum is published as `Snipwell-Setup-1.3.1.exe.sha256` on the release page.
 
 ## A note about SmartScreen
 

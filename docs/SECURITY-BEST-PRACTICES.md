@@ -481,15 +481,15 @@ With the Store version, the connector sees the packaged view of the same locatio
 
 ```powershell
 cd $HOME\Downloads
-Get-FileHash .\Snipwell-Setup-1.3.0.exe -Algorithm SHA256
+Get-FileHash .\Snipwell-Setup-1.3.1.exe -Algorithm SHA256
 
 # Compare with the published .sha256 file (format: <hash>  <file name>)
-$expected = (Get-Content .\Snipwell-Setup-1.3.0.exe.sha256).Split(' ')[0]
-$actual   = (Get-FileHash .\Snipwell-Setup-1.3.0.exe -Algorithm SHA256).Hash
+$expected = (Get-Content .\Snipwell-Setup-1.3.1.exe.sha256).Split(' ')[0]
+$actual   = (Get-FileHash .\Snipwell-Setup-1.3.1.exe -Algorithm SHA256).Hash
 if ($actual -eq $expected) { 'MATCH: safe to run' } else { 'MISMATCH: do not run this file' }
 ```
 
-The published SHA-256 for 1.3.0 is `9884f62527669d77f4884c5ce54cca1316c778d11f7719b84ff9097acafc948e`, also on the release page. Do the same for the VS Code extension package if you install it from a file (`Get-FileHash .\snipwell-<version>.vsix -Algorithm SHA256` against the value in the release notes), or install it from the Marketplace (see the [picture guide to installing the VS Code extension](INSTALL-VSCODE-EXTENSION.md)). If Windows SmartScreen warns about the installer and the checksum matched, choose **More info**, then **Run anyway**. On a managed PC, ask IT instead of turning security features off.
+The published SHA-256 for 1.3.1 is `ca615e198d42a7200b12b2ed6a8fda89b5c09973fbaa79348c123578a281c608`, also on the release page. Do the same for the VS Code extension package if you install it from a file (`Get-FileHash .\snipwell-<version>.vsix -Algorithm SHA256` against the value in the release notes), or install it from the Marketplace (see the [picture guide to installing the VS Code extension](INSTALL-VSCODE-EXTENSION.md)). If Windows SmartScreen warns about the installer and the checksum matched, choose **More info**, then **Run anyway**. On a managed PC, ask IT instead of turning security features off.
 
 ### Step 18. If something looks wrong
 

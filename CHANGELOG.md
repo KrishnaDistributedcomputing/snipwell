@@ -18,6 +18,26 @@ flowchart LR
     classDef ext fill:#F1F1F4,stroke:#6B6B7B,stroke-width:1.5px,color:#222233
 ```
 
+## 1.3.1 (December 14, 2026)
+
+### Fixed: Snipwell didn't open on some PCs
+On some Windows PCs, clicking Snipwell in the Start menu or on the desktop did nothing: the app closed straight away and no window appeared. This affected the version installed with the Windows installer. Snipwell now opens normally, and its protection against loading files from untrusted folders is still in place.
+
+If 1.3.0 never opened for you, install 1.3.1 over it. Your settings and captures are kept.
+
+### New: Snipwell gets out of the way while you capture
+When you start a capture, Snipwell now hides its own windows first, so they don't cover what you want to capture and don't show up in the image. They come back when the capture finishes, including when you cancel or press Esc. If the editor is set to open after a capture, it opens as usual.
+
+- It works for every kind of capture: region, window, scrolling, repeat last capture, text grab (OCR) and video, whether you start it from the main window, the mini window, a shortcut key or the tray.
+- For video, Snipwell stays hidden until the recording stops.
+- Captures that AI assistants take of a screen or an area also leave Snipwell's windows out. Window captures already showed only the chosen window.
+- Snipwell waits until its windows are fully gone from the screen before it takes the picture, so no faded outline ends up in the shot.
+
+You can turn this off under **Capture > Hide Snipwell while capturing**. It's on by default.
+
+### Fixed: Start with Windows in the Microsoft Store version
+In the Microsoft Store (packaged) version, turning on "Start with Windows" could create a startup entry that doesn't work. That version now leaves startup to Windows: turn Snipwell on or off under **Windows Settings > Apps > Startup**. The installer version still uses the Snipwell setting.
+
 ## 1.3.0 (December 2026, release pending)
 
 ### Added
