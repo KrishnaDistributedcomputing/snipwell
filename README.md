@@ -249,11 +249,11 @@ Whichever way you connect, first turn on **Let AI assistants use Snipwell** in *
 
 **Claude Desktop: install the .mcpb (easiest)**
 
-1. Download [snipwell-1.3.0.mcpb](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.0/snipwell-1.3.0.mcpb) (3.4 MB) from the [v1.3.0 release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.3.0).
-2. Double-click it, or drag it onto Claude Desktop, and click **Install**. The package contains Snipwell's connector (`snipwell-mcp.exe`, the same file the 1.3.0 installer installs), so you don't need to type a path.
+1. Download [snipwell-1.3.2.mcpb](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.2/snipwell-1.3.2.mcpb) (3.4 MB) from the [v1.3.2 release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.3.2).
+2. Double-click it, or drag it onto Claude Desktop, and click **Install**. The package contains Snipwell's connector (`snipwell-mcp.exe`, the same file the 1.3.2 installer installs), so you don't need to type a path.
 3. Restart Claude Desktop if it asks, then ask Claude to take a screenshot and approve the Snipwell prompt.
 
-You can check the download first: `Get-FileHash .\snipwell-1.3.0.mcpb -Algorithm SHA256` should give `ecdf8acdfa1c2468d991b620983d71d37954eea7951943b5b7f8a8204426eaa7`.
+You can check the download first: `Get-FileHash .\snipwell-1.3.2.mcpb -Algorithm SHA256` should give `f7adfdf4cfedc42aaf81ec2ac05cc78bb8075c11a04ed9e3b2af6875be872b6b`.
 
 **Claude Desktop: edit the config instead**
 

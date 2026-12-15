@@ -8,13 +8,13 @@
     "source": "github"
   },
   "websiteUrl": "https://github.com/KrishnaDistributedcomputing/snipwell",
-  "version": "1.3.0",
+  "version": "1.3.2",
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.0/snipwell-1.3.0.mcpb",
-      "version": "1.3.0",
-      "fileSha256": "ecdf8acdfa1c2468d991b620983d71d37954eea7951943b5b7f8a8204426eaa7",
+      "identifier": "https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.2/snipwell-1.3.2.mcpb",
+      "version": "1.3.2",
+      "fileSha256": "f7adfdf4cfedc42aaf81ec2ac05cc78bb8075c11a04ed9e3b2af6875be872b6b",
       "transport": {
         "type": "stdio"
       }
