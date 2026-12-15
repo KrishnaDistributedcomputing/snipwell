@@ -18,6 +18,24 @@ flowchart LR
     classDef ext fill:#F1F1F4,stroke:#6B6B7B,stroke-width:1.5px,color:#222233
 ```
 
+## 1.3.2 (December 15, 2026)
+
+### Improved: a clear, animated selection outline
+When you drag to choose what to capture, the outline is now easy to see on any background. It is a 2-pixel border made of white and black dashes that move around the selection like marching ants, so it stands out on light and dark content alike.
+
+- The dashes keep moving while you drag and after you let go, until the capture is taken.
+- The same outline is used when you hover a window to pick it, and when you choose an area for a video recording.
+- The outline no longer flickers. Snipwell now redraws only the edges and the crosshair as you move, instead of the whole screen.
+
+### Fixed: copying an edited picture now keeps your arrows and other marks
+Copying a capture from the Editor used to copy only the file path, or the original picture without your markup. Now the **Copy** button, **Ctrl+C** and the right-click menu copy the picture exactly as you see it, at full size, with every arrow, shape, text box, highlight, blur, pixelate, numbered step and crop included. Paste it into Paint, Word, Outlook, Teams, a browser or any other app that accepts pictures.
+
+- The Editor toolbar has a new **Copy** button with an icon, and a "Copied to clipboard" message appears when it works. The old file-path copy is now called **Copy path**.
+- **Save copy** saves the same full-size picture with all your marks.
+- In the **Library**, the new **Copy** button copies the selected capture. If you saved an annotated copy of it, that version is copied.
+- If another program is using the clipboard at that moment, Snipwell tries again for about a second before it gives up.
+- The automatic copy right after a capture is unchanged: it copies the new, unedited picture when "Copy to clipboard" is on.
+
 ## 1.3.1 (December 14, 2026)
 
 ### Fixed: Snipwell didn't open on some PCs

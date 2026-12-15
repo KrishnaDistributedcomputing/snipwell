@@ -11,6 +11,24 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 - **Captures stay on your PC**, in folders you control.
 - **A SHA-256 checksum is published for every release**, so you can check your download.
 
+## What's new in 1.3.2
+
+### Improved: a clear, animated selection outline
+When you drag to choose what to capture, the outline is now easy to see on any background. It is a 2-pixel border made of white and black dashes that move around the selection like marching ants, so it stands out on light and dark content alike.
+
+- The dashes keep moving while you drag and after you let go, until the capture is taken.
+- The same outline is used when you hover a window to pick it, and when you choose an area for a video recording.
+- The outline no longer flickers. Snipwell now redraws only the edges and the crosshair as you move, instead of the whole screen.
+
+### Fixed: copying an edited picture now keeps your arrows and other marks
+Copying a capture from the Editor used to copy only the file path, or the original picture without your markup. Now the **Copy** button, **Ctrl+C** and the right-click menu copy the picture exactly as you see it, at full size, with every arrow, shape, text box, highlight, blur, pixelate, numbered step and crop included. Paste it into Paint, Word, Outlook, Teams, a browser or any other app that accepts pictures.
+
+- The Editor toolbar has a new **Copy** button with an icon, and a "Copied to clipboard" message appears when it works. The old file-path copy is now called **Copy path**.
+- **Save copy** saves the same full-size picture with all your marks.
+- In the **Library**, the new **Copy** button copies the selected capture. If you saved an annotated copy of it, that version is copied.
+- If another program is using the clipboard at that moment, Snipwell tries again for about a second before it gives up.
+- The automatic copy right after a capture is unchanged: it copies the new, unedited picture when "Copy to clipboard" is on.
+
 ## What's new in 1.3.1
 
 ### Fixed: Snipwell didn't open on some PCs
@@ -77,14 +95,14 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## 1. Install and verify
 
-1. Download `Snipwell-Setup-1.3.1.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.1.exe).
+1. Download `Snipwell-Setup-1.3.2.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.2.exe).
 2. **Verify it (recommended).** In PowerShell, in the folder you saved it to, run:
 
    ```powershell
-   Get-FileHash .\Snipwell-Setup-1.3.1.exe -Algorithm SHA256
+   Get-FileHash .\Snipwell-Setup-1.3.2.exe -Algorithm SHA256
    ```
 
-   The result must be `ca615e198d42a7200b12b2ed6a8fda89b5c09973fbaa79348c123578a281c608`. If it is different, do not run the file.
+   The result must be `c1100b15ccde53af3dad08713fa1fb1743ca483cd5f9ad95d94aac35f2282ef1`. If it is different, do not run the file.
 3. Double-click the installer. The installer is not code-signed yet, so Windows SmartScreen may show **Windows protected your PC**. If the checksum matched, click **More info**, then **Run anyway**.
 4. Follow the installer. It does not need administrator rights and installs to `%LOCALAPPDATA%\Programs\Snipwell`. It adds a Start menu shortcut, and offers an optional desktop shortcut.
 5. Leave **Launch Snipwell** ticked on the last page, or start it from the Start menu.

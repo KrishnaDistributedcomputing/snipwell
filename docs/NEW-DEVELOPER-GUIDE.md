@@ -90,7 +90,7 @@ flowchart LR
 
 **Step 2.1. Download and verify**
 
-- **Do:** download `Snipwell-Setup-1.3.1.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). In PowerShell, in that folder, run `Get-FileHash .\Snipwell-Setup-1.3.1.exe -Algorithm SHA256` and compare the result with the checksum on the release page.
+- **Do:** download `Snipwell-Setup-1.3.2.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). In PowerShell, in that folder, run `Get-FileHash .\Snipwell-Setup-1.3.2.exe -Algorithm SHA256` and compare the result with the checksum on the release page.
 - **Why:** the checksum proves the file you downloaded is the one that was published.
 - **See:** a 64-character hash. If it is different, do not run the file.
 
