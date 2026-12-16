@@ -56,7 +56,7 @@ Snipwell comes in two forms. Both contain the same program files, including `sni
 
 | | Installer | MSIX package |
 | --- | --- | --- |
-| File | `Snipwell-Setup-1.3.2.exe` (built with Inno Setup) | `Snipwell.msix` (and `Snipwell.msixupload` for the Store) |
+| File | `Snipwell-Setup-1.3.12.exe` (built with Inno Setup) | `Snipwell.msix` (and `Snipwell.msixupload` for the Store) |
 | Installs for | The current user only (the installer asks for no administrator rights) | The user who installs it, from the Store or with `Add-AppxPackage` |
 | Default location | `%LOCALAPPDATA%\Programs\Snipwell` | The Windows package store |
 | Minimum Windows | Windows 10 version 1809 (build 17763) | Windows 10 version 2004 (build 19041) |
@@ -88,9 +88,9 @@ flowchart TD
 The installer is an Inno Setup program. Inno Setup provides its own standard command-line switches, and Snipwell's setup script does not change them. Its script marks the "Launch Snipwell" step to be skipped in silent mode, so silent installs are expected to work. Test these on a pilot PC first:
 
 ```text
-Snipwell-Setup-1.3.2.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
-Snipwell-Setup-1.3.2.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR="C:\Users\<user>\AppData\Local\Programs\Snipwell"
-Snipwell-Setup-1.3.2.exe /SILENT /LOG="C:\Temp\snipwell-setup.log"
+Snipwell-Setup-1.3.12.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+Snipwell-Setup-1.3.12.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR="C:\Users\<user>\AppData\Local\Programs\Snipwell"
+Snipwell-Setup-1.3.12.exe /SILENT /LOG="C:\Temp\snipwell-setup.log"
 ```
 
 - It installs for the user who runs it. It does not ask for administrator rights.

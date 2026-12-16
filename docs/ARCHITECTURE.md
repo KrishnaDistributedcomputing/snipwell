@@ -277,7 +277,7 @@ The Store package (MSIX) contains two application entries:
 - **Snipwell** (`Snipwell.exe`), the visible app with a start-up task.
 - **SnipwellMcp** (`snipwell-mcp.exe`), hidden from the Start menu (`AppListEntry="none"`), allowed to run several copies at once (`SupportsMultipleInstances`), with a console execution alias named `snipwell-mcp.exe`.
 
-The alias puts `snipwell-mcp.exe` on the PATH so an assistant can start it with working stdin and stdout. The installer build (`Snipwell-Setup-1.3.2.exe`) installs the same files to `%LOCALAPPDATA%\Programs\Snipwell` without needing the alias; assistants use the full path instead.
+The alias puts `snipwell-mcp.exe` on the PATH so an assistant can start it with working stdin and stdout. The installer build (`Snipwell-Setup-1.3.12.exe`) installs the same files to `%LOCALAPPDATA%\Programs\Snipwell` without needing the alias; assistants use the full path instead.
 
 ```mermaid
 flowchart LR

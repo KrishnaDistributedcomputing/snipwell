@@ -7,9 +7,11 @@ flowchart LR
     A["1.0.0<br/>13 Dec<br/>First release"] --> B["1.1.0<br/>13 Dec<br/>AI assistant connector,<br/>new name Snipwell"]
     B --> C["1.2.0<br/>14 Dec<br/>Clean window capture,<br/>one-click Connect"]
     C --> D["1.3.0<br/>Dec, pending<br/>19 tools, edit_capture,<br/>admin policy"]
-    D -.-> E["1.4 planned<br/>Recording and<br/>scroll capture"]
+    D --> F["1.3.12<br/>16 Dec<br/>UI Spec Sheet,<br/>modern light look"]
+    F -.-> E["1.4 planned<br/>Recording and<br/>scroll capture"]
     class A,B,C safe
     class D core
+    class F core
     class E ext
     classDef core fill:#E8F1FF,stroke:#2F6FDB,stroke-width:1.5px,color:#0B1F44
     classDef safe fill:#E6F6EC,stroke:#2E8B57,stroke-width:1.5px,color:#0B3D20
@@ -17,6 +19,45 @@ flowchart LR
     classDef bad fill:#FDE8E8,stroke:#C73B3B,stroke-width:1.5px,color:#4A0F0F
     classDef ext fill:#F1F1F4,stroke:#6B6B7B,stroke-width:1.5px,color:#222233
 ```
+
+## 1.3.12 (December 16, 2026)
+
+### New: UI Spec Sheet, made on your PC
+Snipwell can read a capture and turn it into a design-handoff spec sheet. Everything runs on your PC: nothing is uploaded and there is no telemetry. Open it with the **UI Spec** button in the Editor toolbar, or right-click a capture in Recent captures or the Library and choose **UI Spec Sheet...**.
+
+- **Overview:** size, aspect ratio, orientation and the 4px / 8px spacing grid it detects.
+- **Colours:** a palette with roles (canvas, card, primary and secondary text, accents, borders), named as W3C Design Tokens (DTCG 2025.10), with hex, RGB and screen area. Click a swatch to copy its hex value.
+- **Contrast:** WCAG 2.2 checks (AA and AAA for normal and large text, 3:1 for controls), with a suggested fix for each pair that fails.
+- **Type scale:** heading, subheading, body and caption sizes, estimated from on-device text recognition.
+- **Layout:** header, sidebar, main content, cards, gaps and padding, plus a list of the text on screen and a UI rules checklist.
+- **Save it your way:** **Save .md** writes `<name>.ui-spec.md` next to the capture in one click. The JSON tab saves design tokens (`<name>.ui-spec.tokens.json`), the **Figma** tab saves `<name>.figma-tokens.json` with hex colours and plain pixel numbers for importing variables, and the AI Prompt tab saves a ready-to-paste handoff prompt.
+
+Text recognition can misread very small labels, and font sizes are estimates (about 1 to 2 px).
+
+### New: a modern light look
+- The main window has a soft light background with white rounded cards, clearer headings and consistent spacing, with Snipwell teal as the accent.
+- The menu on the left shows icons with labels. In a narrow window it becomes tabs along the top, and in a very small window an icon strip.
+- The Capture page has a clean status strip, a Quick Capture / Image / Video switch, a larger Capture button and a "More ways to capture" row.
+
+### New: a light mini window that gets out of the way
+- The small, fast capture window ("mini window") uses the same light look. Snipwell can start in it (**Start in mini window**).
+- It hides before the screen is captured, whether you start from the mini window, the capture shortcut or a preset, and comes back when the capture is saved or cancelled.
+
+### Editor: undo, colours and moving boxes
+- **Undo and redo** work like other Windows apps: **Ctrl+Z** removes the last arrow, box or other mark, and **Ctrl+Y** or **Ctrl+Shift+Z** brings it back. There are Undo and Redo buttons too.
+- **Colour** is a simple dropdown of preset colours.
+- **Move boxes** by dragging their edge. Moves can be undone too.
+
+### Right-click a capture in Recent captures or the Library
+Choose **Copy image**, **Delete image** (it goes to the Recycle Bin, so you can restore it), **Change metadata** (edit its tags) or **UI Spec Sheet...**.
+
+### Fixed
+- The Editor no longer crashes when it opens some captures.
+- Boxes drawn up to the edge of a picture are no longer cut off.
+- The Recent captures and Library layouts fit small and large windows.
+
+### Under the hood
+The app's code was cleaned up: duplicated helpers were merged, and code that was no longer used was removed. Nothing you use changed.
 
 ## 1.3.2 (December 15, 2026)
 
