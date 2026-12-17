@@ -150,7 +150,7 @@ The tool can filter by tag, tags, requirement and text, and returns each match's
 
 The extension also registers Snipwell's local connector, `snipwell-mcp.exe`, with VS Code as an MCP server, so an assistant can ask Snipwell to capture windows and screens.
 
-1. Install Snipwell 1.3 or newer for Windows 10 or 11.
+1. Install Snipwell 1.3 or newer for Windows 10 or 11 (the current release is 1.3.12).
 2. In Snipwell, open **Settings > AI assistants** and turn on **Let AI assistants use Snipwell**. It is off by default.
 3. Run **Snipwell: Check status**.
 4. Open Copilot Chat, choose **Agent** mode, and make sure the Snipwell tools are enabled.

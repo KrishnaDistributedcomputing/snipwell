@@ -2,7 +2,7 @@
 
 This guide takes a developer who has never used Snipwell from a fresh Windows PC to writing a spec with tagged screenshots in VS Code, and to letting an AI assistant take screenshots with their permission. Every step says **what to do**, **why** it matters, and **what you should see**.
 
-It covers Snipwell 1.3 and the VS Code extension 0.2.3. If you only want to use the Snipwell app yourself, the [user guide](GUIDE.md) is shorter.
+It covers Snipwell 1.3.12 and the VS Code extension 0.2.3. If you only want to use the Snipwell app yourself, the [user guide](GUIDE.md) is shorter.
 
 ## Contents
 

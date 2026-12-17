@@ -1,6 +1,6 @@
 # Snipwell security
 
-This page explains how Snipwell protects you and your PC when you let an AI assistant use it, what it will never do, what it stores, and where its limits are. It is written for users, IT administrators and security reviewers, and it describes Snipwell 1.3. Items marked **New in 1.3** arrived in that release.
+This page explains how Snipwell protects you and your PC when you let an AI assistant use it, what it will never do, what it stores, and where its limits are. It is written for users, IT administrators and security reviewers, and it describes Snipwell 1.3.12 (the current release). Items marked **New in 1.3** arrived in that release.
 
 **In one paragraph.** The AI assistant connector (`snipwell-mcp.exe`) is off until you turn it on. It talks to your assistant over stdin and stdout only, with no network port and no network calls. Every capture shows a Snipwell prompt that you answer first. It can only read and write inside your Snipwell captures folder. It never clicks, types, scrolls or controls other apps. Every request is written to a local activity log. IT can lock any part of it with Group Policy.
 

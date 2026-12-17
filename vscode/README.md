@@ -117,6 +117,8 @@ For a step-by-step picture guide, see [Install the VS Code extension](https://gi
 
 ## Requirements
 
+The current Snipwell Windows app release is **1.3.12**, on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest).
+
 - VS Code 1.101 or newer.
 - For the Snipwell connection and status features: Windows 10 or 11 (64-bit) and [Snipwell 1.3 or newer](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). The spec features work with image files on any platform; recent Snipwell captures and clipboard images are Windows features.
 - An open folder or workspace for spec images.

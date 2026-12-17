@@ -194,7 +194,7 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## Download
 
-**[Download Snipwell-Setup-1.3.12.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.12.exe)** (Windows x64, 39 MB, 40,909,233 bytes). Earlier versions are on the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases): [1.1.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.1.0), and [1.0.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) under its old name, Krishna Capture.
+**[Download Snipwell-Setup-1.3.12.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.12.exe)** (Windows x64, 39 MB, 40,909,233 bytes). This is the only installer offered for download. The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions, but their older installers have been removed.
 
 All releases: https://github.com/KrishnaDistributedcomputing/snipwell/releases
 
@@ -219,7 +219,9 @@ The Connect screenshot is from Snipwell 1.2.0. The Capture, Settings, About & He
 - **Edit** with arrows, lines, shapes, numbered steps, highlighter, pen, text, callouts, tags, crop, and **Blur and Pixelate** to hide private details.
 - **Record** the screen as an H.264 MP4.
 - **Copy Text (OCR)** from anywhere on screen, using Windows OCR on your PC.
-- **Mini window**: a small always-on-top panel for capturing without the main window.
+- **Mini window**: a small, light, always-on-top panel for capturing without the main window. It hides while the screen is captured.
+- **UI Spec Sheet**: turn a capture into a design spec with colours, contrast checks, text sizes and layout, saved as Markdown, design tokens (JSON), Figma tokens or an AI handoff prompt. Made on your PC.
+- **Modern light look** for the main window and the mini window.
 - **Library** of all your captures with search and tags.
 - **AI assistant connector**: assistants can capture, read and annotate your screen with your permission (see below).
 - Optional offline **voice commands**, nine skins, and adjustable text size.

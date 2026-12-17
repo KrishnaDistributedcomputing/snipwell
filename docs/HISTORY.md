@@ -110,7 +110,7 @@ Agents need to see the screen, but raw screen access is a poor fit for that:
 
 **Structured, consented, auditable capture** means the agent asks for a specific thing (one window, one area), the person approves it, the tool limits what the agent can reach, and every request is recorded.
 
-Snipwell answers this with a local MCP connector, `snipwell-mcp.exe`, and these safeguards (Snipwell 1.2):
+Snipwell answers this with a local MCP connector, `snipwell-mcp.exe`, and these safeguards (Snipwell 1.2 and later, including the current 1.3.12):
 
 | Need | How Snipwell handles it |
 | --- | --- |

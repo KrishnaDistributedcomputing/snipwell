@@ -6,7 +6,7 @@ All notable changes to Snipwell, newest first. Version numbers follow the patter
 flowchart LR
     A["1.0.0<br/>13 Dec<br/>First release"] --> B["1.1.0<br/>13 Dec<br/>AI assistant connector,<br/>new name Snipwell"]
     B --> C["1.2.0<br/>14 Dec<br/>Clean window capture,<br/>one-click Connect"]
-    C --> D["1.3.0<br/>Dec, pending<br/>19 tools, edit_capture,<br/>admin policy"]
+    C --> D["1.3.0<br/>14 Dec<br/>19 tools, edit_capture,<br/>admin policy"]
     D --> F["1.3.12<br/>16 Dec<br/>UI Spec Sheet,<br/>modern light look"]
     F -.-> E["1.4 planned<br/>Recording and<br/>scroll capture"]
     class A,B,C safe
@@ -97,7 +97,7 @@ You can turn this off under **Capture > Hide Snipwell while capturing**. It's on
 ### Fixed: Start with Windows in the Microsoft Store version
 In the Microsoft Store (packaged) version, turning on "Start with Windows" could create a startup entry that doesn't work. That version now leaves startup to Windows: turn Snipwell on or off under **Windows Settings > Apps > Startup**. The installer version still uses the Snipwell setting.
 
-## 1.3.0 (December 2026, release pending)
+## 1.3.0 (14 December 2026)
 
 ### Added
 - **Agent tools for AI assistants.** `get_capabilities`, `edit_capture` (21 operations including numbered steps, callouts, spotlight, magnify, redaction by text or by kind such as email and card numbers, crop, resize and rotate; boxes can follow on-screen text), `compare_captures`, `sample_colors`, `search_captures`, `update_capture`, `delete_capture` (Recycle Bin only), `export`, `open_in_snipwell` and `copy_to_clipboard`.

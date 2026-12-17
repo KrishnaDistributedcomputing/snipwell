@@ -7,7 +7,7 @@ It builds on two other documents and does not replace them:
 - [VS Code and Visual Studio security](VSCODE-SECURITY.md): Workspace Trust, MCP trust, tool approvals and MCP policies in the editors.
 - [Snipwell security](SECURITY.md): the threat model, consent design, sandbox, rate limits and audit log.
 
-If anything here seems to differ from those two, they are the reference. The Snipwell policy names, switches and file names below come from the Snipwell 1.3 documentation and code. The VS Code setting names were checked against the VS Code documentation and policy list (VS Code 1.150 was used for testing). Where a name or format could not be verified, this guide says so (see [Things not verified](#things-not-verified)).
+If anything here seems to differ from those two, they are the reference. The Snipwell policy names, switches and file names below come from the Snipwell 1.3.12 documentation and code. The VS Code setting names were checked against the VS Code documentation and policy list (VS Code 1.150 was used for testing). Where a name or format could not be verified, this guide says so (see [Things not verified](#things-not-verified)).
 
 ## Contents
 

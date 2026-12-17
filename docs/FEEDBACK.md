@@ -50,7 +50,7 @@ flowchart TD
 
 A good report lets someone repeat the problem. The bug form asks for these, and you can copy them from this list:
 
-1. **Snipwell version.** For example 1.3.0. See [how to find each detail](#how-to-find-each-detail).
+1. **Snipwell version.** For example 1.3.12. See [how to find each detail](#how-to-find-each-detail).
 2. **How you installed it.** The installer or the Store (MSIX) package.
 3. **Windows version and build.** For example Windows 11 version 24H2, build 26100.
 4. **What you did, step by step.** Number the steps. Say which capture mode, hotkey or button you used.

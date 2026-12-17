@@ -25,9 +25,9 @@ Red boxes in the pictures mark what to click or look at.
 ## 1. Before you start
 
 1. **Install Visual Studio Code.** You need VS Code 1.101 or newer. Download it from [code.visualstudio.com](https://code.visualstudio.com/).
-2. **Install the Snipwell app (Windows).** The spec image features of the extension work on any platform, but the Snipwell connection needs Windows 10 or 11 and [Snipwell 1.3.0 or newer](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). On the release page, download **Snipwell-Setup-1.3.2.exe**, check its SHA-256 as described in the [README](../README.md#verify-the-download), and run it. If you also plan to install the extension from a file (Method C), download **snipwell-0.2.3.vsix** from the same page.
+2. **Install the Snipwell app (Windows).** The spec image features of the extension work on any platform, but the Snipwell connection needs Windows 10 or 11 and [Snipwell 1.3.12, the current release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). On the release page, download **Snipwell-Setup-1.3.12.exe**, check its SHA-256 as described in the [README](../README.md#verify-the-download), and run it. If you also plan to install the extension from a file (Method C), download **snipwell-0.2.3.vsix** from the same page.
 
-![The Snipwell 1.3.0 release page, with the Windows installer and the VS Code extension file marked](images/install-vscode/01-release-downloads.png)
+![An earlier Snipwell release page, with the Windows installer and the VS Code extension file marked. The current download is on the latest release, Snipwell 1.3.12](images/install-vscode/01-release-downloads.png)
 
 *The release page. The red boxes mark the Windows installer and the .vsix file for the extension.*
 

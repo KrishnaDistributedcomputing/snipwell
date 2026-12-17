@@ -1,6 +1,6 @@
 # Capture guide: take an image, and where it goes
 
-A step-by-step guide to every way Snipwell captures an image, and then how captures are stored and organised on your PC. It describes version 1.3 and only features that are in it. For the full tour of the app, see the [User guide](GUIDE.md). For assistant tools, see the [Tools reference](TOOLS-REFERENCE.md).
+A step-by-step guide to every way Snipwell captures an image, and then how captures are stored and organised on your PC. It describes Snipwell 1.3.12 and only features that are in it. For the full tour of the app, see the [User guide](GUIDE.md). For assistant tools, see the [Tools reference](TOOLS-REFERENCE.md).
 
 - [1. Before you start](#1-before-you-start)
 - [2. Pick a way to capture](#2-pick-a-way-to-capture)
@@ -117,7 +117,7 @@ Scrolling capture is something Snipwell does for you, in the app. AI assistants 
 
 ### 3.7 The mini window
 
-The mini window is a small panel that stays on top, so you can capture without the main window.
+The mini window is a small, light panel that stays on top, so you can capture without the main window.
 
 1. Click **Mini window** on the Capture page. (To start with it every time, turn on **Settings > Start in mini window**.)
 2. Choose **Image** or **Video**, then **Region**, **Window** or **Fullscreen**. (Video always records a region.)
@@ -192,6 +192,8 @@ flowchart TD
 3. Click **Save copy** to write the marked-up image as a **new PNG next to the original**, named like `Snipwell 13 Dec 2026 3.14 PM_annotated.png`. If that name exists, Windows adds a number.
 4. **Save project** (in the **...** menu) writes an editable `.kcap` file next to the image, so you can keep editing later.
 5. **Copy path** copies the file's path as text. **Open folder** shows the file in File Explorer.
+6. **Copy** in the Editor toolbar (or **Ctrl+C**) copies the picture as you see it, with your marks, so you can paste it into other apps. **Ctrl+Z** undoes the last mark and **Ctrl+Y** redoes it.
+7. **UI Spec** in the Editor toolbar opens the **UI Spec Sheet** for the capture: colours, contrast, text sizes and layout, which you can save as Markdown, design tokens (JSON), Figma tokens or an AI handoff prompt.
 
 ## 5. Where captures are stored
 
@@ -362,6 +364,7 @@ Open the **Library** page (or press **Ctrl+Shift+L**). It shows your recent capt
 - **Double-click** a thumbnail to open it in the Editor.
 - **Rename** changes the file name of the selected image.
 - **Delete** removes it (see below).
+- **Right-click** a thumbnail in the Library or in Recent captures to choose **Copy image**, **Delete image**, **Change metadata** (edit its tags) or **UI Spec Sheet...**.
 
 ### Search by an assistant
 

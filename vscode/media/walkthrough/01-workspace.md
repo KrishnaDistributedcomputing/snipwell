@@ -1,5 +1,7 @@
 # Open your spec workspace
 
+This walkthrough is part of Snipwell for VS Code 0.2.3. The current Snipwell Windows app is 1.3.12.
+
 Spec images and their metadata are kept **in your workspace**, so they travel with your repository.
 
 1. Open the folder that holds your spec (File > Open Folder).

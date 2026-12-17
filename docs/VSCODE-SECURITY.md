@@ -2,7 +2,7 @@
 
 This page explains how to set up VS Code and Visual Studio 2022 so that AI assistants use Snipwell safely, and how the editors' controls work together with Snipwell's own controls. It is written for individual developers and for administrators who manage developer machines.
 
-Setting names were checked against the VS Code documentation and the VS Code policy list on 14 December 2026. VS Code changes quickly; where a name or behaviour depends on the version, the version is stated. The extension covered here is **Snipwell for VS Code 0.2.2**.
+Setting names were checked against the VS Code documentation and the VS Code policy list on 14 December 2026. VS Code changes quickly; where a name or behaviour depends on the version, the version is stated. The extension covered here is **Snipwell for VS Code 0.2.3**, used with the Snipwell app 1.3.12.
 
 ## Contents
 

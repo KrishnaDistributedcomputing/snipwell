@@ -1,6 +1,6 @@
 # Snipwell troubleshooting
 
-Problems people have actually run into with Snipwell and its AI assistant connector, with the cause and the fix for each. Start with the decision tree, then jump to the section that matches what you see.
+Problems people have actually run into with Snipwell and its AI assistant connector, with the cause and the fix for each. Start with the decision tree, then jump to the section that matches what you see. This page covers Snipwell 1.3.12.
 
 - [1. Quick checks](#1-quick-checks)
 - [2. My assistant does not see Snipwell](#2-my-assistant-does-not-see-snipwell)

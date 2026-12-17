@@ -1,6 +1,6 @@
 # Snipwell examples
 
-Practical examples for using Snipwell 1.3 with an AI assistant: what to ask, what the assistant sends, how to set up a client, how administrators can turn the feature off, and what each error means.
+Practical examples for using Snipwell 1.3.12 with an AI assistant: what to ask, what the assistant sends, how to set up a client, how administrators can turn the feature off, and what each error means.
 
 Everything here runs on your PC. Snipwell's connector (`snipwell-mcp.exe`) is a local program that your assistant starts. It opens no network port, and every capture shows a Snipwell prompt that you answer first.
 

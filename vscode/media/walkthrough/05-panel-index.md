@@ -1,5 +1,7 @@
 # Browse spec images and generate the figure index
 
+Part of Snipwell for VS Code 0.2.3, which works with the Snipwell Windows app 1.3.12.
+
 - Open the **Snipwell** icon in the Activity Bar. The **Spec images** panel groups images **by tag** or **by requirement**. Use the filter button to search, and click an image to preview it.
 - Right-click an image to edit its metadata, rename its id (references in markdown are updated after you confirm) or delete it (moved to the Recycle Bin after you confirm).
 - Run **Snipwell: Generate figure index**. It writes or updates a table of all spec images (id, title, tags, requirement, used-in files) in `specs/figures.md`.

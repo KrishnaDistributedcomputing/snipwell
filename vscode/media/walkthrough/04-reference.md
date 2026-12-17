@@ -1,5 +1,7 @@
 # Reference the image in spec.md
 
+Part of Snipwell for VS Code 0.2.3, which works with the Snipwell Windows app 1.3.12.
+
 1. Open your spec, for example `specs/login-flow.md`.
 2. Type `snip:` and pick an id from the list. The extension inserts a standard markdown image:
    `![Login error](assets/login-error.png "snip:login-error")`

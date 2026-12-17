@@ -1,6 +1,6 @@
 # Capture the screen with Snipwell
 
-1. Install Snipwell 1.3 or newer from the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest) if you haven't.
+1. Install Snipwell 1.3.12 (the current release) or newer from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest) if you haven't.
 2. Press **PrintScreen** (the default key) and drag an area, or press **Space** and click a window.
 3. Snipwell saves the capture in its captures folder, usually `Pictures\Snipwell`.
 

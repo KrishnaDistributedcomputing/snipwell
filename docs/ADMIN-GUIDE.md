@@ -1,6 +1,6 @@
 # Snipwell administrator guide
 
-This guide is for IT administrators who deploy Snipwell on managed Windows PCs and want to control how AI assistants can use it. It describes Snipwell 1.3. Items marked **New in 1.3** arrived in that release.
+This guide is for IT administrators who deploy Snipwell on managed Windows PCs and want to control how AI assistants can use it. It describes Snipwell 1.3.12 (the current release). Items marked **New in 1.3** arrived in that release.
 
 **Short version.** Snipwell is offline and collects no data. Its AI assistant connector is off by default. You decide whether to allow it at all, which tools it may offer, and which sensitive actions are permitted, with registry values that you can deploy with Group Policy or Intune. A policy value always wins over the user's own setting.
 

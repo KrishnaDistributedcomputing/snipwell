@@ -1,6 +1,6 @@
 # VS Code extension release assets
 
-The extension package is attached to a GitHub release. It is not committed to the repository.
+The extension package is attached to a GitHub release (currently [Snipwell 1.3.12](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest), next to the Windows installer). It is not committed to the repository.
 
 | Asset | Version | Size (bytes) | SHA-256 |
 | --- | --- | --- | --- |

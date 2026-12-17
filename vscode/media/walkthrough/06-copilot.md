@@ -1,5 +1,7 @@
 # Ask Copilot to find tagged screenshots
 
+Part of Snipwell for VS Code 0.2.3, which works with the Snipwell Windows app 1.3.12.
+
 1. Open Copilot Chat in **Agent** mode.
 2. Make sure the **Find Snipwell spec images** tool (`#specImages`) is enabled in the tools list.
 3. Ask, for example: **"Find the screenshots tagged login"** or **"Which spec images cover REQ-12? Cite them in the spec."**

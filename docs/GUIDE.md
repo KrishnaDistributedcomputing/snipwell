@@ -243,7 +243,7 @@ Tips: Pixelate is the strongest choice for short text such as card numbers and p
 
 **Zoom.** Use the zoom slider, the **Fit** button (Ctrl+0) or **100%** (Ctrl+1). Small images are never enlarged past 100% when fitting.
 
-**Undo and redo.** Ctrl+Z and Ctrl+Y, or the buttons in the **...** menu. **Flatten** (Ctrl+Alt+F) merges the annotations into the image.
+**Undo and redo.** Ctrl+Z and Ctrl+Y (or Ctrl+Shift+Z), or the Undo and Redo buttons. **Colour** is a simple dropdown of preset colours. **Move boxes** by dragging their edge; a move can be undone too. **Flatten** (Ctrl+Alt+F) merges the annotations into the image.
 
 ## 5. Copy, save and export
 
@@ -252,10 +252,12 @@ Tips: Pixelate is the strongest choice for short text such as card numbers and p
 - **Save copy** writes the annotated image as a new PNG next to the original, named like `Snipwell 13 Dec 2026 3.14 PM_annotated.png`. It includes your text, arrows, shapes, Blur and Pixelate. The original is not changed.
 - **Copy path** copies the file's path. **Open folder** shows it in File Explorer.
 - **Save project** (in the **...** menu) writes an editable `.kcap` file (the image plus the annotation list) so you can keep editing later.
+- **Copy** in the Editor toolbar, **Ctrl+C** and the Editor right-click menu copy the picture as you see it, with all your marks, so you can paste it into other apps.
+- **UI Spec Sheet**: the **UI Spec** button in the Editor toolbar turns the capture into a design spec (see [What's new in 1.3.12](#whats-new-in-1312)).
 
 ## 6. The mini window
 
-The mini window is a small always-on-top panel for capturing without the main window.
+The mini window is a small, light, always-on-top panel for capturing without the main window.
 
 - Open it with the **Mini window** button on the Capture page. To start with it every time, turn on **Settings > Start in mini window**.
 - **Image / Video** switches what the big round button does.
@@ -283,7 +285,7 @@ Recordings are H.264 MP4 files made with the Windows media encoder. The control 
 
 ## 9. The Library
 
-The Library shows every capture, newest first. Search matches names, tags and folders, and you can group by folder or by month. Click a thumbnail to select it, double-click to open it in the Editor, and use **Rename** or **Delete** for the selected file. Delete moves the image and its tag file to the Recycle Bin; Rename renames both.
+The Library shows every capture, newest first. Search matches names, tags and folders, and you can group by folder or by month. Click a thumbnail to select it, double-click to open it in the Editor, and use **Rename** or **Delete** for the selected file. Right-click a capture in the Library or in Recent captures to choose **Copy image**, **Delete image**, **Change metadata** (edit its tags) or **UI Spec Sheet...**. Delete moves the image and its tag file to the Recycle Bin; Rename renames both.
 
 ## 10. Keyboard shortcuts
 
@@ -347,7 +349,7 @@ Snipwell is the new name of Krishna Capture (version 1.0.0). To upgrade:
 2. Start Snipwell. On first run it copies your settings from `%APPDATA%\Krishna Capture`, your logs and history from `%LOCALAPPDATA%\Krishna Capture`, and your captures from `Pictures\Krishna Capture` into new `Snipwell` folders.
 3. Nothing is deleted. The old folders stay where they are. Once you have checked that your captures are in `Pictures\Snipwell`, you can delete the old folder yourself.
 
-If you chose your own capture folder in Settings, Snipwell keeps using it. Version 1.0.0 stays available on the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) if you ever need it.
+If you chose your own capture folder in Settings, Snipwell keeps using it. The [1.0.0 release notes](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) stay on the releases page, but the old 1.0.0 installer is no longer offered; use the current 1.3.12 installer.
 
 ## 16. Hands-on practice (10 minutes)
 

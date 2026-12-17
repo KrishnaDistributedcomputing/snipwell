@@ -1,6 +1,6 @@
 # Snipwell frequently asked questions
 
-Short answers about Snipwell and its AI assistant connector. They describe version 1.3. For detail, follow the links.
+Short answers about Snipwell and its AI assistant connector. They describe Snipwell 1.3.12. For detail, follow the links.
 
 - [The basics](#the-basics)
 - [Privacy and safety](#privacy-and-safety)
@@ -184,6 +184,10 @@ Not yet, at the time of writing. On PCs that block unsigned programs, use the St
 ### What is new in 1.3?
 
 The full agentic toolkit: 10 new tools (`get_capabilities`, `edit_capture`, `compare_captures`, `sample_colors`, `search_captures`, `update_capture`, `delete_capture`, `export`, `open_in_snipwell`, `copy_to_clipboard`), a richer `read_text`, structured results with stable error codes, retry keys, resources and prompts, new Settings switches and new Group Policy values. See [../CHANGELOG.md](../CHANGELOG.md).
+
+### What is the UI Spec Sheet?
+
+A feature of Snipwell 1.3.12 that reads a capture on your PC and writes a design spec: colours, WCAG contrast checks, estimated text sizes and layout. Open it with the **UI Spec** button in the Editor, or right-click a capture in Recent captures or the Library and choose **UI Spec Sheet...**. You can save it as Markdown, design tokens (JSON), Figma tokens or an AI handoff prompt. Nothing is uploaded.
 
 ### What is planned?
 
