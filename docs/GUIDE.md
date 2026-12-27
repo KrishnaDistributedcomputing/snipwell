@@ -11,6 +11,16 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 - **Captures stay on your PC**, in folders you control.
 - **A SHA-256 checksum is published for every release**, so you can check your download.
 
+## What's new in 1.3.13
+
+### Fixed: screen recording
+
+- **Recordings show up in the app.** Screen recordings are saved as MP4 files, and they now appear in Recent captures and the Library, marked as videos. Double-click a recording to open it in your video player.
+- **The recording bar shows properly.** While you record, the small bar at the top of the screen shows the timer and the Pause, Stop and Mute buttons without being cut off, including on displays with scaling.
+- **The Video option in the mini window** is no longer cut off.
+- **Recordings of a still screen keep their full length.** Before, recording a screen that did not change could give a very short video.
+
+
 ## What's new in 1.3.12
 
 ### New: UI Spec Sheet, made on your PC
@@ -134,14 +144,14 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## 1. Install and verify
 
-1. Download `Snipwell-Setup-1.3.12.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.12.exe).
+1. Download `Snipwell-Setup-1.3.13.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.13.exe).
 2. **Verify it (recommended).** In PowerShell, in the folder you saved it to, run:
 
    ```powershell
-   Get-FileHash .\Snipwell-Setup-1.3.12.exe -Algorithm SHA256
+   Get-FileHash .\Snipwell-Setup-1.3.13.exe -Algorithm SHA256
    ```
 
-   The result must be `23131f84cc745b952bd1b937e6e7bc4fc1040c59d55fa049b0366c96ccde7049`. If it is different, do not run the file.
+   The result must be `a135be91e7c85c3578e2e190f724c6951e079c33aa7e92ecd84faa0f4eb411f6`. If it is different, do not run the file.
 3. Double-click the installer. The installer is not code-signed yet, so Windows SmartScreen may show **Windows protected your PC**. If the checksum matched, click **More info**, then **Run anyway**.
 4. Follow the installer. It does not need administrator rights and installs to `%LOCALAPPDATA%\Programs\Snipwell`. It adds a Start menu shortcut, and offers an optional desktop shortcut.
 5. Leave **Launch Snipwell** ticked on the last page, or start it from the Start menu.
@@ -349,7 +359,7 @@ Snipwell is the new name of Krishna Capture (version 1.0.0). To upgrade:
 2. Start Snipwell. On first run it copies your settings from `%APPDATA%\Krishna Capture`, your logs and history from `%LOCALAPPDATA%\Krishna Capture`, and your captures from `Pictures\Krishna Capture` into new `Snipwell` folders.
 3. Nothing is deleted. The old folders stay where they are. Once you have checked that your captures are in `Pictures\Snipwell`, you can delete the old folder yourself.
 
-If you chose your own capture folder in Settings, Snipwell keeps using it. The [1.0.0 release notes](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) stay on the releases page, but the old 1.0.0 installer is no longer offered; use the current 1.3.12 installer.
+If you chose your own capture folder in Settings, Snipwell keeps using it. The [1.0.0 release notes](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) stay on the releases page, but the old 1.0.0 installer is no longer offered; use the current 1.3.13 installer.
 
 ## 16. Hands-on practice (10 minutes)
 

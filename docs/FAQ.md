@@ -1,6 +1,6 @@
 # Snipwell frequently asked questions
 
-Short answers about Snipwell and its AI assistant connector. They describe Snipwell 1.3.12. For detail, follow the links.
+Short answers about Snipwell and its AI assistant connector. They describe Snipwell 1.3.13. For detail, follow the links.
 
 - [The basics](#the-basics)
 - [Privacy and safety](#privacy-and-safety)

@@ -10,7 +10,7 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 
 | Get | Download |
 | --- | --- |
-| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.12.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.12.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.12.exe.sha256) |
+| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.13.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.13.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.13.exe.sha256) |
 | **Snipwell for VS Code (preview)** | [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.3.vsix) |
 
 All downloads are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
@@ -87,6 +87,16 @@ Snipwell has no telemetry and sends nothing from your PC, so GitHub Issues is ho
 - Security problems: do not use a public issue. See [docs/SECURITY.md](docs/SECURITY.md).
 
 Details are in [docs/FEEDBACK.md](docs/FEEDBACK.md).
+
+## What's new in 1.3.13
+
+### Fixed: screen recording
+
+- **Recordings show up in the app.** Screen recordings are saved as MP4 files, and they now appear in Recent captures and the Library, marked as videos. Double-click a recording to open it in your video player.
+- **The recording bar shows properly.** While you record, the small bar at the top of the screen shows the timer and the Pause, Stop and Mute buttons without being cut off, including on displays with scaling.
+- **The Video option in the mini window** is no longer cut off.
+- **Recordings of a still screen keep their full length.** Before, recording a screen that did not change could give a very short video.
+
 
 ## What's new in 1.3.12
 
@@ -194,7 +204,7 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## Download
 
-**[Download Snipwell-Setup-1.3.12.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.12.exe)** (Windows x64, 39 MB, 40,909,233 bytes). This is the only installer offered for download. The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions, but their older installers have been removed.
+**[Download Snipwell-Setup-1.3.13.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.13.exe)** (Windows x64, 39 MB, 40,910,312 bytes). This is the only installer offered for download. The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions, but their older installers have been removed.
 
 All releases: https://github.com/KrishnaDistributedcomputing/snipwell/releases
 
@@ -376,16 +386,16 @@ Organisations can block the feature with the Group Policy value `DisableAiAssist
 In PowerShell, in the folder where you saved the file:
 
 ```powershell
-Get-FileHash .\Snipwell-Setup-1.3.12.exe -Algorithm SHA256
+Get-FileHash .\Snipwell-Setup-1.3.13.exe -Algorithm SHA256
 ```
 
 The hash should be:
 
 ```
-23131f84cc745b952bd1b937e6e7bc4fc1040c59d55fa049b0366c96ccde7049
+a135be91e7c85c3578e2e190f724c6951e079c33aa7e92ecd84faa0f4eb411f6
 ```
 
-The same checksum is published as `Snipwell-Setup-1.3.12.exe.sha256` on the release page.
+The same checksum is published as `Snipwell-Setup-1.3.13.exe.sha256` on the release page.
 
 ## A note about SmartScreen
 

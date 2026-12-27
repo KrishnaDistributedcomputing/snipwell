@@ -8,10 +8,12 @@ flowchart LR
     B --> C["1.2.0<br/>14 Dec<br/>Clean window capture,<br/>one-click Connect"]
     C --> D["1.3.0<br/>14 Dec<br/>19 tools, edit_capture,<br/>admin policy"]
     D --> F["1.3.12<br/>16 Dec<br/>UI Spec Sheet,<br/>modern light look"]
+    F --> G["1.3.13<br/>27 Dec<br/>Screen recording<br/>fixes"]
     F -.-> E["1.4 planned<br/>Recording and<br/>scroll capture"]
     class A,B,C safe
     class D core
     class F core
+    class G core
     class E ext
     classDef core fill:#E8F1FF,stroke:#2F6FDB,stroke-width:1.5px,color:#0B1F44
     classDef safe fill:#E6F6EC,stroke:#2E8B57,stroke-width:1.5px,color:#0B3D20
@@ -19,6 +21,16 @@ flowchart LR
     classDef bad fill:#FDE8E8,stroke:#C73B3B,stroke-width:1.5px,color:#4A0F0F
     classDef ext fill:#F1F1F4,stroke:#6B6B7B,stroke-width:1.5px,color:#222233
 ```
+
+## 1.3.13 (December 27, 2026)
+
+### Fixed: screen recording
+
+- **Recordings show up in the app.** Screen recordings are saved as MP4 files, and they now appear in Recent captures and the Library, marked as videos. Double-click a recording to open it in your video player.
+- **The recording bar shows properly.** While you record, the small bar at the top of the screen shows the timer and the Pause, Stop and Mute buttons without being cut off, including on displays with scaling.
+- **The Video option in the mini window** is no longer cut off.
+- **Recordings of a still screen keep their full length.** Before, recording a screen that did not change could give a very short video.
+
 
 ## 1.3.12 (December 16, 2026)
 
