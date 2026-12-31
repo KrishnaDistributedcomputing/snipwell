@@ -10,8 +10,8 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 
 | Get | Download |
 | --- | --- |
-| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.16.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.16.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.16.exe.sha256) |
-| **Snipwell for Windows 10/11 (portable zip)** | [Snipwell-1.3.16-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.16-win-x64.zip) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.16-win-x64.zip.sha256) |
+| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.17.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.17.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.17.exe.sha256) |
+| **Snipwell for Windows 10/11 (portable zip)** | [Snipwell-1.3.17-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.17-win-x64.zip) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.17-win-x64.zip.sha256) |
 | **Snipwell for VS Code (preview)** | [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.3.vsix) |
 
 All downloads are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
@@ -88,6 +88,19 @@ Snipwell has no telemetry and sends nothing from your PC, so GitHub Issues is ho
 - Security problems: do not use a public issue. See [docs/SECURITY.md](docs/SECURITY.md).
 
 Details are in [docs/FEEDBACK.md](docs/FEEDBACK.md).
+
+## What's new in 1.3.17
+
+### Highlights: Privacy, honest blur and a cleaner layout
+
+- **Copies stay on this PC.** Every image, text and colour copy from Snipwell is marked so Windows does not sync it to your other devices. Settings adds **Keep captures in clipboard history** (on by default); turning it off also keeps captures out of Win+V clipboard history.
+- **Honest blur warning.** A caution bar ("Blur can leave text readable. For private details, use a solid fill.") shows whenever the Blur tool is active or a blur below 100% is selected, with a one-click **Use solid fill** button that sets strength to 100% and turns off Rounded.
+- **Project warning.** Saving a project that contains a blurred area asks first ("This project still holds the original image"), defaulting to **Export image**, with **Save project** and **Cancel** options.
+- **Private by design.** Help, the Store listing and the privacy policy share one plain statement: Snipwell captures, edits, records and reads text on this PC, with no account and no telemetry.
+- **Capture page & Mini window.** Region, Window, Full screen and Scrolling tiles sit above the main Capture button (which follows the tile and shows the shortcut). The tiles share one setting with the Mini window. After capture offers Open editor, Copy and Save to library. The Mini window shows Edit after capture, Copy, Include cursor and Delay with its value.
+- **Editor, Callouts & Accent.** Compact toolbar with Undo, Redo and Select pinned first, tooltips with shortcuts, file name and Saved/Unsaved status line, and Esc returning to Select. Callouts grow and wrap to keep text inside. Controls use the theme accent instead of Windows blue.
+- **Library, Print, PrtSc & Settings.** Library menu puts Folder, Open file location and Copy file path first and Move to Recycle Bin last, with 7-second undo on removal. Print removes the duplicate Orientation option and renames Size to Image scaling. Settings detects if Windows uses PrtSc for its snipping tool and guides you without changing Windows settings, uses plain shortcut wording ("Select a shortcut to change it.") with one Change button per row, and renames Skin to Theme.
+
 
 ## What's new in 1.3.16
 
@@ -275,7 +288,7 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## Download
 
-**[Download Snipwell-Setup-1.3.16.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.16.exe)** (Windows x64, 38 MB, 40,050,269 bytes). The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions.
+**[Download Snipwell-Setup-1.3.17.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.17.exe)** (Windows x64, 38 MB, 40,111,614 bytes). The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions.
 
 All releases: https://github.com/KrishnaDistributedcomputing/snipwell/releases
 
@@ -457,16 +470,16 @@ Organisations can block the feature with the Group Policy value `DisableAiAssist
 In PowerShell, in the folder where you saved the file:
 
 ```powershell
-Get-FileHash .\Snipwell-Setup-1.3.16.exe -Algorithm SHA256
+Get-FileHash .\Snipwell-Setup-1.3.17.exe -Algorithm SHA256
 ```
 
 The hash should be:
 
 ```
-6cef15abec037d261ee0fb2b80404bc25f459fc2100dd5c748275da143ce91ef
+b116ba009690bfe1c11d3a49d18e7d748028db4b97dba6f11edd4ba80a88c3d1
 ```
 
-The same checksum is published as `Snipwell-Setup-1.3.16.exe.sha256` on the release page.
+The same checksum is published as `Snipwell-Setup-1.3.17.exe.sha256` on the release page.
 
 ## A note about SmartScreen
 

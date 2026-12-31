@@ -12,6 +12,7 @@ flowchart LR
     G --> H["1.3.14<br/>31 Dec<br/>Print"]
     H --> I["1.3.15<br/>31 Dec<br/>File location<br/>menu"]
     I --> J["1.3.16<br/>31 Dec<br/>Blur strength<br/>and styles"]
+    J --> K["1.3.17<br/>31 Dec<br/>Privacy, blur<br/>and UI polish"]
     F -.-> E["1.4 planned<br/>Recording and<br/>scroll capture"]
     class A,B,C safe
     class D core
@@ -20,6 +21,7 @@ flowchart LR
     class H core
     class I core
     class J core
+    class K core
     class E ext
     classDef core fill:#E8F1FF,stroke:#2F6FDB,stroke-width:1.5px,color:#0B1F44
     classDef safe fill:#E6F6EC,stroke:#2E8B57,stroke-width:1.5px,color:#0B3D20
@@ -27,6 +29,19 @@ flowchart LR
     classDef bad fill:#FDE8E8,stroke:#C73B3B,stroke-width:1.5px,color:#4A0F0F
     classDef ext fill:#F1F1F4,stroke:#6B6B7B,stroke-width:1.5px,color:#222233
 ```
+
+## 1.3.17 (December 31, 2026)
+
+### Highlights: Privacy, honest blur and a cleaner layout
+
+- **Copies stay on this PC.** Every image, text and colour copy from Snipwell is marked so Windows does not sync it to your other devices. Settings adds **Keep captures in clipboard history** (on by default); turning it off also keeps captures out of Win+V clipboard history.
+- **Honest blur warning.** A caution bar ("Blur can leave text readable. For private details, use a solid fill.") shows whenever the Blur tool is active or a blur below 100% is selected, with a one-click **Use solid fill** button that sets strength to 100% and turns off Rounded.
+- **Project warning.** Saving a project that contains a blurred area asks first ("This project still holds the original image"), defaulting to **Export image**, with **Save project** and **Cancel** options.
+- **Private by design.** Help, the Store listing and the privacy policy share one plain statement: Snipwell captures, edits, records and reads text on this PC, with no account and no telemetry.
+- **Capture page & Mini window.** Region, Window, Full screen and Scrolling tiles sit above the main Capture button (which follows the tile and shows the shortcut). The tiles share one setting with the Mini window. After capture offers Open editor, Copy and Save to library. The Mini window shows Edit after capture, Copy, Include cursor and Delay with its value.
+- **Editor, Callouts & Accent.** Compact toolbar with Undo, Redo and Select pinned first, tooltips with shortcuts, file name and Saved/Unsaved status line, and Esc returning to Select. Callouts grow and wrap to keep text inside. Controls use the theme accent instead of Windows blue.
+- **Library, Print, PrtSc & Settings.** Library menu puts Folder, Open file location and Copy file path first and Move to Recycle Bin last, with 7-second undo on removal. Print removes the duplicate Orientation option and renames Size to Image scaling. Settings detects if Windows uses PrtSc for its snipping tool and guides you without changing Windows settings, uses plain shortcut wording ("Select a shortcut to change it.") with one Change button per row, and renames Skin to Theme.
+
 
 ## 1.3.16 (December 31, 2026)
 

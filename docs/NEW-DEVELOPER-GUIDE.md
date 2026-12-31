@@ -2,7 +2,7 @@
 
 This guide takes a developer who has never used Snipwell from a fresh Windows PC to writing a spec with tagged screenshots in VS Code, and to letting an AI assistant take screenshots with their permission. Every step says **what to do**, **why** it matters, and **what you should see**.
 
-It covers Snipwell 1.3.16 and the VS Code extension 0.2.3. If you only want to use the Snipwell app yourself, the [user guide](GUIDE.md) is shorter.
+It covers Snipwell 1.3.17 and the VS Code extension 0.2.3. If you only want to use the Snipwell app yourself, the [user guide](GUIDE.md) is shorter.
 
 ## Contents
 
@@ -90,7 +90,7 @@ flowchart LR
 
 **Step 2.1. Download and verify**
 
-- **Do:** download `Snipwell-Setup-1.3.16.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). In PowerShell, in that folder, run `Get-FileHash .\Snipwell-Setup-1.3.16.exe -Algorithm SHA256` and compare the result with the checksum on the release page.
+- **Do:** download `Snipwell-Setup-1.3.17.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). In PowerShell, in that folder, run `Get-FileHash .\Snipwell-Setup-1.3.17.exe -Algorithm SHA256` and compare the result with the checksum on the release page.
 - **Why:** the checksum proves the file you downloaded is the one that was published.
 - **See:** a 64-character hash. If it is different, do not run the file.
 
