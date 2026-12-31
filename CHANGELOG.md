@@ -10,12 +10,14 @@ flowchart LR
     D --> F["1.3.12<br/>16 Dec<br/>UI Spec Sheet,<br/>modern light look"]
     F --> G["1.3.13<br/>27 Dec<br/>Screen recording<br/>fixes"]
     G --> H["1.3.14<br/>31 Dec<br/>Print"]
+    H --> I["1.3.15<br/>31 Dec<br/>File location<br/>menu"]
     F -.-> E["1.4 planned<br/>Recording and<br/>scroll capture"]
     class A,B,C safe
     class D core
     class F core
     class G core
     class H core
+    class I core
     class E ext
     classDef core fill:#E8F1FF,stroke:#2F6FDB,stroke-width:1.5px,color:#0B1F44
     classDef safe fill:#E6F6EC,stroke:#2E8B57,stroke-width:1.5px,color:#0B3D20
@@ -23,6 +25,28 @@ flowchart LR
     classDef bad fill:#FDE8E8,stroke:#C73B3B,stroke-width:1.5px,color:#4A0F0F
     classDef ext fill:#F1F1F4,stroke:#6B6B7B,stroke-width:1.5px,color:#222233
 ```
+
+## 1.3.15 (December 31, 2026)
+
+### Highlights: find where a file is stored
+
+Right-click an image or a recording in the Library to see the folder where it is stored, open that folder with the file selected, or copy the file's full path.
+
+### New
+
+- **Folder shown in the Library menu.** The top of the Library right-click menu shows the folder that contains the file. Long paths are shortened in the middle; hover over the folder to see the full path.
+- **Open file location.** Opens File Explorer with the file selected.
+- **Copy file path.** Copies the full path of the file to the clipboard.
+- **Same actions in Recent captures.** Open file location and Copy file path are also in the Recent captures right-click menu, for both images and recordings.
+- **Missing files.** If the file was moved or deleted, the menu shows **File not found** and **Open file location** is disabled.
+- **Help additions.** The Library section of About & Help describes the new menu items.
+
+The existing menu items, including **Print…**, are unchanged.
+
+### Improvements and fixes since 1.3.14
+
+- **New built-in self-test.** A new self-test checks the file location menu for images, recordings and missing files. This affects testing only.
+
 
 ## 1.3.14 (December 31, 2026)
 

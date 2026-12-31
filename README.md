@@ -10,8 +10,8 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 
 | Get | Download |
 | --- | --- |
-| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.14.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.14.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.14.exe.sha256) |
-| **Snipwell for Windows 10/11 (portable zip)** | [Snipwell-1.3.14-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.14-win-x64.zip) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.14-win-x64.zip.sha256) |
+| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.15.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.15.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.15.exe.sha256) |
+| **Snipwell for Windows 10/11 (portable zip)** | [Snipwell-1.3.15-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.15-win-x64.zip) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.15-win-x64.zip.sha256) |
 | **Snipwell for VS Code (preview)** | [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.3.vsix) |
 
 All downloads are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
@@ -88,6 +88,28 @@ Snipwell has no telemetry and sends nothing from your PC, so GitHub Issues is ho
 - Security problems: do not use a public issue. See [docs/SECURITY.md](docs/SECURITY.md).
 
 Details are in [docs/FEEDBACK.md](docs/FEEDBACK.md).
+
+## What's new in 1.3.15
+
+### Highlights: find where a file is stored
+
+Right-click an image or a recording in the Library to see the folder where it is stored, open that folder with the file selected, or copy the file's full path.
+
+### New
+
+- **Folder shown in the Library menu.** The top of the Library right-click menu shows the folder that contains the file. Long paths are shortened in the middle; hover over the folder to see the full path.
+- **Open file location.** Opens File Explorer with the file selected.
+- **Copy file path.** Copies the full path of the file to the clipboard.
+- **Same actions in Recent captures.** Open file location and Copy file path are also in the Recent captures right-click menu, for both images and recordings.
+- **Missing files.** If the file was moved or deleted, the menu shows **File not found** and **Open file location** is disabled.
+- **Help additions.** The Library section of About & Help describes the new menu items.
+
+The existing menu items, including **Print…**, are unchanged.
+
+### Improvements and fixes since 1.3.14
+
+- **New built-in self-test.** A new self-test checks the file location menu for images, recordings and missing files. This affects testing only.
+
 
 ## What's new in 1.3.14
 
@@ -224,7 +246,7 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## Download
 
-**[Download Snipwell-Setup-1.3.14.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.14.exe)** (Windows x64, 38 MB, 39,854,080 bytes). The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions.
+**[Download Snipwell-Setup-1.3.15.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.15.exe)** (Windows x64, 38 MB, 39,893,683 bytes). The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions.
 
 All releases: https://github.com/KrishnaDistributedcomputing/snipwell/releases
 
@@ -406,16 +428,16 @@ Organisations can block the feature with the Group Policy value `DisableAiAssist
 In PowerShell, in the folder where you saved the file:
 
 ```powershell
-Get-FileHash .\Snipwell-Setup-1.3.14.exe -Algorithm SHA256
+Get-FileHash .\Snipwell-Setup-1.3.15.exe -Algorithm SHA256
 ```
 
 The hash should be:
 
 ```
-87d494df36b43f7edb6c8a27216b3785f1e1a4eee3c2f14a17939df3e7c6f340
+695424d8b3b7a3fe228c5ff8a420bfd7b0baea349fdb8f7c426eddeac5563afa
 ```
 
-The same checksum is published as `Snipwell-Setup-1.3.14.exe.sha256` on the release page.
+The same checksum is published as `Snipwell-Setup-1.3.15.exe.sha256` on the release page.
 
 ## A note about SmartScreen
 

@@ -1,6 +1,6 @@
 # Capture guide: take an image, and where it goes
 
-A step-by-step guide to every way Snipwell captures an image, and then how captures are stored and organised on your PC. It describes Snipwell 1.3.14 and only features that are in it. For the full tour of the app, see the [User guide](GUIDE.md). For assistant tools, see the [Tools reference](TOOLS-REFERENCE.md).
+A step-by-step guide to every way Snipwell captures an image, and then how captures are stored and organised on your PC. It describes Snipwell 1.3.15 and only features that are in it. For the full tour of the app, see the [User guide](GUIDE.md). For assistant tools, see the [Tools reference](TOOLS-REFERENCE.md).
 
 - [1. Before you start](#1-before-you-start)
 - [2. Pick a way to capture](#2-pick-a-way-to-capture)
@@ -365,6 +365,7 @@ Open the **Library** page (or press **Ctrl+Shift+L**). It shows your recent capt
 - **Rename** changes the file name of the selected image.
 - **Delete** removes it (see below).
 - **Right-click** a thumbnail in the Library or in Recent captures to choose **Copy image**, **Delete image**, **Change metadata** (edit its tags) or **UI Spec Sheet...**.
+- **Find where a file is stored.** Right-click an image or a recording in the Library. The top of the menu shows the folder, for example `C:\Users\<you>\Pictures\Snipwell`; long paths are shortened in the middle, and hovering shows the full path. **Open file location** opens File Explorer with the file selected, and **Copy file path** copies the full path to the clipboard. Both actions are also in the Recent captures right-click menu, for images and recordings. If the file was moved or deleted, the menu shows **File not found** and **Open file location** is disabled.
 
 ### Search by an assistant
 

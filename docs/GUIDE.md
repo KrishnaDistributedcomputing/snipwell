@@ -11,6 +11,28 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 - **Captures stay on your PC**, in folders you control.
 - **A SHA-256 checksum is published for every release**, so you can check your download.
 
+## What's new in 1.3.15
+
+### Highlights: find where a file is stored
+
+Right-click an image or a recording in the Library to see the folder where it is stored, open that folder with the file selected, or copy the file's full path.
+
+### New
+
+- **Folder shown in the Library menu.** The top of the Library right-click menu shows the folder that contains the file. Long paths are shortened in the middle; hover over the folder to see the full path.
+- **Open file location.** Opens File Explorer with the file selected.
+- **Copy file path.** Copies the full path of the file to the clipboard.
+- **Same actions in Recent captures.** Open file location and Copy file path are also in the Recent captures right-click menu, for both images and recordings.
+- **Missing files.** If the file was moved or deleted, the menu shows **File not found** and **Open file location** is disabled.
+- **Help additions.** The Library section of About & Help describes the new menu items.
+
+The existing menu items, including **Print…**, are unchanged.
+
+### Improvements and fixes since 1.3.14
+
+- **New built-in self-test.** A new self-test checks the file location menu for images, recordings and missing files. This affects testing only.
+
+
 ## What's new in 1.3.14
 
 ### Highlights: Print
@@ -163,14 +185,14 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## 1. Install and verify
 
-1. Download `Snipwell-Setup-1.3.14.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.14.exe).
+1. Download `Snipwell-Setup-1.3.15.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.15.exe).
 2. **Verify it (recommended).** In PowerShell, in the folder you saved it to, run:
 
    ```powershell
-   Get-FileHash .\Snipwell-Setup-1.3.14.exe -Algorithm SHA256
+   Get-FileHash .\Snipwell-Setup-1.3.15.exe -Algorithm SHA256
    ```
 
-   The result must be `87d494df36b43f7edb6c8a27216b3785f1e1a4eee3c2f14a17939df3e7c6f340`. If it is different, do not run the file.
+   The result must be `695424d8b3b7a3fe228c5ff8a420bfd7b0baea349fdb8f7c426eddeac5563afa`. If it is different, do not run the file.
 3. Double-click the installer. The installer is not code-signed yet, so Windows SmartScreen may show **Windows protected your PC**. If the checksum matched, click **More info**, then **Run anyway**.
 4. Follow the installer. It does not need administrator rights and installs to `%LOCALAPPDATA%\Programs\Snipwell`. It adds a Start menu shortcut, and offers an optional desktop shortcut.
 5. Leave **Launch Snipwell** ticked on the last page, or start it from the Start menu.
@@ -316,6 +338,8 @@ Recordings are H.264 MP4 files made with the Windows media encoder. The control 
 
 The Library shows every capture, newest first. Search matches names, tags and folders, and you can group by folder or by month. Click a thumbnail to select it, double-click to open it in the Editor, and use **Rename** or **Delete** for the selected file. Right-click a capture in the Library or in Recent captures to choose **Copy image**, **Delete image**, **Change metadata** (edit its tags) or **UI Spec Sheet...**. Delete moves the image and its tag file to the Recycle Bin; Rename renames both.
 
+**Find where a file is stored.** Right-click an image or a recording in the Library. The top of the menu shows the folder, for example `C:\Users\<you>\Pictures\Snipwell`; long paths are shortened in the middle, and hovering shows the full path. **Open file location** opens File Explorer with the file selected, and **Copy file path** copies the full path to the clipboard. Both actions are also in the Recent captures right-click menu, for images and recordings. If the file was moved or deleted, the menu shows **File not found** and **Open file location** is disabled.
+
 ## 10. Keyboard shortcuts
 
 | Action | Default shortcut |
@@ -378,7 +402,7 @@ Snipwell is the new name of Krishna Capture (version 1.0.0). To upgrade:
 2. Start Snipwell. On first run it copies your settings from `%APPDATA%\Krishna Capture`, your logs and history from `%LOCALAPPDATA%\Krishna Capture`, and your captures from `Pictures\Krishna Capture` into new `Snipwell` folders.
 3. Nothing is deleted. The old folders stay where they are. Once you have checked that your captures are in `Pictures\Snipwell`, you can delete the old folder yourself.
 
-If you chose your own capture folder in Settings, Snipwell keeps using it. The [1.0.0 release notes](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) stay on the releases page, but the old 1.0.0 installer is no longer offered; use the current 1.3.14 installer.
+If you chose your own capture folder in Settings, Snipwell keeps using it. The [1.0.0 release notes](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) stay on the releases page, but the old 1.0.0 installer is no longer offered; use the current 1.3.15 installer.
 
 ## 16. Hands-on practice (10 minutes)
 
