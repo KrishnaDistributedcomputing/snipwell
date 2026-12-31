@@ -1,6 +1,6 @@
 # Capture guide: take an image, and where it goes
 
-A step-by-step guide to every way Snipwell captures an image, and then how captures are stored and organised on your PC. It describes Snipwell 1.3.15 and only features that are in it. For the full tour of the app, see the [User guide](GUIDE.md). For assistant tools, see the [Tools reference](TOOLS-REFERENCE.md).
+A step-by-step guide to every way Snipwell captures an image, and then how captures are stored and organised on your PC. It describes Snipwell 1.3.16 and only features that are in it. For the full tour of the app, see the [User guide](GUIDE.md). For assistant tools, see the [Tools reference](TOOLS-REFERENCE.md).
 
 - [1. Before you start](#1-before-you-start)
 - [2. Pick a way to capture](#2-pick-a-way-to-capture)
@@ -188,7 +188,7 @@ flowchart TD
 ```
 
 1. **The capture is already saved.** The original file is never changed by markup.
-2. In the **Editor**, mark it up with the tools (Arrow, Line, Rectangle, Ellipse, Step, Highlight, Pen, and more in the **...** menu, such as Text, Callout, Blur, Pixelate and Crop). See [GUIDE.md](GUIDE.md#4-edit-and-annotate).
+2. In the **Editor**, mark it up with the tools (Arrow, Line, Rectangle, Ellipse, Step, Highlight, Pen, and more in the **...** menu, such as Text, Callout, Blur, Pixelate and Crop). See [GUIDE.md](GUIDE.md#4-edit-and-annotate). Press **B** to choose **Blur**, drag over private details, and set the strength (0% to 100%) and style: Smooth blur, Pixelate (mosaic) or Frosted. See [Hide private details](GUIDE.md#hide-private-details-blur-and-pixelate).
 3. Click **Save copy** to write the marked-up image as a **new PNG next to the original**, named like `Snipwell 13 Dec 2026 3.14 PM_annotated.png`. If that name exists, Windows adds a number.
 4. **Save project** (in the **...** menu) writes an editable `.kcap` file next to the image, so you can keep editing later.
 5. **Copy path** copies the file's path as text. **Open folder** shows the file in File Explorer.

@@ -11,6 +11,7 @@ flowchart LR
     F --> G["1.3.13<br/>27 Dec<br/>Screen recording<br/>fixes"]
     G --> H["1.3.14<br/>31 Dec<br/>Print"]
     H --> I["1.3.15<br/>31 Dec<br/>File location<br/>menu"]
+    I --> J["1.3.16<br/>31 Dec<br/>Blur strength<br/>and styles"]
     F -.-> E["1.4 planned<br/>Recording and<br/>scroll capture"]
     class A,B,C safe
     class D core
@@ -18,6 +19,7 @@ flowchart LR
     class G core
     class H core
     class I core
+    class J core
     class E ext
     classDef core fill:#E8F1FF,stroke:#2F6FDB,stroke-width:1.5px,color:#0B1F44
     classDef safe fill:#E6F6EC,stroke:#2E8B57,stroke-width:1.5px,color:#0B3D20
@@ -25,6 +27,35 @@ flowchart LR
     classDef bad fill:#FDE8E8,stroke:#C73B3B,stroke-width:1.5px,color:#4A0F0F
     classDef ext fill:#F1F1F4,stroke:#6B6B7B,stroke-width:1.5px,color:#222233
 ```
+
+## 1.3.16 (December 31, 2026)
+
+### Highlights: Blur with strength and style
+
+Choose the Blur tool (or press B) and drag a rectangle over any part of the capture. The options row shows a Strength slider from 0% to 100% and a Style choice.
+
+### New
+
+- **Blur strength.** A slider from 0% to 100% (default 60%) with the value shown as a percentage. Changes show live on the selected blur region.
+- **Blur styles.** Smooth blur, Pixelate (mosaic), and Frosted (blur with a light frosted tint and fine grain).
+- **Rounded corners.** A Rounded switch gives blur regions rounded corners.
+- **Editable blur regions.** A blur region is an annotation: click inside it to select it, drag it to move it, drag a corner handle to resize it, and press Delete to remove it. Undo and Redo work on blur regions.
+- **Remembered settings.** New blur regions use the strength, style and rounded setting you used last. These settings stay on your PC.
+- **Baked into output.** Blur is flattened into Copy, Save copy and Print, so the original pixels are not in the saved image. At 100% the region becomes one solid colour.
+- **Low strength hint.** Below 30% the options row shows "Low strength: text may still be readable".
+- **Help additions.** About & Help describes the Blur tool, and the shortcuts list has a "Blur (Editor)  B" row.
+
+The existing Pixelate tool still works and now uses the same strength and style options. Blur regions saved in older projects keep their earlier look.
+
+### Also included since 1.3.12
+
+- **Print** (1.3.14). Print button and Ctrl+P in the Editor, and Print in the right-click menus.
+- **File location** (1.3.15). Right-click in the Library to see the folder where a file is stored, open that folder, or copy the file path.
+
+### Improvements and fixes since 1.3.15
+
+- **New built-in self-test.** A new self-test checks blur regions, styles, strengths, output, undo and redo. This affects testing only.
+
 
 ## 1.3.15 (December 31, 2026)
 

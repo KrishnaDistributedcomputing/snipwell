@@ -10,8 +10,8 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 
 | Get | Download |
 | --- | --- |
-| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.15.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.15.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.15.exe.sha256) |
-| **Snipwell for Windows 10/11 (portable zip)** | [Snipwell-1.3.15-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.15-win-x64.zip) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.15-win-x64.zip.sha256) |
+| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.16.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.16.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.16.exe.sha256) |
+| **Snipwell for Windows 10/11 (portable zip)** | [Snipwell-1.3.16-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.16-win-x64.zip) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.16-win-x64.zip.sha256) |
 | **Snipwell for VS Code (preview)** | [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.3.vsix) |
 
 All downloads are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
@@ -88,6 +88,35 @@ Snipwell has no telemetry and sends nothing from your PC, so GitHub Issues is ho
 - Security problems: do not use a public issue. See [docs/SECURITY.md](docs/SECURITY.md).
 
 Details are in [docs/FEEDBACK.md](docs/FEEDBACK.md).
+
+## What's new in 1.3.16
+
+### Highlights: Blur with strength and style
+
+Choose the Blur tool (or press B) and drag a rectangle over any part of the capture. The options row shows a Strength slider from 0% to 100% and a Style choice.
+
+### New
+
+- **Blur strength.** A slider from 0% to 100% (default 60%) with the value shown as a percentage. Changes show live on the selected blur region.
+- **Blur styles.** Smooth blur, Pixelate (mosaic), and Frosted (blur with a light frosted tint and fine grain).
+- **Rounded corners.** A Rounded switch gives blur regions rounded corners.
+- **Editable blur regions.** A blur region is an annotation: click inside it to select it, drag it to move it, drag a corner handle to resize it, and press Delete to remove it. Undo and Redo work on blur regions.
+- **Remembered settings.** New blur regions use the strength, style and rounded setting you used last. These settings stay on your PC.
+- **Baked into output.** Blur is flattened into Copy, Save copy and Print, so the original pixels are not in the saved image. At 100% the region becomes one solid colour.
+- **Low strength hint.** Below 30% the options row shows "Low strength: text may still be readable".
+- **Help additions.** About & Help describes the Blur tool, and the shortcuts list has a "Blur (Editor)  B" row.
+
+The existing Pixelate tool still works and now uses the same strength and style options. Blur regions saved in older projects keep their earlier look.
+
+### Also included since 1.3.12
+
+- **Print** (1.3.14). Print button and Ctrl+P in the Editor, and Print in the right-click menus.
+- **File location** (1.3.15). Right-click in the Library to see the folder where a file is stored, open that folder, or copy the file path.
+
+### Improvements and fixes since 1.3.15
+
+- **New built-in self-test.** A new self-test checks blur regions, styles, strengths, output, undo and redo. This affects testing only.
+
 
 ## What's new in 1.3.15
 
@@ -246,7 +275,7 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## Download
 
-**[Download Snipwell-Setup-1.3.15.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.15.exe)** (Windows x64, 38 MB, 39,893,683 bytes). The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions.
+**[Download Snipwell-Setup-1.3.16.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.16.exe)** (Windows x64, 38 MB, 40,050,269 bytes). The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions.
 
 All releases: https://github.com/KrishnaDistributedcomputing/snipwell/releases
 
@@ -268,7 +297,7 @@ The Connect screenshot is from Snipwell 1.2.0. The Capture, Settings, About & He
 ## What it does
 
 - **Capture** a region, a window or the full screen. Optional delay, cursor, scrolling capture and "repeat last".
-- **Edit** with arrows, lines, shapes, numbered steps, highlighter, pen, text, callouts, tags, crop, and **Blur and Pixelate** to hide private details.
+- **Edit** with arrows, lines, shapes, numbered steps, highlighter, pen, text, callouts, tags, crop, and **Blur and Pixelate** to hide private details. Press **B** for Blur, choose a strength from 0% to 100%, and pick Smooth blur, Pixelate (mosaic) or Frosted.
 - **Record** the screen as an H.264 MP4.
 - **Copy Text (OCR)** from anywhere on screen, using Windows OCR on your PC.
 - **Mini window**: a small, light, always-on-top panel for capturing without the main window. It hides while the screen is captured.
@@ -428,16 +457,16 @@ Organisations can block the feature with the Group Policy value `DisableAiAssist
 In PowerShell, in the folder where you saved the file:
 
 ```powershell
-Get-FileHash .\Snipwell-Setup-1.3.15.exe -Algorithm SHA256
+Get-FileHash .\Snipwell-Setup-1.3.16.exe -Algorithm SHA256
 ```
 
 The hash should be:
 
 ```
-695424d8b3b7a3fe228c5ff8a420bfd7b0baea349fdb8f7c426eddeac5563afa
+6cef15abec037d261ee0fb2b80404bc25f459fc2100dd5c748275da143ce91ef
 ```
 
-The same checksum is published as `Snipwell-Setup-1.3.15.exe.sha256` on the release page.
+The same checksum is published as `Snipwell-Setup-1.3.16.exe.sha256` on the release page.
 
 ## A note about SmartScreen
 

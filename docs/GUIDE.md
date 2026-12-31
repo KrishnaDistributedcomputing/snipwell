@@ -11,6 +11,35 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 - **Captures stay on your PC**, in folders you control.
 - **A SHA-256 checksum is published for every release**, so you can check your download.
 
+## What's new in 1.3.16
+
+### Highlights: Blur with strength and style
+
+Choose the Blur tool (or press B) and drag a rectangle over any part of the capture. The options row shows a Strength slider from 0% to 100% and a Style choice.
+
+### New
+
+- **Blur strength.** A slider from 0% to 100% (default 60%) with the value shown as a percentage. Changes show live on the selected blur region.
+- **Blur styles.** Smooth blur, Pixelate (mosaic), and Frosted (blur with a light frosted tint and fine grain).
+- **Rounded corners.** A Rounded switch gives blur regions rounded corners.
+- **Editable blur regions.** A blur region is an annotation: click inside it to select it, drag it to move it, drag a corner handle to resize it, and press Delete to remove it. Undo and Redo work on blur regions.
+- **Remembered settings.** New blur regions use the strength, style and rounded setting you used last. These settings stay on your PC.
+- **Baked into output.** Blur is flattened into Copy, Save copy and Print, so the original pixels are not in the saved image. At 100% the region becomes one solid colour.
+- **Low strength hint.** Below 30% the options row shows "Low strength: text may still be readable".
+- **Help additions.** About & Help describes the Blur tool, and the shortcuts list has a "Blur (Editor)  B" row.
+
+The existing Pixelate tool still works and now uses the same strength and style options. Blur regions saved in older projects keep their earlier look.
+
+### Also included since 1.3.12
+
+- **Print** (1.3.14). Print button and Ctrl+P in the Editor, and Print in the right-click menus.
+- **File location** (1.3.15). Right-click in the Library to see the folder where a file is stored, open that folder, or copy the file path.
+
+### Improvements and fixes since 1.3.15
+
+- **New built-in self-test.** A new self-test checks blur regions, styles, strengths, output, undo and redo. This affects testing only.
+
+
 ## What's new in 1.3.15
 
 ### Highlights: find where a file is stored
@@ -185,14 +214,14 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## 1. Install and verify
 
-1. Download `Snipwell-Setup-1.3.15.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.15.exe).
+1. Download `Snipwell-Setup-1.3.16.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.16.exe).
 2. **Verify it (recommended).** In PowerShell, in the folder you saved it to, run:
 
    ```powershell
-   Get-FileHash .\Snipwell-Setup-1.3.15.exe -Algorithm SHA256
+   Get-FileHash .\Snipwell-Setup-1.3.16.exe -Algorithm SHA256
    ```
 
-   The result must be `695424d8b3b7a3fe228c5ff8a420bfd7b0baea349fdb8f7c426eddeac5563afa`. If it is different, do not run the file.
+   The result must be `6cef15abec037d261ee0fb2b80404bc25f459fc2100dd5c748275da143ce91ef`. If it is different, do not run the file.
 3. Double-click the installer. The installer is not code-signed yet, so Windows SmartScreen may show **Windows protected your PC**. If the checksum matched, click **More info**, then **Run anyway**.
 4. Follow the installer. It does not need administrator rights and installs to `%LOCALAPPDATA%\Programs\Snipwell`. It adds a Start menu shortcut, and offers an optional desktop shortcut.
 5. Leave **Launch Snipwell** ticked on the last page, or start it from the Start menu.
@@ -263,7 +292,7 @@ The Editor opens your capture fitted to the window and centred. It refits when y
 - **Step**: click the image to place the next numbered stamp (1, 2, 3...).
 - **Text and Tag**: click the image to place them, then type (see [Add text](#add-text)).
 - **Callout**: a note box with a pointer.
-- **Blur and Pixelate**: drag a box over what to hide (see [Hide private details](#hide-private-details-blur-and-pixelate)).
+- **Blur and Pixelate** (Blur: **B**): drag a box over what to hide (see [Hide private details](#hide-private-details-blur-and-pixelate)).
 - **Crop**: drag the area to keep.
 - **Select**: click an item to move it, change it or delete it.
 
@@ -274,12 +303,19 @@ The Editor opens your capture fitted to the window and centred. It refits when y
 Use these to hide an email, a card number, a password or a face before you share a capture.
 
 1. Take a capture so it opens in the Editor.
-2. Click **Blur** or **Pixelate** on the toolbar.
-3. Drag a box over the text or area to hide, and let go. The area is blurred or turned into large blocks straight away.
-4. Repeat for every item you want to hide. Click **Undo** (Ctrl+Z) to remove the last one.
-5. Click **Save copy**. The saved PNG contains the blurred or pixelated pixels, so the hidden text cannot be recovered from it.
+2. Click **Blur** on the toolbar (or in the **...** menu), or press **B**. You can also click **Pixelate** to start with a mosaic.
+3. Drag a box over the text or area to hide, and let go. The area is blurred straight away, and the new region stays selected.
+4. Use the options row under the toolbar:
+   - **Strength**: a slider from 0% to 100%, shown as a percentage. The default is 60%. At 0% the area is unchanged. At 100% the whole region becomes one solid colour.
+   - **Style**: **Smooth blur** (Gaussian), **Pixelate (mosaic)**, or **Frosted** (blur with a light frosted tint and fine grain).
+   - **Rounded**: gives the region rounded corners.
 
-Tips: Pixelate is the strongest choice for short text such as card numbers and passwords. Draw the box a little larger than the text. Open the saved copy once and check that nothing readable is left. The original capture file is never changed, so keep it private or delete it.
+   Changes show live on the selected region. Snipwell remembers the last-used strength, style and rounded setting on your PC and uses them for new regions.
+5. To change a region, click inside it with the Blur tool or the **Select** tool to select it. Drag it to move it, or drag one of its corner handles to resize it. Press **Delete** or click **Delete** to remove it. **Undo** (Ctrl+Z) and **Redo** (Ctrl+Y) work on blur regions too.
+6. Repeat for every item you want to hide.
+7. Click **Save copy**, **Copy** or **Print**. The output contains only the blurred pixels, not the original ones.
+
+Below 30%, Snipwell shows a hint: **Low strength: text may still be readable**. Use a high strength (up to 100%) for private details. Rounded corners leave the area outside the rounded shape unchanged. Draw the box a little larger than the text, and open the saved copy once to check that nothing readable is left. The original capture file is never changed, so keep it private or delete it.
 
 ### Add text
 
@@ -355,6 +391,7 @@ The Library shows every capture, newest first. Search matches names, tags and fo
 | Open Library | Ctrl+Shift+L |
 | Voice push-to-talk (when enabled) | Ctrl+Shift+Space |
 | Help | F1 |
+| Editor: Blur tool | B |
 | Editor: fit image / actual size | Ctrl+0 / Ctrl+1 |
 | Editor: undo / redo | Ctrl+Z / Ctrl+Y |
 | Editor: flatten annotations | Ctrl+Alt+F |
@@ -402,7 +439,7 @@ Snipwell is the new name of Krishna Capture (version 1.0.0). To upgrade:
 2. Start Snipwell. On first run it copies your settings from `%APPDATA%\Krishna Capture`, your logs and history from `%LOCALAPPDATA%\Krishna Capture`, and your captures from `Pictures\Krishna Capture` into new `Snipwell` folders.
 3. Nothing is deleted. The old folders stay where they are. Once you have checked that your captures are in `Pictures\Snipwell`, you can delete the old folder yourself.
 
-If you chose your own capture folder in Settings, Snipwell keeps using it. The [1.0.0 release notes](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) stay on the releases page, but the old 1.0.0 installer is no longer offered; use the current 1.3.15 installer.
+If you chose your own capture folder in Settings, Snipwell keeps using it. The [1.0.0 release notes](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) stay on the releases page, but the old 1.0.0 installer is no longer offered; use the current 1.3.16 installer.
 
 ## 16. Hands-on practice (10 minutes)
 
