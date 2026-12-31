@@ -10,7 +10,8 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 
 | Get | Download |
 | --- | --- |
-| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.13.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.13.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.13.exe.sha256) |
+| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.14.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.14.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.14.exe.sha256) |
+| **Snipwell for Windows 10/11 (portable zip)** | [Snipwell-1.3.14-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.14-win-x64.zip) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.14-win-x64.zip.sha256) |
 | **Snipwell for VS Code (preview)** | [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.3.vsix) |
 
 All downloads are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
@@ -87,6 +88,25 @@ Snipwell has no telemetry and sends nothing from your PC, so GitHub Issues is ho
 - Security problems: do not use a public issue. See [docs/SECURITY.md](docs/SECURITY.md).
 
 Details are in [docs/FEEDBACK.md](docs/FEEDBACK.md).
+
+## What's new in 1.3.14
+
+### Highlights: Print
+
+Print your captures directly from Snipwell, with your annotations, without opening another app. You can see a preview and choose your printer before anything prints.
+
+### New
+
+- **Print button and Ctrl+P in the Editor.** Click the printer icon on the Editor toolbar or press Ctrl+P. The printed page includes every annotation, the same as Copy and Save copy.
+- **Print… in the menus.** Right-click an image in Recent captures or the Library and choose **Print…**. This prints the newest saved annotated copy, or the capture itself if there isn't one. The Editor canvas right-click menu also has **Print…**.
+- **Windows print dialog with preview.** Choose a printer (your default printer is preselected) and check the preview. Under **Size**, choose **Fit to page** (default) or **Actual size**. An image larger than the page continues on extra pages at Actual size. Under **Orientation**, choose **Auto** (default; landscape for wide images and portrait for tall ones), **Portrait** or **Landscape**. Pages have half-inch margins. If no printer is found, Snipwell tells you, and cancelling leaves your capture unchanged.
+- **Print is disabled for recordings.** Video recordings can't be printed, so Print is unavailable for them.
+- **Help additions.** About & Help has a new **Print a capture** section, and the shortcuts list now shows **Print (Editor) — Ctrl+P**.
+
+### Improvements and fixes since 1.3.13
+
+- **More reliable built-in self-tests.** The self-tests now check Recent captures ordering, deleted captures in the Recycle Bin and the recording bar more accurately, and the Editor self-test reports a clear error if its test image is missing. These changes affect testing only. A new self-test covers printing.
+
 
 ## What's new in 1.3.13
 
@@ -204,7 +224,7 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## Download
 
-**[Download Snipwell-Setup-1.3.13.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.13.exe)** (Windows x64, 39 MB, 40,910,312 bytes). This is the only installer offered for download. The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions, but their older installers have been removed.
+**[Download Snipwell-Setup-1.3.14.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.14.exe)** (Windows x64, 38 MB, 39,854,080 bytes). The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions.
 
 All releases: https://github.com/KrishnaDistributedcomputing/snipwell/releases
 
@@ -386,16 +406,16 @@ Organisations can block the feature with the Group Policy value `DisableAiAssist
 In PowerShell, in the folder where you saved the file:
 
 ```powershell
-Get-FileHash .\Snipwell-Setup-1.3.13.exe -Algorithm SHA256
+Get-FileHash .\Snipwell-Setup-1.3.14.exe -Algorithm SHA256
 ```
 
 The hash should be:
 
 ```
-a135be91e7c85c3578e2e190f724c6951e079c33aa7e92ecd84faa0f4eb411f6
+87d494df36b43f7edb6c8a27216b3785f1e1a4eee3c2f14a17939df3e7c6f340
 ```
 
-The same checksum is published as `Snipwell-Setup-1.3.13.exe.sha256` on the release page.
+The same checksum is published as `Snipwell-Setup-1.3.14.exe.sha256` on the release page.
 
 ## A note about SmartScreen
 

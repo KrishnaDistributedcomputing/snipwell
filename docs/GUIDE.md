@@ -11,6 +11,25 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 - **Captures stay on your PC**, in folders you control.
 - **A SHA-256 checksum is published for every release**, so you can check your download.
 
+## What's new in 1.3.14
+
+### Highlights: Print
+
+Print your captures directly from Snipwell, with your annotations, without opening another app. You can see a preview and choose your printer before anything prints.
+
+### New
+
+- **Print button and Ctrl+P in the Editor.** Click the printer icon on the Editor toolbar or press Ctrl+P. The printed page includes every annotation, the same as Copy and Save copy.
+- **Print… in the menus.** Right-click an image in Recent captures or the Library and choose **Print…**. This prints the newest saved annotated copy, or the capture itself if there isn't one. The Editor canvas right-click menu also has **Print…**.
+- **Windows print dialog with preview.** Choose a printer (your default printer is preselected) and check the preview. Under **Size**, choose **Fit to page** (default) or **Actual size**. An image larger than the page continues on extra pages at Actual size. Under **Orientation**, choose **Auto** (default; landscape for wide images and portrait for tall ones), **Portrait** or **Landscape**. Pages have half-inch margins. If no printer is found, Snipwell tells you, and cancelling leaves your capture unchanged.
+- **Print is disabled for recordings.** Video recordings can't be printed, so Print is unavailable for them.
+- **Help additions.** About & Help has a new **Print a capture** section, and the shortcuts list now shows **Print (Editor) — Ctrl+P**.
+
+### Improvements and fixes since 1.3.13
+
+- **More reliable built-in self-tests.** The self-tests now check Recent captures ordering, deleted captures in the Recycle Bin and the recording bar more accurately, and the Editor self-test reports a clear error if its test image is missing. These changes affect testing only. A new self-test covers printing.
+
+
 ## What's new in 1.3.13
 
 ### Fixed: screen recording
@@ -144,14 +163,14 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## 1. Install and verify
 
-1. Download `Snipwell-Setup-1.3.13.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.13.exe).
+1. Download `Snipwell-Setup-1.3.14.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.14.exe).
 2. **Verify it (recommended).** In PowerShell, in the folder you saved it to, run:
 
    ```powershell
-   Get-FileHash .\Snipwell-Setup-1.3.13.exe -Algorithm SHA256
+   Get-FileHash .\Snipwell-Setup-1.3.14.exe -Algorithm SHA256
    ```
 
-   The result must be `a135be91e7c85c3578e2e190f724c6951e079c33aa7e92ecd84faa0f4eb411f6`. If it is different, do not run the file.
+   The result must be `87d494df36b43f7edb6c8a27216b3785f1e1a4eee3c2f14a17939df3e7c6f340`. If it is different, do not run the file.
 3. Double-click the installer. The installer is not code-signed yet, so Windows SmartScreen may show **Windows protected your PC**. If the checksum matched, click **More info**, then **Run anyway**.
 4. Follow the installer. It does not need administrator rights and installs to `%LOCALAPPDATA%\Programs\Snipwell`. It adds a Start menu shortcut, and offers an optional desktop shortcut.
 5. Leave **Launch Snipwell** ticked on the last page, or start it from the Start menu.
@@ -359,7 +378,7 @@ Snipwell is the new name of Krishna Capture (version 1.0.0). To upgrade:
 2. Start Snipwell. On first run it copies your settings from `%APPDATA%\Krishna Capture`, your logs and history from `%LOCALAPPDATA%\Krishna Capture`, and your captures from `Pictures\Krishna Capture` into new `Snipwell` folders.
 3. Nothing is deleted. The old folders stay where they are. Once you have checked that your captures are in `Pictures\Snipwell`, you can delete the old folder yourself.
 
-If you chose your own capture folder in Settings, Snipwell keeps using it. The [1.0.0 release notes](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) stay on the releases page, but the old 1.0.0 installer is no longer offered; use the current 1.3.13 installer.
+If you chose your own capture folder in Settings, Snipwell keeps using it. The [1.0.0 release notes](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) stay on the releases page, but the old 1.0.0 installer is no longer offered; use the current 1.3.14 installer.
 
 ## 16. Hands-on practice (10 minutes)
 

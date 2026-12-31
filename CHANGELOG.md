@@ -9,11 +9,13 @@ flowchart LR
     C --> D["1.3.0<br/>14 Dec<br/>19 tools, edit_capture,<br/>admin policy"]
     D --> F["1.3.12<br/>16 Dec<br/>UI Spec Sheet,<br/>modern light look"]
     F --> G["1.3.13<br/>27 Dec<br/>Screen recording<br/>fixes"]
+    G --> H["1.3.14<br/>31 Dec<br/>Print"]
     F -.-> E["1.4 planned<br/>Recording and<br/>scroll capture"]
     class A,B,C safe
     class D core
     class F core
     class G core
+    class H core
     class E ext
     classDef core fill:#E8F1FF,stroke:#2F6FDB,stroke-width:1.5px,color:#0B1F44
     classDef safe fill:#E6F6EC,stroke:#2E8B57,stroke-width:1.5px,color:#0B3D20
@@ -21,6 +23,25 @@ flowchart LR
     classDef bad fill:#FDE8E8,stroke:#C73B3B,stroke-width:1.5px,color:#4A0F0F
     classDef ext fill:#F1F1F4,stroke:#6B6B7B,stroke-width:1.5px,color:#222233
 ```
+
+## 1.3.14 (December 31, 2026)
+
+### Highlights: Print
+
+Print your captures directly from Snipwell, with your annotations, without opening another app. You can see a preview and choose your printer before anything prints.
+
+### New
+
+- **Print button and Ctrl+P in the Editor.** Click the printer icon on the Editor toolbar or press Ctrl+P. The printed page includes every annotation, the same as Copy and Save copy.
+- **Print… in the menus.** Right-click an image in Recent captures or the Library and choose **Print…**. This prints the newest saved annotated copy, or the capture itself if there isn't one. The Editor canvas right-click menu also has **Print…**.
+- **Windows print dialog with preview.** Choose a printer (your default printer is preselected) and check the preview. Under **Size**, choose **Fit to page** (default) or **Actual size**. An image larger than the page continues on extra pages at Actual size. Under **Orientation**, choose **Auto** (default; landscape for wide images and portrait for tall ones), **Portrait** or **Landscape**. Pages have half-inch margins. If no printer is found, Snipwell tells you, and cancelling leaves your capture unchanged.
+- **Print is disabled for recordings.** Video recordings can't be printed, so Print is unavailable for them.
+- **Help additions.** About & Help has a new **Print a capture** section, and the shortcuts list now shows **Print (Editor) — Ctrl+P**.
+
+### Improvements and fixes since 1.3.13
+
+- **More reliable built-in self-tests.** The self-tests now check Recent captures ordering, deleted captures in the Recycle Bin and the recording bar more accurately, and the Editor self-test reports a clear error if its test image is missing. These changes affect testing only. A new self-test covers printing.
+
 
 ## 1.3.13 (December 27, 2026)
 
