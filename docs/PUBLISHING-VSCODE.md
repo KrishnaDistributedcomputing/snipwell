@@ -1,5 +1,7 @@
 # Publishing Snipwell for VS Code
 
+Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
+
 This guide explains, step by step, how the **Snipwell** extension for VS Code is packaged and published to the Visual Studio Marketplace, how to update it later, and what to do when something goes wrong. It also covers the optional command-line and Open VSX routes, and how to unpublish or remove the extension.
 
 **Current state (14 December 2026):**

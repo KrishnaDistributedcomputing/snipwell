@@ -1,5 +1,7 @@
 # Snipwell security best practices
 
+Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
+
 **Snipwell: Snip & Share Screenshots with AI Agents.** This is a step-by-step guide to using Snipwell safely: the Windows app, its local MCP connector (`snipwell-mcp.exe`) and the Snipwell extension for VS Code. Every step says **what to do**, **why**, and gives a **ready-to-copy sample**.
 
 It builds on two other documents and does not replace them:

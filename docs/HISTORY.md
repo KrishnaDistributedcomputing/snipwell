@@ -1,5 +1,7 @@
 # A short history of screen capture, and why agents need a safer way to see your screen
 
+Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
+
 From a key that printed the screen on paper to AI assistants that ask for screenshots: how screen capture tools changed, what changed when AI agents started looking at screens, and why capture for agents needs consent, limits and a record.
 
 Snipwell is a screen capture app for Windows by Krishna Venkataraman. It is not affiliated with, endorsed by or connected to any of the other products named on this page. They are mentioned only as part of the history.

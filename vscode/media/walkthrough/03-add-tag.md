@@ -1,5 +1,7 @@
 # Add a capture to the spec and tag it
 
+Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
+
 Captures come from the Snipwell Windows app (current release 1.3.18) or from any image file.
 
 1. Run **Snipwell: Add capture to spec** (Command Palette, Ctrl+Shift+P).

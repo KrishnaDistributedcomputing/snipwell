@@ -1,5 +1,7 @@
 # Capture guide: take an image, and where it goes
 
+Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
+
 A step-by-step guide to every way Snipwell captures an image, and then how captures are stored and organised on your PC. It describes Snipwell 1.3.18 and only features that are in it. For the full tour of the app, see the [User guide](GUIDE.md). For assistant tools, see the [Tools reference](TOOLS-REFERENCE.md).
 
 - [1. Before you start](#1-before-you-start)
@@ -131,7 +133,7 @@ The mini window is never part of a capture or a recording.
 
 ### 3.8 The notification area (tray)
 
-The [User guide](GUIDE.md#2-first-launch) says that closing the main window keeps Snipwell running in the notification area, so your capture keys keep working. Snipwell's engine defines a tray menu with **Capture**, **Open Capture Window**, **Library**, **Settings**, **Shortcuts (F1)** and **Quit Snipwell**. Use the capture keys or the Capture page if the menu is not offered on your PC.
+The [User guide](GUIDE.md#2-what-happens-when-i-start-snipwell-for-the-first-time) says that closing the main window keeps Snipwell running in the notification area, so your capture keys keep working. Snipwell's engine defines a tray menu with **Capture**, **Open Capture Window**, **Library**, **Settings**, **Shortcuts (F1)** and **Quit Snipwell**. Use the capture keys or the Capture page if the menu is not offered on your PC.
 
 When an AI assistant is connected, a separate Snipwell icon shows in the notification area. Its menu lets you revoke "allow for this session" permissions, open the activity log and disconnect the assistant.
 
@@ -149,11 +151,11 @@ No image is saved by this. If nothing is found, check that a Windows OCR languag
 2. Drag the area to record.
 3. Press **Shift+F9** to pause or resume, and **Shift+F10** to stop.
 
-The recording is an MP4 saved in your captures folder, named like `Snipwell_record_<date and time>.mp4`. See the [User guide](GUIDE.md#7-record-the-screen) for details.
+The recording is an MP4 saved in your captures folder, named like `Snipwell_record_<date and time>.mp4`. See the [User guide](GUIDE.md#7-how-do-i-record-the-screen) for details.
 
 ### 3.11 Ask an AI assistant to capture
 
-You need an assistant connected and the switch turned on. If you have not done that yet, follow [GUIDE.md](GUIDE.md#17-use-with-ai-assistants) first.
+You need an assistant connected and the switch turned on. If you have not done that yet, follow [GUIDE.md](GUIDE.md#17-how-do-i-connect-an-ai-assistant) first.
 
 1. In **Settings > AI assistants**, check that **Let AI assistants use Snipwell** is on.
 2. Ask your assistant in plain words, for example: "Capture my Chrome window and tell me why this page looks broken".
@@ -190,7 +192,7 @@ flowchart TD
 ```
 
 1. **The capture is already saved.** The original file is never changed by markup.
-2. In the **Editor**, mark it up with the colour-grouped toolbar: **Edit** (teal), **Annotate** (violet), **View** (amber) and **File** (slate-blue). Tools that do not fit go into the **...** menu. See [GUIDE.md](GUIDE.md#4-edit-and-annotate). Press **B** to choose **Blur**, drag over private details, and set the strength (0% to 100%) and style: Smooth blur, Pixelate (mosaic) or Frosted. Blur below 100% can leave text readable; for private details click **Use solid fill** (100%, solid fill with square corners). Select a region and click **Delete region** on the right to remove it. See [Hide private details](GUIDE.md#hide-private-details-blur-and-pixelate).
+2. In the **Editor**, mark it up with the colour-grouped toolbar: **Edit** (teal), **Annotate** (violet), **View** (amber) and **File** (slate-blue). Tools that do not fit go into the **...** menu. See [GUIDE.md](GUIDE.md#4-how-do-i-edit-and-annotate-a-capture). Press **B** to choose **Blur**, drag over private details, and set the strength (0% to 100%) and style: Smooth blur, Pixelate (mosaic) or Frosted. Blur below 100% can leave text readable; for private details click **Use solid fill** (100%, solid fill with square corners). Select a region and click **Delete region** on the right to remove it. See [Hide private details](GUIDE.md#how-do-i-hide-private-details-with-blur-or-pixelate).
 3. Click **Save copy** to write the marked-up image as a **new PNG next to the original**, named like `Snipwell 13 Dec 2026 3.14 PM_annotated.png`. If that name exists, Windows adds a number.
 4. **Save project** (in the File group, or the **...** menu when the window is narrow) never overwrites the original capture. It writes a separate editable `.kcap` file beside it, holding the original image and the annotations. The `.kcap` file is Snipwell's editable project format and is different from the `.kcap.json` tag file. If the project contains a blurred area, Snipwell warns **This project still holds the original image**: choose **Export image** (the default) for a flattened image to share, **Save project** to keep the editable project, or **Cancel** to write nothing. The question is asked once per session for each project.
 5. **Copy path** copies the file's path as text. **Open folder** shows the file in File Explorer.

@@ -1,5 +1,7 @@
 # Snipwell frequently asked questions
 
+Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
+
 Short answers about Snipwell and its AI assistant connector. They describe Snipwell 1.3.18. For detail, follow the links.
 
 - [The basics](#the-basics)
@@ -25,7 +27,7 @@ Any assistant that can start a local MCP server over stdio. Snipwell has one-cli
 
 ### Is it free? Does it need an account?
 
-There is no account, sign-in or licence check in the app.
+Yes, Snipwell is free, and no, it does not need an account. There is no sign-in or licence check in the app.
 
 ### How is Snipwell related to Krishna Capture and Flick?
 
@@ -52,6 +54,8 @@ flowchart LR
     classDef bad fill:#FDE8E8,stroke:#C73B3B,stroke-width:1.5px,color:#4A0F0F
     classDef ext fill:#F1F1F4,stroke:#6B6B7B,stroke-width:1.5px,color:#222233
 ```
+
+*Diagram summary:* Your screen content goes through the Snipwell connector on your PC and reaches the assistant you connected only after you click Allow; Snipwell itself does not connect to the internet, and the assistant's own privacy terms apply to anything it receives.
 
 ### Can an assistant capture my screen without asking?
 
@@ -173,6 +177,10 @@ No. **Save project** (in the File group, or the **...** menu when the window is 
 
 Yes. Press **Ctrl+P** in the Editor or click **Print**, or right-click an image in the Library or Recent captures and choose **Print…**. Recordings can't be printed. See [Copy, save and export](GUIDE.md#5-copy-save-and-export).
 
+### Does Snipwell have offline voice commands?
+
+Yes. Snipwell has offline voice commands, which are off by default; turn them on under **Settings > Voice commands**. They use the Windows speech recognizer with a fixed list of phrases. Say "Hey Krishna" followed by a command, or hold **Ctrl+Shift+Space** while you speak, for example "capture region", "start recording" or "undo". Audio is never stored or sent anywhere.
+
 ## Administrators
 
 ### Can I block it across the company?
@@ -205,9 +213,9 @@ The full agentic toolkit: 10 new tools (`get_capabilities`, `edit_capture`, `com
 
 Snipwell 1.3.18, released on 31 December 2026. It includes the updates from 1.3.14 to 1.3.18: Print, the file location menu, blur strength and styles, clipboard privacy, and a colour-grouped Editor toolbar, with Save project keeping the original capture. See the [1.3.18 release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.3.18). Microsoft Store updates roll out gradually; the GitHub release page always has the latest installer.
 
-### What is the UI Spec Sheet?
+### What is the UI spec sheet?
 
-A feature of Snipwell 1.3.12 that reads a capture on your PC and writes a design spec: colours, WCAG contrast checks, estimated text sizes and layout. Open it with the **UI spec sheet** button in the Editor's File group (or the **...** menu), or right-click a capture in Recent captures or the Library and choose **UI spec sheet...**. You can save it as Markdown, design tokens (JSON), Figma tokens or an AI handoff prompt. Nothing is uploaded.
+UI spec sheet is a feature added in Snipwell 1.3.12 that reads a capture on your PC and writes a design spec: colours, WCAG contrast checks, estimated text sizes and layout. Open it with the **UI spec sheet** button in the Editor's File group (or the **...** menu), or right-click a capture in Recent captures or the Library and choose **UI spec sheet...**. You can save it as Markdown, design tokens (JSON), Figma tokens or an AI handoff prompt. Nothing is uploaded.
 
 ### What is planned?
 

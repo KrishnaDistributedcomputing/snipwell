@@ -1,5 +1,7 @@
 # Privacy Policy: Snipwell
 
+Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
+
 _Last updated: 31 December 2026 (applies to Snipwell 1.3.18)_
 
 **Private by design.** Snipwell captures, edits, records and reads text on this PC. No account and no telemetry. Links open in your browser. If you turn on a local integration, the connected app has its own privacy settings.
@@ -10,7 +12,7 @@ Snipwell is an offline Windows app. **It collects no data.**
 - **No account.** There is nothing to sign in to.
 - **Your captures stay on your PC.** Screenshots, recordings, projects and tags are saved only to folders you control (by default `Pictures\Snipwell`).
 - **Copy Text (OCR)** uses the Windows OCR engine on your device. The image and the text never leave the PC.
-- **UI Spec Sheet** (new in 1.3.12) reads a capture on your PC to describe its colours, contrast, text sizes and layout. The capture and the spec files it saves stay on your PC.
+- **UI spec sheet** (new in 1.3.12) reads a capture on your PC to describe its colours, contrast, text sizes and layout. The capture and the spec files it saves stay on your PC.
 - **Voice commands** are off by default. When you turn them on, the Windows speech recognizer runs on the device with a fixed list of phrases. Audio is not stored or sent anywhere.
 - **Microphone and system audio** in recordings are off by default and are only used when you turn them on.
 - **Settings and logs** are stored locally in `%APPDATA%\Snipwell` and `%LOCALAPPDATA%\Snipwell\logs`. Logs hold technical messages only. They are never sent anywhere; you can share them yourself if you report a problem.

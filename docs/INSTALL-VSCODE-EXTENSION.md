@@ -1,5 +1,7 @@
 # Install the Snipwell VS Code extension: step-by-step picture guide
 
+Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
+
 This guide shows, picture by picture, how to install **Snipwell: Snip & Share Screenshots with AI Agents**, the Snipwell extension for Visual Studio Code (ID `krishna-venkataraman.snipwell`, version 0.2.3, published by **Apps By Krishna**).
 
 There are three ways to install it. Pick one:

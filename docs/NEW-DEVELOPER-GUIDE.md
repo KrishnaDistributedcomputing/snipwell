@@ -1,5 +1,7 @@
 # Snipwell for new developers: step-by-step guide
 
+Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
+
 This guide takes a developer who has never used Snipwell from a fresh Windows PC to writing a spec with tagged screenshots in VS Code, and to letting an AI assistant take screenshots with their permission. Every step says **what to do**, **why** it matters, and **what you should see**.
 
 It covers Snipwell 1.3.18 and the VS Code extension 0.2.3. If you only want to use the Snipwell app yourself, the [user guide](GUIDE.md) is shorter.
@@ -105,7 +107,7 @@ flowchart LR
 - **Do:** press your Capture hotkey (PrintScreen by default; the Capture page shows the key really in use) and drag over an area.
 - **Why:** this confirms the app works before you add assistants.
 - **See:** the capture opens in the Editor, and the file is saved in `Pictures\Snipwell`.
-- The Editor toolbar groups tools into **Edit**, **Annotate**, **View** and **File**. To hide private details, use **Blur** at 100% (a solid fill with square corners). **Save project** writes a separate `.kcap` file and keeps the original capture. See the [user guide](GUIDE.md#4-edit-and-annotate).
+- The Editor toolbar groups tools into **Edit**, **Annotate**, **View** and **File**. To hide private details, use **Blur** at 100% (a solid fill with square corners). **Save project** writes a separate `.kcap` file and keeps the original capture. See the [user guide](GUIDE.md#4-how-do-i-edit-and-annotate-a-capture).
 
 ## 3. Turn on AI assistants
 

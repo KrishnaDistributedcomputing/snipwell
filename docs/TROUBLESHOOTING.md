@@ -1,5 +1,7 @@
 # Snipwell troubleshooting
 
+Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
+
 Problems people have actually run into with Snipwell and its AI assistant connector, with the cause and the fix for each. Start with the decision tree, then jump to the section that matches what you see. This page covers Snipwell 1.3.18.
 
 - [1. Quick checks](#1-quick-checks)

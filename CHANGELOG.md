@@ -1,5 +1,7 @@
 # Changelog
 
+Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
+
 All notable changes to Snipwell, newest first. Version numbers follow the pattern major.minor.patch. Dates are 2026.
 
 ```mermaid
@@ -32,6 +34,8 @@ flowchart LR
     classDef ext fill:#F1F1F4,stroke:#6B6B7B,stroke-width:1.5px,color:#222233
 ```
 
+<a id="whats-new-in-1318"></a>
+
 ## 1.3.18 (December 31, 2026)
 
 This release keeps the original capture safe when you save a project, tightens a few file and launch checks, and gives the Editor toolbar grouped tools.
@@ -43,6 +47,16 @@ This release keeps the original capture safe when you save a project, tightens a
 - **Editor toolbar.** Tools are grouped on soft coloured pills: Edit, Annotate, View and File. Buttons are 36x36. Blur shows an icon and the word "Blur". The active tool has a stronger shade and a 2px underline. Tooltips read "Name (Shortcut)" and open under their button. Undo, Redo and Select stay visible when the window is narrow; other tools move into the "..." menu. Copy stays the only solid teal button.
 - **Blur options and zoom.** At 100% strength, Style and Rounded are disabled and the label reads "Solid fill, square corners". "Delete region" is at the far right in red. One zoom readout sits between - and +; click the percentage to return to 100%.
 - **Assistants and the Library.** Assistants still open saved Library captures without asking first, as before.
+
+### Screenshots
+
+![Snipwell 1.3.18 Editor toolbar with grouped tools, Blur and Copy](docs/images/snipwell-1.3.18-editor-wide.png)
+
+![Blur options at 100%: Style and Rounded disabled, solid fill with square corners](docs/images/snipwell-1.3.18-blur-100.png)
+
+![Snipwell 1.3.18 Editor in a narrow window, with Undo, Redo and Select still visible](docs/images/snipwell-1.3.18-editor-narrow.png)
+
+<a id="whats-new-in-1317"></a>
 
 ## 1.3.17 (December 31, 2026)
 
@@ -56,6 +70,7 @@ This release keeps the original capture safe when you save a project, tightens a
 - **Editor, Callouts & Accent.** Compact toolbar with Undo, Redo and Select pinned first, tooltips with shortcuts, file name and Saved/Unsaved status line, and Esc returning to Select. Callouts grow and wrap to keep text inside. Controls use the theme accent instead of Windows blue.
 - **Library, Print, PrtSc & Settings.** Library menu puts Folder, Open file location and Copy file path first and Move to Recycle Bin last, with 7-second undo on removal. Print removes the duplicate Orientation option and renames Size to Image scaling. Settings detects if Windows uses PrtSc for its snipping tool and guides you without changing Windows settings, uses plain shortcut wording ("Select a shortcut to change it.") with one Change button per row, and renames Skin to Theme.
 
+<a id="whats-new-in-1316"></a>
 
 ## 1.3.16 (December 31, 2026)
 
@@ -85,6 +100,7 @@ The existing Pixelate tool still works and now uses the same strength and style 
 
 - **New built-in self-test.** A new self-test checks blur regions, styles, strengths, output, undo and redo. This affects testing only.
 
+<a id="whats-new-in-1315"></a>
 
 ## 1.3.15 (December 31, 2026)
 
@@ -107,8 +123,11 @@ The existing menu items, including **Print…**, are unchanged.
 
 - **New built-in self-test.** A new self-test checks the file location menu for images, recordings and missing files. This affects testing only.
 
+<a id="whats-new-in-1314"></a>
 
 ## 1.3.14 (December 31, 2026)
+
+> Historical note: since 1.3.17, **Size** is called **Image scaling** and the duplicate Orientation option is removed. For current steps, see [How do I print a capture?](docs/GUIDE.md#how-do-i-print-a-capture).
 
 ### Highlights: Print
 
@@ -126,6 +145,7 @@ Print your captures directly from Snipwell, with your annotations, without openi
 
 - **More reliable built-in self-tests.** The self-tests now check Recent captures ordering, deleted captures in the Recycle Bin and the recording bar more accurately, and the Editor self-test reports a clear error if its test image is missing. These changes affect testing only. A new self-test covers printing.
 
+<a id="whats-new-in-1313"></a>
 
 ## 1.3.13 (December 27, 2026)
 
@@ -136,6 +156,7 @@ Print your captures directly from Snipwell, with your annotations, without openi
 - **The Video option in the mini window** is no longer cut off.
 - **Recordings of a still screen keep their full length.** Before, recording a screen that did not change could give a very short video.
 
+<a id="whats-new-in-1312"></a>
 
 ## 1.3.12 (December 16, 2026)
 
@@ -176,6 +197,12 @@ Choose **Copy image**, **Delete image** (it goes to the Recycle Bin, so you can 
 ### Under the hood
 The app's code was cleaned up: duplicated helpers were merged, and code that was no longer used was removed. Nothing you use changed.
 
+### Screenshots
+
+![The Snipwell mini window in the light look](docs/images/11-mini-window.png)
+
+<a id="whats-new-in-132"></a>
+
 ## 1.3.2 (December 15, 2026)
 
 ### Improved: a clear, animated selection outline
@@ -193,6 +220,8 @@ Copying a capture from the Editor used to copy only the file path, or the origin
 - In the **Library**, the new **Copy** button copies the selected capture. If you saved an annotated copy of it, that version is copied.
 - If another program is using the clipboard at that moment, Snipwell tries again for about a second before it gives up.
 - The automatic copy right after a capture is unchanged: it copies the new, unedited picture when "Copy to clipboard" is on.
+
+<a id="whats-new-in-131"></a>
 
 ## 1.3.1 (December 14, 2026)
 
@@ -213,6 +242,8 @@ You can turn this off under **Capture > Hide Snipwell while capturing**. It's on
 
 ### Fixed: Start with Windows in the Microsoft Store version
 In the Microsoft Store (packaged) version, turning on "Start with Windows" could create a startup entry that doesn't work. That version now leaves startup to Windows: turn Snipwell on or off under **Windows Settings > Apps > Startup**. The installer version still uses the Snipwell setting.
+
+<a id="whats-new-in-130"></a>
 
 ## 1.3.0 (14 December 2026)
 
@@ -245,6 +276,15 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 ### Documentation
 - New guides: [Tools reference](docs/TOOLS-REFERENCE.md), [Security](docs/SECURITY.md), [Administrator guide](docs/ADMIN-GUIDE.md), [Architecture](docs/ARCHITECTURE.md), [Troubleshooting](docs/TROUBLESHOOTING.md), [FAQ](docs/FAQ.md) and [Building](docs/BUILDING.md).
 
+### More from this release
+
+- **A full toolkit for AI agents.** Assistants can add numbered steps, callouts, spotlight and magnify to a capture, put a box around a button just by naming its text, and save the result as a new file.
+- **Redact before sharing.** An assistant can black out email addresses, card numbers, phone numbers, keys and URLs it finds, or any text you name.
+- **Compare, search and organise.** Spot what changed between two captures; search, tag, pin, rename, export and open captures in Snipwell.
+- **You decide what assistants may do.** New switches in Settings > AI assistants. Copying to your clipboard and changing or recycling your own captures are off by default and ask every time. See [Use with AI assistants](README.md#use-with-ai-assistants).
+- **Still only looking.** Snipwell never clicks, types or controls other apps, and stays local-only.
+
+<a id="whats-new-in-120"></a>
 
 ## 1.2.0 (14 December 2026)
 
@@ -259,6 +299,14 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 - The activity log records how the window was chosen and how it was captured.
 - Snipwell is local-only by decision (December 13, 2026): no network transport will be added to the product.
 
+### More from this release
+
+- **Clean window captures for AI assistants.** A window is captured on its own, even when other windows cover it.
+- **"Capture my Chrome window."** Assistants can pick a window by app name, or ask for the window you're working in. Minimized windows can be restored briefly, captured and minimized again, after you approve.
+- **Connect in one click.** Settings > AI assistants has Connect and Disconnect for Claude Desktop, Cursor and VS Code, plus **Copy config** for any other local MCP client. See [Use with AI assistants](README.md#use-with-ai-assistants).
+- **Still local-only.** No network connection, ever. Every capture still asks you first.
+
+<a id="whats-new-in-110"></a>
 
 ## 1.1.0 (13 December 2026)
 
@@ -301,3 +349,12 @@ First public release.
 
 ### Changed
 - The release package ships without debug symbols and debug logging.
+
+### More from this release
+
+- **Use Snipwell from your AI assistant.** Claude Desktop, Cursor, VS Code and Claude Code can capture and read your screen through Snipwell, with a permission prompt for every capture. See [Use with AI assistants](README.md#use-with-ai-assistants).
+- **New name: Snipwell** (formerly Krishna Capture), with a new icon. On first run it copies your settings and captures from the old Krishna Capture folders into new Snipwell folders. Nothing is deleted.
+- **Blur and Pixelate now work.** They hide the real pixels under the box, on screen and in the saved copy.
+- **Clean canvas for every capture.** Annotations and undo history no longer carry over to the next capture.
+- **Text tool fixed.** Click, type in the box, and the text is saved with the image.
+- **Save copy** now includes arrows, shapes, Blur and Pixelate.

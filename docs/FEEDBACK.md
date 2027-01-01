@@ -1,5 +1,7 @@
 # Feedback: bugs, ideas and general comments
 
+Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
+
 Snipwell has no telemetry. It does not send usage data, crash reports or anything else from your PC, and it has no account. That means nobody learns about your problem unless you tell us. **GitHub Issues is the way to do that**, and it is the only feedback channel.
 
 **From the app:** open **About & Help** and click **Send feedback**. It opens the GitHub issue chooser in your browser; Snipwell itself sends nothing.

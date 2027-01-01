@@ -1,5 +1,7 @@
 # VS Code extension release assets
 
+Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
+
 The extension package is attached to a GitHub release ([Snipwell 1.3.12](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.3.12), next to that release's Windows installer; direct download: [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.12/snipwell-0.2.3.vsix)). It is not committed to the repository.
 
 | Asset | Version | Size (bytes) | SHA-256 |

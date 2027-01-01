@@ -1,5 +1,7 @@
 # Snipwell for VS Code
 
+Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
+
 **The screenshot tool your AI assistant can safely use.**
 
 Write specs with **tagged screenshots**. Add Snipwell captures (or any image) to your workspace, give each one a stable id, tags and a requirement, reference them in markdown, generate a figure index, and ask Copilot to find them: *"Find the screenshots tagged login."*
