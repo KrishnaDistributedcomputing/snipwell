@@ -2,7 +2,7 @@
 
 Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
 
-_Last updated: 31 December 2026 (applies to Snipwell 1.3.18)_
+_Last updated: 31 December 2026 (applies to Snipwell 1.3.19)_
 
 **Private by design.** Snipwell captures, edits, records and reads text on this PC. No account and no telemetry. Links open in your browser. If you turn on a local integration, the connected app has its own privacy settings.
 

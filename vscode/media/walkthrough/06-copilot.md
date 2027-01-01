@@ -2,7 +2,7 @@
 
 Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
 
-Part of Snipwell for VS Code 0.2.3, which works with the Snipwell Windows app 1.3 or newer (current release 1.3.18).
+Part of Snipwell for VS Code 0.2.3, which works with the Snipwell Windows app 1.3 or newer (current release 1.3.19).
 
 1. Open Copilot Chat in **Agent** mode.
 2. Make sure the **Find Snipwell spec images** tool (`#specImages`) is enabled in the tools list.

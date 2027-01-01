@@ -16,6 +16,7 @@ flowchart LR
     I --> J["1.3.16<br/>31 Dec<br/>Blur strength<br/>and styles"]
     J --> K["1.3.17<br/>31 Dec<br/>Privacy, blur<br/>and UI polish"]
     K --> L["1.3.18<br/>31 Dec<br/>Safer saving<br/>and Editor toolbar"]
+    L --> M["1.3.19<br/>31 Dec<br/>Rewritten Help<br/>and documentation"]
     F -.-> E["1.4 planned<br/>Recording and<br/>scroll capture"]
     class A,B,C safe
     class D core
@@ -26,6 +27,7 @@ flowchart LR
     class J core
     class K core
     class L core
+    class M core
     class E ext
     classDef core fill:#E8F1FF,stroke:#2F6FDB,stroke-width:1.5px,color:#0B1F44
     classDef safe fill:#E6F6EC,stroke:#2E8B57,stroke-width:1.5px,color:#0B3D20
@@ -33,6 +35,19 @@ flowchart LR
     classDef bad fill:#FDE8E8,stroke:#C73B3B,stroke-width:1.5px,color:#4A0F0F
     classDef ext fill:#F1F1F4,stroke:#6B6B7B,stroke-width:1.5px,color:#222233
 ```
+
+<a id="whats-new-in-1319"></a>
+
+## 1.3.19 (December 31, 2026)
+
+This release rewrites the in-app Help, updates the welcome tour and refreshes the documentation.
+
+### Changes
+
+- **In-app Help rewritten with question-style answers.** About & Help (F1) opens with a definition of Snipwell and gives direct answers about capturing, annotating, saving, printing and troubleshooting. It covers the current Editor toolbar, Blur and solid fill, file locations and offline voice commands, and explains the difference between editable .kcap projects and .kcap.json tag files.
+- **Updated welcome tour.** The welcome tour describes the current Capture, Library, Editor and Settings pages.
+- **Print screen key notice.** The notice shown when Windows uses Print screen for its own screen capture describes the current options without changing Windows settings.
+- **Documentation refresh.** The README, user guide and FAQ use consistent, current instructions. Detailed release notes are in this changelog, and the user guide adds a table of default settings.
 
 <a id="whats-new-in-1318"></a>
 

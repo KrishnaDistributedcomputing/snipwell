@@ -2,7 +2,7 @@
 
 Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
 
-This guide describes the current features of Snipwell 1.3.18. For earlier changes, see the [changelog](../CHANGELOG.md).
+This guide describes the current features of Snipwell 1.3.19. For earlier changes, see the [changelog](../CHANGELOG.md).
 
 ## Contents
 
@@ -31,21 +31,21 @@ This guide describes the current features of Snipwell 1.3.18. For earlier change
 
 Download and run the Snipwell installer from GitHub; optionally verify its SHA-256 checksum first.
 
-1. Download `Snipwell-Setup-1.3.18.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-Setup-1.3.18.exe).
+1. Download `Snipwell-Setup-1.3.19.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.19/Snipwell-Setup-1.3.19.exe).
 2. **Verify it (recommended).** In PowerShell, in the folder you saved it to, run:
 
    ```powershell
-   Get-FileHash .\Snipwell-Setup-1.3.18.exe -Algorithm SHA256
+   Get-FileHash .\Snipwell-Setup-1.3.19.exe -Algorithm SHA256
    ```
 
-   The result must be `69b59727f956a0b7ac092cccb1114315360bb8759909e039fe6b2f00b8e17c66`. If it is different, do not run the file.
+   The result must be `84a04fbbf695f36103a6e2cdb0604c5d331f1ba30ef2f0483dbaf8daafbd69e0`. If it is different, do not run the file.
 3. Double-click the installer. The installer is not code-signed yet, so Windows SmartScreen may show **Windows protected your PC**. If the checksum matched, click **More info**, then **Run anyway**.
 4. Follow the installer. It does not need administrator rights and installs to `%LOCALAPPDATA%\Programs\Snipwell`. It adds a Start menu shortcut, and offers an optional desktop shortcut.
 5. Leave **Launch Snipwell** ticked on the last page, or start it from the Start menu.
 
 If your computer is managed by an organisation, its security policy may block unsigned apps. In that case ask your IT team; do not turn security features off.
 
-The portable version is [Snipwell-1.3.18-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-1.3.18-win-x64.zip), SHA-256 `5e5634c6467fb70b21c12c4ac9abf52b0104fab7125dfcc8f209f1e66c860ca5`. Snipwell is also available from the [Microsoft Store](https://apps.microsoft.com/detail/9NCD0FTCD9GN). Microsoft Store updates roll out gradually; the GitHub release page always has the latest installer.
+The portable version is [Snipwell-1.3.19-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.19/Snipwell-1.3.19-win-x64.zip), SHA-256 `3cf1e1ffe78d2d441bd722af5b7165a9c55c5e4b757505f889d3e36b0d373c1a`. Snipwell is also available from the [Microsoft Store](https://apps.microsoft.com/detail/9NCD0FTCD9GN). Microsoft Store updates roll out gradually; the GitHub release page always has the latest installer.
 
 <a id="2-first-launch"></a>
 
@@ -355,7 +355,7 @@ Snipwell is the new name of Krishna Capture (version 1.0.0). To upgrade:
 2. Start Snipwell. On first run it copies your settings from `%APPDATA%\Krishna Capture`, your logs and history from `%LOCALAPPDATA%\Krishna Capture`, and your captures from `Pictures\Krishna Capture` into new `Snipwell` folders.
 3. Nothing is deleted. The old folders stay where they are. Once you have checked that your captures are in `Pictures\Snipwell`, you can delete the old folder yourself.
 
-If you chose your own capture folder in Settings, Snipwell keeps using it. The [1.0.0 release notes](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) stay on the releases page, but the old 1.0.0 installer is no longer offered; use the current 1.3.18 installer.
+If you chose your own capture folder in Settings, Snipwell keeps using it. The [1.0.0 release notes](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) stay on the releases page, but the old 1.0.0 installer is no longer offered; use the current 1.3.19 installer.
 
 <a id="16-hands-on-practice-10-minutes"></a>
 

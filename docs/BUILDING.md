@@ -2,7 +2,7 @@
 
 Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
 
-How to build, test and package Snipwell from source. Everything here comes from the scripts and configuration in the repository. The source code is kept in a private repository; this page describes how the published builds are made. The current release is Snipwell 1.3.18.
+How to build, test and package Snipwell from source. Everything here comes from the scripts and configuration in the repository. The source code is kept in a private repository; this page describes how the published builds are made. The current release is Snipwell 1.3.19.
 
 - [1. What you are building](#1-what-you-are-building)
 - [2. Requirements](#2-requirements)

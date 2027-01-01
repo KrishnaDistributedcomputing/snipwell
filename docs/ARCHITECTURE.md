@@ -2,7 +2,7 @@
 
 Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
 
-This page explains how Snipwell is put together: the desktop app, the local connector that AI assistants talk to, and how a request travels from an assistant to your screen and back. It describes Snipwell 1.3.18 (the current release). Items marked **New in 1.3** were added in that release.
+This page explains how Snipwell is put together: the desktop app, the local connector that AI assistants talk to, and how a request travels from an assistant to your screen and back. It describes Snipwell 1.3.19 (the current release). Items marked **New in 1.3** were added in that release.
 
 - [1. The big picture](#1-the-big-picture)
 - [2. Components](#2-components)
@@ -283,7 +283,7 @@ The Store package (MSIX) contains two application entries:
 - **Snipwell** (`Snipwell.exe`), the visible app with a start-up task.
 - **SnipwellMcp** (`snipwell-mcp.exe`), hidden from the Start menu (`AppListEntry="none"`), allowed to run several copies at once (`SupportsMultipleInstances`), with a console execution alias named `snipwell-mcp.exe`.
 
-The alias puts `snipwell-mcp.exe` on the PATH so an assistant can start it with working stdin and stdout. The installer build (`Snipwell-Setup-1.3.18.exe`) installs the same files to `%LOCALAPPDATA%\Programs\Snipwell` without needing the alias; assistants use the full path instead.
+The alias puts `snipwell-mcp.exe` on the PATH so an assistant can start it with working stdin and stdout. The installer build (`Snipwell-Setup-1.3.19.exe`) installs the same files to `%LOCALAPPDATA%\Programs\Snipwell` without needing the alias; assistants use the full path instead.
 
 ```mermaid
 flowchart LR

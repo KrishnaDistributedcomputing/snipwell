@@ -2,7 +2,7 @@
 
 Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
 
-Practical examples for using Snipwell 1.3.18 with an AI assistant: what to ask, what the assistant sends, how to set up a client, how administrators can turn the feature off, and what each error means.
+Practical examples for using Snipwell 1.3.19 with an AI assistant: what to ask, what the assistant sends, how to set up a client, how administrators can turn the feature off, and what each error means.
 
 Everything here runs on your PC. Snipwell's connector (`snipwell-mcp.exe`) is a local program that your assistant starts. It opens no network port, and every capture shows a Snipwell prompt that you answer first.
 

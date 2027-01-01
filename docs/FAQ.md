@@ -2,7 +2,7 @@
 
 Snipwell is a free, offline Windows 10 and 11 app that captures, annotates and records the screen, reads text from images on your PC, and shares screen content with AI assistants only with your permission.
 
-Short answers about Snipwell and its AI assistant connector. They describe Snipwell 1.3.18. For detail, follow the links.
+Short answers about Snipwell and its AI assistant connector. They describe Snipwell 1.3.19. For detail, follow the links.
 
 - [The basics](#the-basics)
 - [Privacy and safety](#privacy-and-safety)
@@ -211,7 +211,7 @@ The full agentic toolkit: 10 new tools (`get_capabilities`, `edit_capture`, `com
 
 ### What is the current version?
 
-Snipwell 1.3.18, released on 31 December 2026. It includes the updates from 1.3.14 to 1.3.18: Print, the file location menu, blur strength and styles, clipboard privacy, and a colour-grouped Editor toolbar, with Save project keeping the original capture. See the [1.3.18 release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.3.18). Microsoft Store updates roll out gradually; the GitHub release page always has the latest installer.
+Snipwell 1.3.19, released on 31 December 2026. It rewrites the in-app Help with question-style answers, updates the welcome tour and refreshes the documentation. It includes the updates from 1.3.14 to 1.3.18: Print, the file location menu, blur strength and styles, clipboard privacy, and a colour-grouped Editor toolbar, with Save project keeping the original capture. See the [1.3.19 release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.3.19). Microsoft Store updates roll out gradually; the GitHub release page always has the latest installer.
 
 ### What is the UI spec sheet?
 

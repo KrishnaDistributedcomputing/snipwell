@@ -13,7 +13,7 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 | Attribute | Details |
 | --- | --- |
 | What it is | A screenshot, annotation, text recognition (OCR) and screen recording app |
-| Current published version | Snipwell 1.3.18 |
+| Current published version | Snipwell 1.3.19 |
 | Platform | Windows 10 and 11 (64-bit, x64) |
 | Cost | Free; no account required |
 | Privacy | Works offline with no telemetry; captures are saved locally, by default in `Pictures\Snipwell` |
@@ -26,13 +26,13 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 
 | Get | Download |
 | --- | --- |
-| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.18.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-Setup-1.3.18.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-Setup-1.3.18.exe.sha256) |
-| **Snipwell for Windows 10/11 (portable zip)** | [Snipwell-1.3.18-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-1.3.18-win-x64.zip) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-1.3.18-win-x64.zip.sha256) |
+| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.19.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.19/Snipwell-Setup-1.3.19.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.19/Snipwell-Setup-1.3.19.exe.sha256) |
+| **Snipwell for Windows 10/11 (portable zip)** | [Snipwell-1.3.19-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.19/Snipwell-1.3.19-win-x64.zip) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.19/Snipwell-1.3.19-win-x64.zip.sha256) |
 | **Snipwell for VS Code (preview)** | [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.12/snipwell-0.2.3.vsix) |
 
 The Windows installer and portable zip are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest), and Snipwell is also in the [Microsoft Store](https://apps.microsoft.com/detail/9NCD0FTCD9GN). The VS Code extension 0.2.3 is attached to the [1.3.12 release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.3.12). Microsoft Store updates roll out gradually; the GitHub release page always has the latest installer. The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
 
-The installer is 38 MB (40,164,301 bytes) and the portable zip is 52 MB (54,840,017 bytes). Earlier versions are on the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases). The installer installs per user to `%LOCALAPPDATA%\Programs\Snipwell`, adds a Start menu shortcut and an uninstaller, and includes the .NET and Windows App SDK runtimes, so nothing else needs to be installed.
+The installer is 38 MB (40,181,442 bytes) and the portable zip is 52 MB (54,858,779 bytes). Earlier versions are on the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases). The installer installs per user to `%LOCALAPPDATA%\Programs\Snipwell`, adds a Start menu shortcut and an uninstaller, and includes the .NET and Windows App SDK runtimes, so nothing else needs to be installed.
 
 **Guides:** [Help guide for the VS Code extension](vscode/media/help/help.md) · [Extension README](vscode/README.md) · [New developer guide](docs/NEW-DEVELOPER-GUIDE.md) · [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md) · [Security best practices](docs/SECURITY-BEST-PRACTICES.md) · [Publishing the VS Code extension](docs/PUBLISHING-VSCODE.md) · [Install the VS Code extension: picture guide](docs/INSTALL-VSCODE-EXTENSION.md) · [User guide](docs/GUIDE.md)
 
@@ -103,7 +103,7 @@ Details are in [docs/FEEDBACK.md](docs/FEEDBACK.md).
 
 ## Release notes
 
-The current published release is Snipwell 1.3.18. It keeps the original capture when you save a project, adds safer file handling and groups the Editor toolbar by colour. See the [changelog](CHANGELOG.md) for the full history.
+The current published release is Snipwell 1.3.19. It rewrites the in-app Help with question-style answers, updates the welcome tour and refreshes the documentation. See the [changelog](CHANGELOG.md) for the full history.
 
 ## What it looks like
 
@@ -284,30 +284,30 @@ Organisations can block the feature with the Group Policy value `DisableAiAssist
 In PowerShell, in the folder where you saved the file:
 
 ```powershell
-Get-FileHash .\Snipwell-Setup-1.3.18.exe -Algorithm SHA256
+Get-FileHash .\Snipwell-Setup-1.3.19.exe -Algorithm SHA256
 ```
 
 The hash should be:
 
 ```
-69b59727f956a0b7ac092cccb1114315360bb8759909e039fe6b2f00b8e17c66
+84a04fbbf695f36103a6e2cdb0604c5d331f1ba30ef2f0483dbaf8daafbd69e0
 ```
 
-The same checksum is published as `Snipwell-Setup-1.3.18.exe.sha256` on the release page.
+The same checksum is published as `Snipwell-Setup-1.3.19.exe.sha256` on the release page.
 
-For the portable zip (52 MB, 54,840,017 bytes):
+For the portable zip (52 MB, 54,858,779 bytes):
 
 ```powershell
-Get-FileHash .\Snipwell-1.3.18-win-x64.zip -Algorithm SHA256
+Get-FileHash .\Snipwell-1.3.19-win-x64.zip -Algorithm SHA256
 ```
 
 The hash should be:
 
 ```
-5e5634c6467fb70b21c12c4ac9abf52b0104fab7125dfcc8f209f1e66c860ca5
+3cf1e1ffe78d2d441bd722af5b7165a9c55c5e4b757505f889d3e36b0d373c1a
 ```
 
-The checksums are published with the release: [Snipwell-Setup-1.3.18.exe.sha256](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-Setup-1.3.18.exe.sha256) and [Snipwell-1.3.18-win-x64.zip.sha256](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-1.3.18-win-x64.zip.sha256).
+The checksums are published with the release: [Snipwell-Setup-1.3.19.exe.sha256](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.19/Snipwell-Setup-1.3.19.exe.sha256) and [Snipwell-1.3.19-win-x64.zip.sha256](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.19/Snipwell-1.3.19-win-x64.zip.sha256).
 
 ## A note about SmartScreen
 
