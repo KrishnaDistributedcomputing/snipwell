@@ -223,7 +223,7 @@ Returns the image plus `{ "capture_id", "width", "height", "returned_width", "re
   ] } }
 ```
 
-Coordinates are in the capture's own pixels. Colours are `#RRGGBB` or `red`, `yellow`, `green`, `blue`, `black`, `white` and `orange` (default: Snipwell red). `blur` pixelates and blurs the area so the text can't be read, in the image and in the saved copy. The original is kept and a new annotated copy is saved. The result has `capture_id` (the new copy) and `source_capture_id`. You can send 1-100 annotations per call.
+Coordinates are in the capture's own pixels. Colours are `#RRGGBB` or `red`, `yellow`, `green`, `blue`, `black`, `white` and `orange` (default: Snipwell red). `blur` pixelates and blurs the area in the image and in the saved copy; for secrets, use solid redaction, because blur can leave text readable. The original is kept and a new annotated copy is saved. The result has `capture_id` (the new copy) and `source_capture_id`. You can send 1-100 annotations per call.
 
 ## 3. Setting up a client
 

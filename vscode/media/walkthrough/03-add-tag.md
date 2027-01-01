@@ -1,6 +1,6 @@
 # Add a capture to the spec and tag it
 
-Captures come from the Snipwell Windows app (current release 1.3.12) or from any image file.
+Captures come from the Snipwell Windows app (current release 1.3.18) or from any image file.
 
 1. Run **Snipwell: Add capture to spec** (Command Palette, Ctrl+Shift+P).
 2. Choose **Recent Snipwell capture**, **Image file...** or **Clipboard image**.

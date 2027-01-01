@@ -132,6 +132,16 @@ flowchart TD
 
 Layers 1 to 4 are checked before any prompt is shown, so a blocked or rate-limited request never interrupts you.
 
+### Hardening in 1.3.18
+
+- **Projects.** Save project never overwrites the original capture; it writes a separate `.kcap` file beside it.
+- **Helper programs.** FFmpeg, Notepad and File Explorer start by their full paths.
+- **Image decoding.** Images are decoded only up to 64 megapixels.
+- **Assistant open requests.** An assistant can ask Snipwell to open only an image inside the captures folder. Requests older than 60 seconds are ignored. The optional local AI-assistant connection remains off by default, and asking before an assistant opens saved Library captures also remains off by default.
+- **Library rename.** Renaming refuses reserved Windows names: CON, PRN, AUX, NUL, COM1–COM9 and LPT1–LPT9.
+- **Library writes.** Saving into the Library stays inside the Library folder, even through folder links.
+- **Reliability.** Clipboard memory is freed if a copy fails, and the Rust core catches panics at its exported functions instead of letting them cross into the app.
+
 ## 4. Consent prompts
 
 ### Design
@@ -453,6 +463,8 @@ flowchart LR
     classDef bad fill:#FDE8E8,stroke:#C73B3B,stroke-width:1.5px,color:#4A0F0F
     classDef ext fill:#F1F1F4,stroke:#6B6B7B,stroke-width:1.5px,color:#222233
 ```
+
+**Clipboard.** Every image, text and colour copy from Snipwell is marked with Windows clipboard flags (`CanUploadToCloudClipboard` = 0) so Windows won't sync it to your other devices. **Settings > Keep captures in clipboard history** is on by default, so you can paste earlier copies with **Win+V** on this PC. Turn it off to exclude new copies from clipboard history as well, using `CanIncludeInClipboardHistory` = 0 and `ExcludeClipboardContentFromMonitorProcessing`.
 
 ## 12. Data Snipwell stores
 

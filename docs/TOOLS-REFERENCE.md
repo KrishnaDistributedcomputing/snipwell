@@ -426,7 +426,7 @@ Used by `edit_capture` (and, for the original five, `annotate_capture`). Every o
 | `stamp` | `x`, `y`, `kind` (check, cross, warning, info, star, question), `size`, style | An icon |
 | `spotlight` | rectangle, `dim` (0 to 1, default 0.6) | Dims everything outside the rectangle |
 | `magnify` | `source` (rectangle), `dest` ({x, y}), `scale` (1 to 8, default 2), style | Enlarged copy placed at `dest` |
-| `blur` | rectangle, `strength` (1 to 100, default 50) | Blur so it cannot be read |
+| `blur` | rectangle, `strength` (1 to 100, default 50) | Blur the area; use a solid redaction for secrets, because blur can leave text readable |
 | `pixelate` | rectangle, `cell` (2 to 200, default 12) | Mosaic |
 | `redact` | rectangle, `color` (default black) | Solid cover. **Use this, not blur, for secrets** |
 | `redact_text` | `text` and/or `category` (`email`, `card`, `phone`, `secret`, `url`), `require_match`, `pad`, `color` | Finds text with OCR and covers every match. `card` matches 13 to 19 digit numbers that pass the Luhn check. `require_match: true` fails with `REDACTION_NOT_FOUND` if nothing matched |

@@ -389,6 +389,8 @@ Per user. Nothing is stored machine-wide except what you deploy.
 
 Snipwell has no machine-wide data store and no service.
 
+**Clipboard.** Every image, text and colour copy from Snipwell is marked with Windows clipboard flags (`CanUploadToCloudClipboard` = 0) so Windows won't sync it to your other devices. **Settings > Keep captures in clipboard history** is on by default, so you can paste earlier copies with **Win+V** on this PC. Turn it off to exclude new copies from clipboard history as well, using `CanIncludeInClipboardHistory` = 0 and `ExcludeClipboardContentFromMonitorProcessing`.
+
 ## 10. Connecting assistants on managed PCs
 
 Snipwell does not push anything into an assistant. Each user connects their own assistant:

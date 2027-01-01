@@ -13,7 +13,7 @@ A step-by-step guide to every way Snipwell captures an image, and then how captu
 
 ## 1. Before you start
 
-- Open Snipwell once. The **Capture** page shows your live capture key in the **HOTKEY** line. The default is **PrintScreen**. If another app already owns that key, Snipwell picks a free one (for example Ctrl+Shift+PrintScreen) and tells you once. If PrintScreen opens Windows' own snipping tool, turn that off in **Settings > Accessibility > Keyboard > Use the Print screen key to open screen capture**.
+- Open Snipwell once. The **Capture** page shows your live capture key in the **HOTKEY** line. The default is **PrintScreen**. If another app already owns that key, Snipwell picks a free one (for example Ctrl+Shift+PrintScreen) and tells you once. If PrintScreen opens Windows' own screen capture, turn that off in **Settings > Accessibility > Keyboard > Use the Print screen key to open screen capture**.
 - Everything stays on your PC. Snipwell never uploads a capture.
 - Captures are saved automatically the moment you take them. You do not have to press Save.
 
@@ -21,13 +21,13 @@ A step-by-step guide to every way Snipwell captures an image, and then how captu
 
 | I want to capture... | Use | Key or button |
 | --- | --- | --- |
-| Any area, a window or the screen (my choice at the time) | **Quick Capture**: the overlay | PrintScreen, or the **Capture** button |
-| One window | Overlay in window mode, or the mini window's **Window** button | **Space** in the overlay; **Alt+PrintScreen** |
-| Everything on all my screens | The mini window's **Fullscreen** button | **Ctrl+Alt+PrintScreen** |
+| Any area or a window (my choice at the time) | **Image > Region**: the overlay | PrintScreen, or the **Capture region** button |
+| One window | The **Window** tile, overlay in window mode, or the mini window's **Window** button | **Space** in the overlay; **Alt+PrintScreen** |
+| Everything on all my screens | The **Full screen** tile or the mini window's **Full screen** button | **Ctrl+Alt+PrintScreen** |
 | The same area again | **Repeat last** | **Ctrl+Shift+R** |
-| A long page that scrolls | **Scrolling capture** | The button; **Ctrl+Alt+S** |
+| A long page that scrolls | **Scrolling** tile | The scrolling capture button; **Ctrl+Alt+S** |
 | Text from the screen, not an image | **Copy Text (OCR)** | **Ctrl+Shift+T** |
-| A video | **Record** | **Shift+F9**; stop with **Shift+F10** |
+| A video | **Video** | **Shift+F9**; stop with **Shift+F10** |
 | Something I want an assistant to look at | Ask your AI assistant | A Snipwell prompt asks you first |
 
 The keys **Alt+PrintScreen**, **Ctrl+Alt+PrintScreen** and **Ctrl+Alt+S** are the default keys of the built-in Window, Full screen and Scrolling presets. Snipwell does not take a key that another program is using, so a key may differ on your PC. The buttons always work.
@@ -42,7 +42,7 @@ flowchart TD
     C -->|"me"| D{"How much?"}
     D -->|"I will choose<br/>at the time"| Q["PrintScreen<br/>drag a region or click a window"]
     D -->|"the same as last time"| R["Repeat last<br/>Ctrl+Shift+R"]
-    D -->|"the whole screen"| F["Fullscreen button<br/>Ctrl+Alt+PrintScreen"]
+    D -->|"the whole screen"| F["Full screen<br/>Ctrl+Alt+PrintScreen"]
     D -->|"a long scrolling page"| S["Scrolling capture<br/>Ctrl+Alt+S"]
     class A,B,C,D core
     class V,T,Q,R,F,S safe
@@ -58,7 +58,7 @@ flowchart TD
 
 ### 3.1 Capture an area (Quick Capture)
 
-1. Press **PrintScreen**. (Or open Snipwell, make sure **Quick Capture** is chosen on the Capture page, and click **Capture**.)
+1. Press **PrintScreen**. (Or open Snipwell, choose **Image** and the **Region** tile on the Capture page, and click **Capture region**.)
 2. The screen freezes and the overlay appears. A marching border shows your selection.
 3. **Drag** across the area you want. To capture a window instead, press **Space** and **click** the window. Press **Space** again to go back to dragging.
 4. Fine-tune it if you like:
@@ -66,7 +66,7 @@ flowchart TD
    - Hold **Shift** while dragging for a square. Hold **Ctrl** for 16:9. Hold **Ctrl+Shift** for 4:3.
    - Press **M** to show or hide the magnifier.
 5. Release the mouse button, or press **Enter**, to take the capture. Press **Esc** to cancel.
-6. Snipwell saves the image to your captures folder ([section 5](#5-where-captures-are-stored)). If **Copy to clipboard** is on, it also copies it. If **Open in editor** is on, the Editor opens with the new capture.
+6. Snipwell saves the image to your captures folder ([section 5](#5-where-captures-are-stored)). **After capture** on the Capture page decides what happens next: **Open editor**, **Copy** or **Save to library**.
 
 Tip: leave **Include cursor** off unless you need the mouse pointer in the picture.
 
@@ -82,7 +82,7 @@ In the mini window ([3.7](#37-the-mini-window)), choose **Window** instead of **
 ### 3.3 Capture the full screen
 
 1. Open the mini window (the **Mini window** button on the Capture page).
-2. Choose **Image**, then **Fullscreen**.
+2. Choose **Image**, then **Full screen**.
 3. Click the big **Capture** button. The mini window hides itself first, so it is not in the picture.
 4. Snipwell captures the whole screen area in one image. With several monitors, that is the combined area of all of them. The capture is saved as in 3.1.
 
@@ -93,7 +93,7 @@ Or press **Ctrl+Alt+PrintScreen** (the Full screen preset).
 A delay lets you open a menu or hover tip before the capture is taken.
 
 1. On the **Capture** page, set **Delay (seconds)**. It accepts 0 to 60.
-2. Click **Capture** (or **Scrolling capture** or **Record**).
+2. Click the main button, for example **Capture region**.
 3. A countdown window appears in the middle of the screen. It is closed before the screen is frozen, so it is not in the picture.
 4. When the countdown ends, the overlay appears. Select your area as in 3.1.
 
@@ -108,7 +108,7 @@ In the mini window, the **Delay** button cycles through **off**, **3 s** and **5
 ### 3.6 Scrolling capture
 
 1. Scroll the page to the top, and keep the mouse pointer over the window you want to capture.
-2. Click **Scrolling capture** on the Capture page (or press **Ctrl+Alt+S**).
+2. On the Capture page, select the **Scrolling** tile and click **Start scrolling capture** (or press **Ctrl+Alt+S**).
 3. Drag the area to capture.
 4. Snipwell scrolls the window under the pointer with the mouse wheel, takes strips, and stitches them into one tall image. It scrolls up to 12 times.
 5. The result is saved as in 3.1.
@@ -120,12 +120,14 @@ Scrolling capture is something Snipwell does for you, in the app. AI assistants 
 The mini window is a small, light panel that stays on top, so you can capture without the main window.
 
 1. Click **Mini window** on the Capture page. (To start with it every time, turn on **Settings > Start in mini window**.)
-2. Choose **Image** or **Video**, then **Region**, **Window** or **Fullscreen**. (Video always records a region.)
+2. Choose **Image** or **Video**, then **Region**, **Window** or **Full screen**. (Video always records a region.)
 3. Optional: click **Delay** to pick off, 3 s or 5 s.
 4. Click the big button (**Capture**, or **Record** in video mode).
 5. The mini window hides, you make your selection, and the capture is saved.
 
 The mini window is never part of a capture or a recording.
+
+![Mini window](images/snipwell-1.3.18-mini-window.png)
 
 ### 3.8 The notification area (tray)
 
@@ -188,12 +190,15 @@ flowchart TD
 ```
 
 1. **The capture is already saved.** The original file is never changed by markup.
-2. In the **Editor**, mark it up with the tools (Arrow, Line, Rectangle, Ellipse, Step, Highlight, Pen, and more in the **...** menu, such as Text, Callout, Blur, Pixelate and Crop). See [GUIDE.md](GUIDE.md#4-edit-and-annotate). Press **B** to choose **Blur**, drag over private details, and set the strength (0% to 100%) and style: Smooth blur, Pixelate (mosaic) or Frosted. See [Hide private details](GUIDE.md#hide-private-details-blur-and-pixelate).
+2. In the **Editor**, mark it up with the colour-grouped toolbar: **Edit** (teal), **Annotate** (violet), **View** (amber) and **File** (slate-blue). Tools that do not fit go into the **...** menu. See [GUIDE.md](GUIDE.md#4-edit-and-annotate). Press **B** to choose **Blur**, drag over private details, and set the strength (0% to 100%) and style: Smooth blur, Pixelate (mosaic) or Frosted. Blur below 100% can leave text readable; for private details click **Use solid fill** (100%, solid fill with square corners). Select a region and click **Delete region** on the right to remove it. See [Hide private details](GUIDE.md#hide-private-details-blur-and-pixelate).
 3. Click **Save copy** to write the marked-up image as a **new PNG next to the original**, named like `Snipwell 13 Dec 2026 3.14 PM_annotated.png`. If that name exists, Windows adds a number.
-4. **Save project** (in the **...** menu) writes an editable `.kcap` file next to the image, so you can keep editing later.
+4. **Save project** (in the File group, or the **...** menu when the window is narrow) never overwrites the original capture. It writes a separate editable `.kcap` file beside it, holding the original image and the annotations. The `.kcap` file is Snipwell's editable project format and is different from the `.kcap.json` tag file. If the project contains a blurred area, Snipwell warns **This project still holds the original image**: choose **Export image** (the default) for a flattened image to share, **Save project** to keep the editable project, or **Cancel** to write nothing. The question is asked once per session for each project.
 5. **Copy path** copies the file's path as text. **Open folder** shows the file in File Explorer.
 6. **Copy** in the Editor toolbar (or **Ctrl+C**) copies the picture as you see it, with your marks, so you can paste it into other apps. **Ctrl+Z** undoes the last mark and **Ctrl+Y** redoes it.
-7. **UI Spec** in the Editor toolbar opens the **UI Spec Sheet** for the capture: colours, contrast, text sizes and layout, which you can save as Markdown, design tokens (JSON), Figma tokens or an AI handoff prompt.
+7. **UI spec sheet** in the File group (or the **...** menu) opens the **UI spec sheet** for the capture: colours, contrast, text sizes and layout, which you can save as Markdown, design tokens (JSON), Figma tokens or an AI handoff prompt.
+8. Press **Ctrl+P** or click **Print** in the File group to print the capture with its annotations.
+
+**Clipboard.** Every image, text and colour copy from Snipwell is marked with Windows clipboard flags (`CanUploadToCloudClipboard` = 0) so Windows won't sync it to your other devices. **Settings > Keep captures in clipboard history** is on by default, so you can paste earlier copies with **Win+V** on this PC. Turn it off to exclude new copies from clipboard history as well, using `CanIncludeInClipboardHistory` = 0 and `ExcludeClipboardContentFromMonitorProcessing`.
 
 ## 5. Where captures are stored
 
@@ -205,7 +210,7 @@ Your captures go to your **Pictures** folder, in a folder called **Snipwell**:
 C:\Users\<you>\Pictures\Snipwell
 ```
 
-Snipwell creates it the first time you capture. (With the Studio skin, the status bar at the bottom of the window shows the folder in use.) Snipwell keeps its other files elsewhere ([below](#other-files-snipwell-keeps)).
+Snipwell creates it the first time you capture. (With the Studio theme, the status bar at the bottom of the window shows the folder in use.) Snipwell keeps its other files elsewhere ([below](#other-files-snipwell-keeps)).
 
 Files you capture yourself are saved **directly in this folder**. Files that an AI assistant makes go into subfolders, so they are easy to tell apart ([section 7](#7-assistant-captures-and-your-own-who-owns-what)).
 
@@ -227,6 +232,7 @@ Rules that Snipwell applies to every name:
 - An empty name becomes `Capture`.
 - Snipwell never overwrites an existing file. It adds a number instead. (An assistant's files use " (2)", " (3)" and so on.)
 - When an assistant asks for a name, reserved Windows names (such as CON, NUL or COM1) are refused, and it cannot put the file in another folder by typing a path.
+- Library rename refuses reserved Windows names: CON, PRN, AUX, NUL, COM1–COM9 and LPT1–LPT9. Choose another name.
 
 ### File formats
 
@@ -234,7 +240,7 @@ Rules that Snipwell applies to every name:
 | --- | --- |
 | Your captures | **PNG** by default. JPEG is available (see below) |
 | Marked-up copies from **Save copy** | PNG |
-| Editable projects | `.kcap` (a small archive that holds the image and the list of markup) |
+| Editable projects | `.kcap` (a small archive beside the original capture that holds the original image and the list of markup; saving it never overwrites the original) |
 | Recordings | MP4 (H.264) |
 | Assistant captures and edits | PNG, or JPEG when the assistant asks for it (JPEG has no transparency) |
 | Images an assistant can read | PNG, JPEG, GIF and BMP files up to 64 MB, inside the captures folder |
@@ -362,9 +368,9 @@ Open the **Library** page (or press **Ctrl+Shift+L**). It shows your recent capt
 - **Search** matches the file name, the tags and the folder name.
 - **Group** by folder or by month.
 - **Double-click** a thumbnail to open it in the Editor.
-- **Rename** changes the file name of the selected image.
+- **Rename** changes the file name of the selected image. Library rename refuses reserved Windows names: CON, PRN, AUX, NUL, COM1–COM9 and LPT1–LPT9. Choose another name.
 - **Delete** removes it (see below).
-- **Right-click** a thumbnail in the Library or in Recent captures to choose **Copy image**, **Delete image**, **Change metadata** (edit its tags) or **UI Spec Sheet...**.
+- **Right-click** a thumbnail in the Library or in Recent captures to choose **Copy image**, **Print…**, **Edit metadata...** (edit its tags), **UI spec sheet...** or **Move to Recycle Bin**.
 - **Find where a file is stored.** Right-click an image or a recording in the Library. The top of the menu shows the folder, for example `C:\Users\<you>\Pictures\Snipwell`; long paths are shortened in the middle, and hovering shows the full path. **Open file location** opens File Explorer with the file selected, and **Copy file path** copies the full path to the clipboard. Both actions are also in the Recent captures right-click menu, for images and recordings. If the file was moved or deleted, the menu shows **File not found** and **Open file location** is disabled.
 
 ### Search by an assistant

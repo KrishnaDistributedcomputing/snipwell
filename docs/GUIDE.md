@@ -2,7 +2,7 @@
 
 ## Why Snipwell?
 
-AI assistants are great at explaining errors, reviewing designs and walking you through software, but they can't see your screen. Pasting screenshots by hand is slow, cloud screen-sharing assistants send your whole screen away, and Windows' built-in snipping tool and the paid capture suites weren't built for assistants at all. Snipwell fills that gap: your assistant can ask for a screenshot of a window, an area or a display, read its text with on-device OCR and mark it up, while you approve every capture, see when an assistant is connected, and keep a log of every request. And it's still a complete capture app for you: annotation, scrolling capture, screen recording and a searchable library, free, fully offline, with no telemetry.
+AI assistants are great at explaining errors, reviewing designs and walking you through software, but they can't see your screen. Pasting screenshots by hand is slow, cloud screen-sharing assistants send your whole screen away, and Windows' built-in screen capture and the paid capture suites weren't built for assistants at all. Snipwell fills that gap: your assistant can ask for a screenshot of a window, an area or a display, read its text with on-device OCR and mark it up, while you approve every capture, see when an assistant is connected, and keep a log of every request. And it's still a complete capture app for you: annotation, scrolling capture, screen recording and a searchable library, free, fully offline, with no telemetry.
 
 - **Made for AI assistants.** Works with Claude Desktop, Cursor, VS Code (Copilot) and Claude Code through the open Model Context Protocol (MCP).
 - **Consent-based.** Off until you turn it on, a prompt before every capture, a visible "connected" icon, and a local activity log.
@@ -34,7 +34,7 @@ This release keeps the original capture safe when you save a project, tightens a
 - **Private by design.** Help, the Store listing and the privacy policy share one plain statement: Snipwell captures, edits, records and reads text on this PC, with no account and no telemetry.
 - **Capture page & Mini window.** Region, Window, Full screen and Scrolling tiles sit above the main Capture button (which follows the tile and shows the shortcut). The tiles share one setting with the Mini window. After capture offers Open editor, Copy and Save to library. The Mini window shows Edit after capture, Copy, Include cursor and Delay with its value.
 - **Editor, Callouts & Accent.** Compact toolbar with Undo, Redo and Select pinned first, tooltips with shortcuts, file name and Saved/Unsaved status line, and Esc returning to Select. Callouts grow and wrap to keep text inside. Controls use the theme accent instead of Windows blue.
-- **Library, Print, PrtSc & Settings.** Library menu puts Folder, Open file location and Copy file path first and Move to Recycle Bin last, with 7-second undo on removal. Print removes the duplicate Orientation option and renames Size to Image scaling. Settings detects if Windows uses PrtSc for its snipping tool and guides you without changing Windows settings, uses plain shortcut wording ("Select a shortcut to change it.") with one Change button per row, and renames Skin to Theme.
+- **Library, Print, PrtSc & Settings.** Library menu puts Folder, Open file location and Copy file path first and Move to Recycle Bin last, with 7-second undo on removal. Print removes the duplicate Orientation option and renames Size to Image scaling. Settings detects if Windows uses PrtSc for its built-in screen capture and guides you without changing Windows settings, uses plain shortcut wording ("Select a shortcut to change it.") with one Change button per row, and renames Skin to Theme.
 
 
 ## What's new in 1.3.16
@@ -240,7 +240,7 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## 1. Install and verify
 
-1. Download `Snipwell-Setup-1.3.18.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.18.exe).
+1. Download `Snipwell-Setup-1.3.18.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-Setup-1.3.18.exe).
 2. **Verify it (recommended).** In PowerShell, in the folder you saved it to, run:
 
    ```powershell
@@ -254,9 +254,11 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 If your computer is managed by an organisation, its security policy may block unsigned apps. In that case ask your IT team; do not turn security features off.
 
+The portable version is [Snipwell-1.3.18-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-1.3.18-win-x64.zip), SHA-256 `5e5634c6467fb70b21c12c4ac9abf52b0104fab7125dfcc8f209f1e66c860ca5`. Snipwell is also available from the [Microsoft Store](https://apps.microsoft.com/detail/9NCD0FTCD9GN). Microsoft Store updates roll out gradually; the GitHub release page always has the latest installer.
+
 ## 2. First launch
 
-![Capture page](images/01-capture-page.png)
+![Capture page](images/snipwell-1.3.18-capture-page.png)
 
 The main window has an icon bar on the left:
 
@@ -268,49 +270,48 @@ The main window has an icon bar on the left:
 
 On first launch a short welcome tip appears. Your hotkeys work while Snipwell is open; closing the window quits Snipwell. To keep it out of the way, use the mini window (**Settings > Start in mini window**).
 
-The **HOTKEY** line shows the key that is really in use. The default Capture key is PrintScreen. If another app already owns a key, Snipwell picks a free one and tells you once. (In the screenshot above, another app held PrintScreen, so it shows Ctrl+Shift+PrintScreen.)
+The **HOTKEY** line shows the key that is really in use. The default Capture key is PrintScreen. If another app already owns a key, Snipwell picks a free one and tells you once.
 
 ## 3. Take a screenshot
 
-1. On the **Capture** page pick a mode:
-   - **Quick Capture** (all-in-one): the overlay lets you drag a region, click a window, or drag across the whole screen.
-   - **Image**: a still screenshot.
-   - **Video**: records the region you select (see [Record the screen](#7-record-the-screen)).
+1. On the **Capture** page choose **Image** (a still screenshot) or **Video** (records the region you select; see [Record the screen](#7-record-the-screen)). Then select a tile: **Region**, **Window**, **Full screen** or **Scrolling**. The tiles share one setting with the Mini window.
 2. Optional settings on the page:
    - **Include cursor**: puts the mouse pointer in the shot.
-   - **Copy to clipboard**: copies every capture.
-   - **Open in editor**: opens each finished capture in the Editor.
+   - **After capture**: choose **Open editor**, **Copy** or **Save to library**.
    - **Delay (seconds)**: a countdown before the overlay appears.
-3. Click **Capture**, or press your Capture hotkey.
+3. Click the main button, which follows the selected tile (for example **Capture region**) and shows the shortcut, or press your Capture hotkey.
 4. The overlay freezes the screen. Drag a region, or click a window.
    - **Space** switches between region and window.
    - **Arrow keys** nudge the selection by 1 px (add **Shift** to resize it by 1 px).
    - Hold **Shift** to lock a square, **Ctrl** for 16:9, **Ctrl+Shift** for 4:3 while you drag.
    - **M** shows a magnifier.
    - **Enter** (or releasing the mouse) captures. **Esc** cancels.
-5. The capture is saved and, if **Open in editor** is on, opens in the Editor.
+5. The capture is saved and Snipwell does what you chose under **After capture**.
 
-Other buttons on the Capture page:
+Other choices on the Capture page:
 
 - **Repeat last**: captures the same rectangle again.
-- **Scrolling capture**: select a region; Snipwell scrolls it and stitches the pages into one tall image. You can also scroll by hand while it samples.
+- **Scrolling** tile: select a region; Snipwell scrolls it and stitches the pages into one tall image. You can also scroll by hand while it samples.
 - **Copy Text**: see [Copy Text (OCR)](#8-copy-text-ocr-colour-picker-and-screen-draw).
-- **Record**: starts a video recording.
+- **Video**: select **Video** at the top of the page to record.
 - **Mini window**: opens the small always-on-top panel.
 
 ## 4. Edit and annotate
 
-![Editor](images/02-editor.png)
+![Editor toolbar in Snipwell 1.3.18](images/snipwell-1.3.18-editor-wide.png)
 
 The Editor opens your capture fitted to the window and centred. It refits when you resize the window until you zoom yourself.
 
-**Toolbar.** One row of icon buttons. Hover over a button to see its name. Buttons that do not fit go into the **...** menu at the end of the row.
+**Toolbar.** The 36x36 buttons are grouped on soft coloured pills, from left to right:
 
-- File: **Markup** (opens the full markup editor window), **Save copy**, **Copy path**, **Open folder**, **Reload**.
-- Tools: **Arrow**, **Line**, **Rectangle**, **Ellipse**, **Step** (numbered stamps), **Highlight**, **Pen**, and more in the **...** menu.
-- The **...** menu also holds **Crop**, **Select**, **Text**, **Callout**, **Tag**, **Undo**, **Redo**, **Bring forward**, **Send backward**, **Group**, **Flatten**, **Gold arrow**, **Teal highlight**, **Rotate** and **Save project**.
+- **Edit** (teal): **Undo**, **Redo**, **Select**, **Crop** and **Rotate**. Undo, Redo and Select stay visible in a narrow window.
+- **Annotate** (violet): **Arrow**, **Line**, **Rectangle**, **Ellipse**, **Step** (numbered stamps), **Highlight**, **Pen**, **Blur** (shown with an icon and its name), **Pixelate**, **Text**, **Callout** and **Tag**.
+- **View** (amber): **Bring forward**, **Send backward**, **Group**, **Flatten**, **Gold arrow** and **Teal highlight**.
+- **File** (slate-blue): **Markup** (opens the full markup editor window), **Save copy** (annotated PNG next to the original), **Copy** (the only solid teal button), **Print**, **Open folder**, **Reload**, **Save project**, **Copy file path** and **UI spec sheet**.
 
-![Editor more menu](images/04-editor-more-menu.png)
+The active tool has a stronger shade and an underline. Hover over a button to see its name and shortcut, such as **Blur (B)**. When the window is narrow, other buttons move into the **...** menu on the right. **Esc** returns to **Select**. The line above the toolbar shows the file name and **Saved** or **Unsaved changes**.
+
+![Editor in a narrow window](images/snipwell-1.3.18-editor-narrow.png)
 
 **Using the tools**
 
@@ -329,23 +330,29 @@ The Editor opens your capture fitted to the window and centred. It refits when y
 Use these to hide an email, a card number, a password or a face before you share a capture.
 
 1. Take a capture so it opens in the Editor.
-2. Click **Blur** on the toolbar (or in the **...** menu), or press **B**. You can also click **Pixelate** to start with a mosaic.
+2. Click **Blur** in the Annotate group on the toolbar (or in the **...** menu), or press **B**. You can also click **Pixelate** to start with a mosaic.
 3. Drag a box over the text or area to hide, and let go. The area is blurred straight away, and the new region stays selected.
 4. Use the options row under the toolbar:
-   - **Strength**: a slider from 0% to 100%, shown as a percentage. The default is 60%. At 0% the area is unchanged. At 100% the whole region becomes one solid colour.
+   - **Strength**: a slider from 0% to 100%, shown as a percentage. The default is 60%. At 0% the area is unchanged. At 100% the whole region becomes one solid colour with square corners. **Style** and **Rounded** are disabled, and the label reads **Solid fill, square corners**.
    - **Style**: **Smooth blur** (Gaussian), **Pixelate (mosaic)**, or **Frosted** (blur with a light frosted tint and fine grain).
-   - **Rounded**: gives the region rounded corners.
+   - **Rounded**: below 100%, gives the region rounded corners.
 
    Changes show live on the selected region. Snipwell remembers the last-used strength, style and rounded setting on your PC and uses them for new regions.
-5. To change a region, click inside it with the Blur tool or the **Select** tool to select it. Drag it to move it, or drag one of its corner handles to resize it. Press **Delete** or click **Delete** to remove it. **Undo** (Ctrl+Z) and **Redo** (Ctrl+Y) work on blur regions too.
+5. To change a region, click inside it with the Blur tool or the **Select** tool to select it. Drag it to move it, or drag one of its corner handles to resize it. Press **Delete** or click the red **Delete region** button at the far right of the options row to remove it. **Undo** (Ctrl+Z) and **Redo** (Ctrl+Y) work on blur regions too.
 6. Repeat for every item you want to hide.
 7. Click **Save copy**, **Copy** or **Print**. The output contains only the blurred pixels, not the original ones.
 
-Below 30%, Snipwell shows a hint: **Low strength: text may still be readable**. Use a high strength (up to 100%) for private details. Rounded corners leave the area outside the rounded shape unchanged. Draw the box a little larger than the text, and open the saved copy once to check that nothing readable is left. The original capture file is never changed, so keep it private or delete it.
+Blur below 100% can leave text readable, in every style. Whenever the Blur tool is active or a blur below 100% is selected, a caution bar says **Blur can leave text readable. For private details, use a solid fill.** Click **Use solid fill** to set the strength to 100% and turn off Rounded.
+
+![Blur at 60% with the caution bar and Use solid fill](images/snipwell-1.3.18-blur-60.png)
+
+![The same sample with Smooth blur, Pixelate and Frosted](images/snipwell-1.3.18-blur-styles.png)
+
+Rounded corners leave the area outside the rounded shape unchanged. Draw the box a little larger than the text, and open the saved copy once to check that nothing readable is left. The original capture file is never changed, so keep it private or delete it.
 
 ### Add text
 
-1. Click **Text** in the **...** menu.
+1. Click **Text** in the Annotate group (or in the **...** menu of a narrow window).
 2. Click on the image where the text should start. A text box appears with its text selected.
 3. Type your text. It shows on the image as you type.
 4. Click an empty part of the image (or press Esc) to finish. Double-click the text at any time to edit it again.
@@ -354,19 +361,25 @@ Below 30%, Snipwell shows a hint: **Low strength: text may still be readable**. 
 
 **Tool options.** The slim row under the toolbar shows only what the current tool needs: arrow style (straight or double), colour, stroke width, font, size, bold and italic. When an annotation is selected you can also edit its text or delete it.
 
-**Zoom.** Use the zoom slider, the **Fit** button (Ctrl+0) or **100%** (Ctrl+1). Small images are never enlarged past 100% when fitting.
+**Zoom.** One zoom percentage sits between **−** and **+**. Click the percentage to return to 100% (**Ctrl+1**). **Fit** (**Ctrl+0**) fits the image to the window. Small images are never enlarged past 100% when fitting.
+
+![Zoom readout and Delete region](images/snipwell-1.3.18-zoom-delete.png)
 
 **Undo and redo.** Ctrl+Z and Ctrl+Y (or Ctrl+Shift+Z), or the Undo and Redo buttons. **Colour** is a simple dropdown of preset colours. **Move boxes** by dragging their edge; a move can be undone too. **Flatten** (Ctrl+Alt+F) merges the annotations into the image.
 
 ## 5. Copy, save and export
 
 - Captures are saved automatically to `Pictures\Snipwell` when they are taken. Each new capture opens in the Editor with a clean canvas: annotations and undo history from the previous capture are cleared.
-- **Copy to clipboard** on the Capture page copies each new capture.
+- **After capture > Copy** on the Capture page copies each new capture.
 - **Save copy** writes the annotated image as a new PNG next to the original, named like `Snipwell 13 Dec 2026 3.14 PM_annotated.png`. It includes your text, arrows, shapes, Blur and Pixelate. The original is not changed.
 - **Copy path** copies the file's path. **Open folder** shows it in File Explorer.
-- **Save project** (in the **...** menu) writes an editable `.kcap` file (the image plus the annotation list) so you can keep editing later.
+- **Save project** (in the File group, or the **...** menu when the window is narrow) never overwrites the original capture. It writes a separate editable `.kcap` file beside it, holding the original image and the annotations. The `.kcap` file is Snipwell's editable project format and is different from the `.kcap.json` tag file. If the project contains a blurred area, Snipwell warns **This project still holds the original image**: choose **Export image** (the default) for a flattened image to share, **Save project** to keep the editable project, or **Cancel** to write nothing. The question is asked once per session for each project.
 - **Copy** in the Editor toolbar, **Ctrl+C** and the Editor right-click menu copy the picture as you see it, with all your marks, so you can paste it into other apps.
-- **UI Spec Sheet**: the **UI Spec** button in the Editor toolbar turns the capture into a design spec (see [What's new in 1.3.12](#whats-new-in-1312)).
+- **UI spec sheet**: the **UI spec sheet** button in the File group (or the **...** menu) turns the capture into a design spec (see [What's new in 1.3.12](#whats-new-in-1312)).
+
+**Clipboard.** Every image, text and colour copy from Snipwell is marked with Windows clipboard flags (`CanUploadToCloudClipboard` = 0) so Windows won't sync it to your other devices. **Settings > Keep captures in clipboard history** is on by default, so you can paste earlier copies with **Win+V** on this PC. Turn it off to exclude new copies from clipboard history as well, using `CanIncludeInClipboardHistory` = 0 and `ExcludeClipboardContentFromMonitorProcessing`.
+
+**Print.** In the Editor, click **Print** in the File group (or the **...** menu) or press **Ctrl+P**. The printed page includes every annotation, the same as Copy and Save copy. You can also right-click an image in Recent captures or the Library, or right-click the Editor canvas, and choose **Print…**. Recent captures and the Library print the newest saved annotated copy, or the capture itself if there isn't one. In the Windows print dialog, choose a printer and check the preview. Under **Image scaling**, choose **Fit to page** (default) or **Actual size**; a larger image continues on extra pages at Actual size. Set **Orientation** in the same dialog; a wide image starts as landscape. Pages have half-inch margins. Recordings can't be printed.
 
 ## 6. The mini window
 
@@ -374,8 +387,9 @@ The mini window is a small, light, always-on-top panel for capturing without the
 
 - Open it with the **Mini window** button on the Capture page. To start with it every time, turn on **Settings > Start in mini window**.
 - **Image / Video** switches what the big round button does.
-- **Region, Window, Fullscreen** choose what to capture. Video always records a region.
-- **Delay** cycles between off, 3 seconds and 5 seconds.
+- **Region, Window, Full screen** choose what to capture. Video always records a region.
+- **Edit after capture**, **Copy** and **Include cursor** turn those options on or off.
+- **Delay** cycles between off, 3 seconds and 5 seconds, and shows its current value.
 - The big button reads **Capture** in Image mode and **Record** in Video mode. While recording it turns into **Stop**.
 - The top-right buttons open the main window or close the mini window.
 - Drag it by its background. It remembers where you left it.
@@ -398,9 +412,13 @@ Recordings are H.264 MP4 files made with the Windows media encoder. The control 
 
 ## 9. The Library
 
-The Library shows every capture, newest first. Search matches names, tags and folders, and you can group by folder or by month. Click a thumbnail to select it, double-click to open it in the Editor, and use **Rename** or **Delete** for the selected file. Right-click a capture in the Library or in Recent captures to choose **Copy image**, **Delete image**, **Change metadata** (edit its tags) or **UI Spec Sheet...**. Delete moves the image and its tag file to the Recycle Bin; Rename renames both.
+The Library shows every capture, newest first. Search matches names, tags and folders, and you can group by folder or by month. Click a thumbnail to select it, double-click to open it in the Editor, and use **Rename** or **Delete** for the selected file. Right-click a capture in the Library or in Recent captures to choose **Copy image**, **Print…**, **Edit metadata...** (edit its tags), **UI spec sheet...** or **Move to Recycle Bin**. Delete moves the image and its tag file to the Recycle Bin; Undo restores it within 7 seconds. Rename renames both. Library rename refuses reserved Windows names: CON, PRN, AUX, NUL, COM1–COM9 and LPT1–LPT9. Choose another name.
+
+Saving into the Library stays inside the Library folder, even through folder links.
 
 **Find where a file is stored.** Right-click an image or a recording in the Library. The top of the menu shows the folder, for example `C:\Users\<you>\Pictures\Snipwell`; long paths are shortened in the middle, and hovering shows the full path. **Open file location** opens File Explorer with the file selected, and **Copy file path** copies the full path to the clipboard. Both actions are also in the Recent captures right-click menu, for images and recordings. If the file was moved or deleted, the menu shows **File not found** and **Open file location** is disabled.
+
+![Library right-click menu](images/snipwell-1.3.18-file-location.png)
 
 ## 10. Keyboard shortcuts
 
@@ -421,6 +439,10 @@ The Library shows every capture, newest first. Search matches names, tags and fo
 | Editor: fit image / actual size | Ctrl+0 / Ctrl+1 |
 | Editor: undo / redo | Ctrl+Z / Ctrl+Y |
 | Editor: flatten annotations | Ctrl+Alt+F |
+| Editor: Blur | B |
+| Editor: delete selected blur region | Delete |
+| Editor: Print | Ctrl+P |
+| Library: copy file path | Ctrl+Shift+C |
 | Overlay: capture / cancel | Enter (or release the mouse) / Esc |
 | Overlay: switch region and window | Space |
 | Overlay: nudge / resize selection by 1 px | Arrow keys / Shift+Arrow keys |
@@ -431,11 +453,12 @@ If another app already owns a key, Snipwell picks a free one and tells you once.
 
 ## 11. Settings
 
-![Settings](images/05-settings.png)
+![Settings](images/snipwell-1.3.18-clipboard-settings.png)
 
-- **Appearance**: choose a **Skin** (Modern (Mica), Aurora, Retro, Neon, Paper, Wolf, Polar Bear, Canada or Studio), an **App font** and an **App text size** (Small, Default, Large, Extra large). Your choices are remembered.
+- **Appearance**: choose a **Theme** (Modern (Mica), Aurora, Retro, Neon, Paper, Wolf, Polar Bear, Canada or Studio), an **App font** and an **App text size** (Small, Default, Large, Extra large). Your choices are remembered.
 - **Start in mini window**: open the mini window instead of the main window at launch.
-- **Shortcuts**: see and change every hotkey. **Suggest free key** fixes one action, **Auto-fix all conflicts** fixes all of them, and **Reset to default shortcuts** restores the defaults.
+- **Keep captures in clipboard history**: on by default. Turn it off to keep new copies from Snipwell out of Win+V clipboard history.
+- **Shortcuts**: each shortcut has a **Change** button, which opens a dialog with **Suggest available shortcut**, **Restore default**, **Save shortcut** and **Cancel**. **Reset to default shortcuts** restores the defaults. If Windows also uses PrtSc for its built-in screen capture, Settings shows a note with **Open Windows keyboard settings** and **Choose another key**.
 - **Voice commands**: off by default. Turn them on to use the offline Windows speech recognizer with a fixed list of phrases. Choose a wake phrase ("Hey Krishna") or push-to-talk (hold Ctrl+Shift+Space). A red dot in the title bar shows while the microphone is listening. Audio is never stored or sent.
 
 Help is in the app too: press **F1** or click the **?** at the bottom of the icon bar.
@@ -445,7 +468,8 @@ Help is in the app too: press **F1** or click the **?** at the bottom of the ico
 ## 12. Where your files are saved
 
 - **Captures**: `Pictures\Snipwell`. Names follow the template `{app} - {title} - {date_long} {time_12h}`, for example `Notepad - notes.txt - 13 Dec 2026 8.28 AM.png`. Parts that are unknown are left out, and when neither the app nor the title is known the name starts with Snipwell, for example `Snipwell 13 Dec 2026 8.28 AM.png`. Captures an assistant asks for are named like `Snipwell AI 2026-12-14 07-22-47 window.png`.
-- **Tags**: each capture has a small `.kcap.json` file next to it that stores its tags.
+- **Tags**: each capture has a small `.kcap.json` file next to it that stores its tags. Older versions used `.flick.json`, which Snipwell can still read.
+- **Projects**: **Save project** writes a separate `.kcap` file beside the original capture.
 - **Settings**: `%APPDATA%\Snipwell`.
 - **Logs**: `%LOCALAPPDATA%\Snipwell\logs`. They hold technical messages only and are never sent anywhere.
 
@@ -456,6 +480,8 @@ Open **Settings > Apps > Installed apps**, find **Snipwell**, and choose **Unins
 ## 14. Privacy
 
 Snipwell is offline. It has no telemetry, analytics, crash upload, account or advertising, and makes no network connections. The only link to the internet is the LinkedIn link on the About page, which opens in your browser only when you click it. See [PRIVACY.md](../PRIVACY.md).
+
+**Clipboard.** Every image, text and colour copy from Snipwell is marked with Windows clipboard flags (`CanUploadToCloudClipboard` = 0) so Windows won't sync it to your other devices. **Settings > Keep captures in clipboard history** is on by default, so you can paste earlier copies with **Win+V** on this PC. Turn it off to exclude new copies from clipboard history as well, using `CanIncludeInClipboardHistory` = 0 and `ExcludeClipboardContentFromMonitorProcessing`.
 
 ## 15. Moving from Krishna Capture
 
@@ -474,9 +500,9 @@ Work through this once to learn every main feature. You only need a window with 
 1. **Capture a region.** Press your Capture hotkey. Drag over the Notepad text and let go. The capture opens in the Editor.
 2. **Add an arrow.** Click **Arrow**, then drag from empty space toward a word.
 3. **Highlight.** Click **Highlight** and drag across a line of text.
-4. **Add text.** Click **Text** (in the **...** menu), click an empty spot, type "Look here", and click away to finish.
+4. **Add text.** Click **Text**, click an empty spot, type "Look here", and click away to finish.
 5. **Number a step.** Click **Step** and click the image twice to place 1 and 2.
-6. **Hide something.** Type a made-up number such as 1234 5678 in Notepad and capture again. Click **Pixelate** and drag over the number. Try **Blur** on a second line. Check that neither can be read.
+6. **Hide something.** Type a made-up number such as 1234 5678 in Notepad and capture again. Click **Pixelate** and drag over the number. Try **Blur** on a second line, then click **Use solid fill** to cover it completely.
 7. **Undo and redo.** Press Ctrl+Z to remove the last mark and Ctrl+Y to bring it back.
 8. **Save.** Click **Save copy**, then **Open folder**. Open the `_annotated.png` file and check your marks and the hidden text.
 9. **Start a new capture.** Take another capture. It opens with a clean canvas, with none of the earlier marks.

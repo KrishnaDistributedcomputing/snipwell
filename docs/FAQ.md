@@ -85,6 +85,10 @@ Yes. **Settings > AI assistants > View activity log** lists every request, inclu
 
 Turn off **Let AI assistants use Snipwell** (the default), or click **Disconnect** for an assistant. Your administrator can switch it off for everyone with policy.
 
+### Are my copied screenshots synced to other devices?
+
+Every image, text and colour copy from Snipwell is marked with Windows clipboard flags (`CanUploadToCloudClipboard` = 0) so Windows won't sync it to your other devices. **Settings > Keep captures in clipboard history** is on by default, so you can paste earlier copies with **Win+V** on this PC. Turn it off to exclude new copies from clipboard history as well, using `CanIncludeInClipboardHistory` = 0 and `ExcludeClipboardContentFromMonitorProcessing`.
+
 ## Using it with an assistant
 
 ### How do I set it up?
@@ -155,7 +159,19 @@ Not in 1.3. Recording for assistants and passive scroll capture are planned for 
 
 ### What is the .kcap.json file next to my captures?
 
-A small sidecar with tags, automatic tags and the pinned state. It is moved with the capture and goes to the Recycle Bin with it.
+A small sidecar with tags, automatic tags and the pinned state. It is moved with the capture and goes to the Recycle Bin with it. Older versions used `.flick.json`, which Snipwell can still read. An editable project is a separate `.kcap` file.
+
+### How do I hide private text in a capture before sharing it?
+
+In the Editor, choose **Blur** (**B**) and drag over the text, then click **Use solid fill** or set the strength to 100%. Blur below 100% can leave text readable. At 100% the region is a solid fill with square corners. Then copy, save a copy or print the image.
+
+### Does saving a project change my original capture?
+
+No. **Save project** (in the File group, or the **...** menu when the window is narrow) never overwrites the original capture. It writes a separate editable `.kcap` file beside it, holding the original image and the annotations. The `.kcap` file is Snipwell's editable project format and is different from the `.kcap.json` tag file. If the project contains a blurred area, Snipwell warns **This project still holds the original image**: choose **Export image** (the default) for a flattened image to share, **Save project** to keep the editable project, or **Cancel** to write nothing. The question is asked once per session for each project.
+
+### Can I print a capture?
+
+Yes. Press **Ctrl+P** in the Editor or click **Print**, or right-click an image in the Library or Recent captures and choose **Print…**. Recordings can't be printed. See [Copy, save and export](GUIDE.md#5-copy-save-and-export).
 
 ## Administrators
 
@@ -185,9 +201,13 @@ Not yet, at the time of writing. On PCs that block unsigned programs, use the St
 
 The full agentic toolkit: 10 new tools (`get_capabilities`, `edit_capture`, `compare_captures`, `sample_colors`, `search_captures`, `update_capture`, `delete_capture`, `export`, `open_in_snipwell`, `copy_to_clipboard`), a richer `read_text`, structured results with stable error codes, retry keys, resources and prompts, new Settings switches and new Group Policy values. See [../CHANGELOG.md](../CHANGELOG.md).
 
+### What is the current version?
+
+Snipwell 1.3.18, released on 31 December 2026. It includes the updates from 1.3.14 to 1.3.18: Print, the file location menu, blur strength and styles, clipboard privacy, and a colour-grouped Editor toolbar, with Save project keeping the original capture. See the [1.3.18 release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.3.18). Microsoft Store updates roll out gradually; the GitHub release page always has the latest installer.
+
 ### What is the UI Spec Sheet?
 
-A feature of Snipwell 1.3.12 that reads a capture on your PC and writes a design spec: colours, WCAG contrast checks, estimated text sizes and layout. Open it with the **UI Spec** button in the Editor, or right-click a capture in Recent captures or the Library and choose **UI Spec Sheet...**. You can save it as Markdown, design tokens (JSON), Figma tokens or an AI handoff prompt. Nothing is uploaded.
+A feature of Snipwell 1.3.12 that reads a capture on your PC and writes a design spec: colours, WCAG contrast checks, estimated text sizes and layout. Open it with the **UI spec sheet** button in the Editor's File group (or the **...** menu), or right-click a capture in Recent captures or the Library and choose **UI spec sheet...**. You can save it as Markdown, design tokens (JSON), Figma tokens or an AI handoff prompt. Nothing is uploaded.
 
 ### What is planned?
 

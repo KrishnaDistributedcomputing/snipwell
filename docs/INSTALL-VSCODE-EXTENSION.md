@@ -27,7 +27,7 @@ Red boxes in the pictures mark what to click or look at.
 1. **Install Visual Studio Code.** You need VS Code 1.101 or newer. Download it from [code.visualstudio.com](https://code.visualstudio.com/).
 2. **Install the Snipwell app (Windows).** The spec image features of the extension work on any platform, but the Snipwell connection needs Windows 10 or 11 and [Snipwell 1.3.18, the current release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). On the release page, download **Snipwell-Setup-1.3.18.exe**, check its SHA-256 as described in the [README](../README.md#verify-the-download), and run it. If you also plan to install the extension from a file (Method C), download **snipwell-0.2.3.vsix** from the same page.
 
-![An earlier Snipwell release page, with the Windows installer and the VS Code extension file marked. The current download is on the latest release, Snipwell 1.3.12](images/install-vscode/01-release-downloads.png)
+![An earlier Snipwell release page, with the Windows installer and the VS Code extension file marked. The current extension download is on the Snipwell 1.3.12 release](images/install-vscode/01-release-downloads.png)
 
 *The release page. The red boxes mark the Windows installer and the .vsix file for the extension.*
 
@@ -88,7 +88,7 @@ Red boxes in the pictures mark what to click or look at.
 
 Use this if your PC cannot reach the Marketplace, or if your organisation installs extensions from files.
 
-1. **Download the file.** Get [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.3.vsix) from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest) (see [Before you start](#1-before-you-start)).
+1. **Download the file.** Get [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.12/snipwell-0.2.3.vsix) from the [1.3.12 release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.3.12) (see [Before you start](#1-before-you-start)).
 2. **Check the download (recommended).** In PowerShell, in the folder where you saved the file:
 
    ```powershell
@@ -140,7 +140,7 @@ code --install-extension snipwell-0.2.3.vsix
 
 *The **Get started with Snipwell specs** walkthrough.*
 
-4. **Check the Snipwell connection (Windows).** Press **Ctrl+Shift+P**, type `Snipwell: Check status` and press **Enter**. The extension tells you whether it found the Snipwell app and whether assistant access is turned on in Snipwell. If Snipwell is not found, install [Snipwell 1.3.0](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.3.0).
+4. **Check the Snipwell connection (Windows).** Press **Ctrl+Shift+P**, type `Snipwell: Check status` and press **Enter**. The extension tells you whether it found the Snipwell app and whether assistant access is turned on in Snipwell. If Snipwell is not found, install [Snipwell 1.3.18, the current release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.3.18) (the extension works with Snipwell 1.3 or newer).
 
 ![The Command Palette with Snipwell: Check status selected](images/install-vscode/15-check-status-command.png)
 

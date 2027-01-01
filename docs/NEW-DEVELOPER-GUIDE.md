@@ -105,6 +105,7 @@ flowchart LR
 - **Do:** press your Capture hotkey (PrintScreen by default; the Capture page shows the key really in use) and drag over an area.
 - **Why:** this confirms the app works before you add assistants.
 - **See:** the capture opens in the Editor, and the file is saved in `Pictures\Snipwell`.
+- The Editor toolbar groups tools into **Edit**, **Annotate**, **View** and **File**. To hide private details, use **Blur** at 100% (a solid fill with square corners). **Save project** writes a separate `.kcap` file and keeps the original capture. See the [user guide](GUIDE.md#4-edit-and-annotate).
 
 ## 3. Turn on AI assistants
 

@@ -231,6 +231,11 @@ flowchart TD
 | Redaction missed something | OCR cannot read every font, size or contrast | Check the result. Use `redact` with a rectangle for important areas |
 | Test shots are in `Pictures\Snipwell\<year-month>` | Captures assistants make are saved to your Library (tagged `ai-assistant`) | Delete them in the Library, or turn off **Save assistant captures to the Library** |
 | A capture file is "missing" after `delete_capture` | It is in the Recycle Bin | Restore it from the Recycle Bin |
+| A rename in the Library is refused | The new name is a reserved Windows name, such as CON, PRN, AUX, NUL, COM1–COM9 or LPT1–LPT9 | Choose another name |
+| An image does not open | From 1.3.18, images are decoded only up to 64 megapixels | Resize or crop the image in another app, then open the smaller copy |
+| An assistant's request to open a capture does nothing | From 1.3.18, the image must be inside the captures folder, and requests older than 60 seconds are ignored | Move the image into the captures folder and send a new request |
+| Text is still readable under a blur | Blur below 100% can leave text readable | Select the region and click **Use solid fill** |
+| A copied capture is not in Win+V history | **Keep captures in clipboard history** is off | Turn it on in **Settings**; earlier copies are not added back |
 
 ## 10. Limits and rate limiting
 

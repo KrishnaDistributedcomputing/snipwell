@@ -10,11 +10,11 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 
 | Get | Download |
 | --- | --- |
-| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.18.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.18.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.18.exe.sha256) |
-| **Snipwell for Windows 10/11 (portable zip)** | [Snipwell-1.3.18-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.18-win-x64.zip) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.18-win-x64.zip.sha256) |
-| **Snipwell for VS Code (preview)** | [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.3.vsix) |
+| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.18.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-Setup-1.3.18.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-Setup-1.3.18.exe.sha256) |
+| **Snipwell for Windows 10/11 (portable zip)** | [Snipwell-1.3.18-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-1.3.18-win-x64.zip) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-1.3.18-win-x64.zip.sha256) |
+| **Snipwell for VS Code (preview)** | [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.12/snipwell-0.2.3.vsix) |
 
-All downloads are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
+The Windows installer and portable zip are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest), and Snipwell is also in the [Microsoft Store](https://apps.microsoft.com/detail/9NCD0FTCD9GN). The VS Code extension 0.2.3 is attached to the [1.3.12 release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.3.12). Microsoft Store updates roll out gradually; the GitHub release page always has the latest installer. The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
 
 **Guides:** [Help guide for the VS Code extension](vscode/media/help/help.md) · [Extension README](vscode/README.md) · [New developer guide](docs/NEW-DEVELOPER-GUIDE.md) · [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md) · [Security best practices](docs/SECURITY-BEST-PRACTICES.md) · [Publishing the VS Code extension](docs/PUBLISHING-VSCODE.md) · [Install the VS Code extension: picture guide](docs/INSTALL-VSCODE-EXTENSION.md) · [User guide](docs/GUIDE.md)
 
@@ -22,7 +22,7 @@ All downloads are on the [latest release](https://github.com/KrishnaDistributedc
 
 **Picture guide, step by step: [Install the VS Code extension](docs/INSTALL-VSCODE-EXTENSION.md).** It shows three ways to install: from the Extensions view (search for Snipwell and pick the one by **Apps By Krishna**), with the Quick Open command, or from the .vsix file.
 
-1. Download [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.3.vsix).
+1. Download [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.12/snipwell-0.2.3.vsix).
 2. In VS Code, open the **Extensions** view (Ctrl+Shift+X), click the **...** menu at the top of the view, and choose **Install from VSIX...**.
 3. Pick the downloaded file. Reload VS Code if it asks.
 4. Open **Snipwell** in the activity bar and follow the walkthrough. To let an assistant use Snipwell, also set up the connector as described in the [new developer guide](docs/NEW-DEVELOPER-GUIDE.md).
@@ -40,7 +40,7 @@ You can check the download first: `Get-FileHash .\snipwell-0.2.3.vsix -Algorithm
 
 ## Why Snipwell?
 
-AI assistants are great at explaining errors, reviewing designs and walking you through software, but they can't see your screen. Pasting screenshots by hand is slow, cloud screen-sharing assistants send your whole screen away, and Windows' built-in snipping tool and the paid capture suites weren't built for assistants at all. Snipwell fills that gap: your assistant can ask for a screenshot of a window, an area or a display, read its text with on-device OCR and mark it up, while you approve every capture, see when an assistant is connected, and keep a log of every request. And it's still a complete capture app for you: annotation, scrolling capture, screen recording and a searchable library, free, fully offline, with no telemetry.
+AI assistants are great at explaining errors, reviewing designs and walking you through software, but they can't see your screen. Pasting screenshots by hand is slow, cloud screen-sharing assistants send your whole screen away, and Windows' built-in screen capture and the paid capture suites weren't built for assistants at all. Snipwell fills that gap: your assistant can ask for a screenshot of a window, an area or a display, read its text with on-device OCR and mark it up, while you approve every capture, see when an assistant is connected, and keep a log of every request. And it's still a complete capture app for you: annotation, scrolling capture, screen recording and a searchable library, free, fully offline, with no telemetry.
 
 - **Made for AI assistants.** Works with Claude Desktop, Cursor, VS Code (Copilot) and Claude Code through the open Model Context Protocol (MCP).
 - **Consent-based.** Off until you turn it on, a prompt before every capture, a visible "connected" icon, and a local activity log.
@@ -119,7 +119,7 @@ This release keeps the original capture safe when you save a project, tightens a
 - **Private by design.** Help, the Store listing and the privacy policy share one plain statement: Snipwell captures, edits, records and reads text on this PC, with no account and no telemetry.
 - **Capture page & Mini window.** Region, Window, Full screen and Scrolling tiles sit above the main Capture button (which follows the tile and shows the shortcut). The tiles share one setting with the Mini window. After capture offers Open editor, Copy and Save to library. The Mini window shows Edit after capture, Copy, Include cursor and Delay with its value.
 - **Editor, Callouts & Accent.** Compact toolbar with Undo, Redo and Select pinned first, tooltips with shortcuts, file name and Saved/Unsaved status line, and Esc returning to Select. Callouts grow and wrap to keep text inside. Controls use the theme accent instead of Windows blue.
-- **Library, Print, PrtSc & Settings.** Library menu puts Folder, Open file location and Copy file path first and Move to Recycle Bin last, with 7-second undo on removal. Print removes the duplicate Orientation option and renames Size to Image scaling. Settings detects if Windows uses PrtSc for its snipping tool and guides you without changing Windows settings, uses plain shortcut wording ("Select a shortcut to change it.") with one Change button per row, and renames Skin to Theme.
+- **Library, Print, PrtSc & Settings.** Library menu puts Folder, Open file location and Copy file path first and Move to Recycle Bin last, with 7-second undo on removal. Print removes the duplicate Orientation option and renames Size to Image scaling. Settings detects if Windows uses PrtSc for its built-in screen capture and guides you without changing Windows settings, uses plain shortcut wording ("Select a shortcut to change it.") with one Change button per row, and renames Skin to Theme.
 
 
 ## What's new in 1.3.16
@@ -308,9 +308,9 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## Download
 
-**[Download Snipwell-Setup-1.3.18.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.18.exe)** (Windows x64, 38 MB, 40,164,301 bytes). The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions.
+**[Download Snipwell-Setup-1.3.18.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-Setup-1.3.18.exe)** (Windows x64, 38 MB, 40,164,301 bytes). The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions.
 
-[Download Snipwell-1.3.18-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.18-win-x64.zip) (Windows x64, 52 MB, 54,840,017 bytes).
+[Download Snipwell-1.3.18-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-1.3.18-win-x64.zip) (Windows x64, 52 MB, 54,840,017 bytes).
 
 All releases: https://github.com/KrishnaDistributedcomputing/snipwell/releases
 
@@ -320,27 +320,30 @@ The installer needs no administrator rights. It installs per user to `%LOCALAPPD
 
 | | |
 |---|---|
-| ![Capture page](docs/images/01-capture-page.png) | ![Editor](docs/images/02-editor.png) |
-| **Capture page**: your live hotkey, capture mode, options and the Capture button. | **Editor**: a capture opens here, with the toolbar and tool options. |
-| ![Editor annotations](docs/images/03-editor-annotations.png) | ![Editor more menu](docs/images/04-editor-more-menu.png) |
-| **Annotations**: arrow, rectangle and highlight on a capture. | **More menu**: Crop, Select, Text, Callout, Tag, Undo and more. |
-| ![Settings](docs/images/05-settings.png) | ![About and Help](docs/images/06-about-help.png) |
-| **Settings**: skin, font, text size, shortcuts. | **About & Help**: searchable help and the privacy summary. |
+| ![Capture page](docs/images/snipwell-1.3.18-capture-page.png) | ![Editor](docs/images/snipwell-1.3.18-editor-wide.png) |
+| **Capture page**: Image and Video, the capture tiles and the main Capture button. | **Editor**: tools grouped into Edit, Annotate, View and File. |
+| ![Blur at 60%](docs/images/snipwell-1.3.18-blur-60.png) | ![Zoom and Delete region](docs/images/snipwell-1.3.18-zoom-delete.png) |
+| **Blur**: the caution bar offers Use solid fill. Delete region is on the right. | **Zoom**: one zoom percentage between the zoom buttons. |
+| ![Clipboard settings](docs/images/snipwell-1.3.18-clipboard-settings.png) | ![File location menu](docs/images/snipwell-1.3.18-file-location.png) |
+| **Settings**: start in the Mini window and keep captures in clipboard history. | **Library**: right-click to find a file or copy its path. |
 
-The Connect screenshot is from Snipwell 1.2.0. The Capture, Settings, About & Help and other AI assistant screenshots are from Snipwell 1.1.0 (the Recent captures thumbnails are pixelated for privacy). The three editor screenshots are from version 1.0.0, when the app was called Krishna Capture, and still show the old name and icon. The sample "Quarterly Overview" window in the editor shots is a made-up demo window, not real data.
+The screenshots above are from Snipwell 1.3.18 and use sample images. The AI assistant screenshots below are from earlier versions: the Connect screenshot is from Snipwell 1.2.0, and the other AI assistant screenshots are from Snipwell 1.1.0 (the Recent captures thumbnails are pixelated for privacy).
 
 ## What it does
 
 - **Capture** a region, a window or the full screen. Optional delay, cursor, scrolling capture and "repeat last".
-- **Edit** with arrows, lines, shapes, numbered steps, highlighter, pen, text, callouts, tags, crop, and **Blur and Pixelate** to hide private details. Press **B** for Blur, choose a strength from 0% to 100%, and pick Smooth blur, Pixelate (mosaic) or Frosted.
+- **Edit** with arrows, lines, shapes, numbered steps, highlighter, pen, text, callouts, tags and crop, in a colour-grouped toolbar. Press **B** for **Blur**, choose a strength from 0% to 100%, and pick Smooth blur, Pixelate (mosaic) or Frosted. For private details, use **100%** for a solid fill.
 - **Record** the screen as an H.264 MP4.
 - **Copy Text (OCR)** from anywhere on screen, using Windows OCR on your PC.
+- **Print** captures with their annotations (**Ctrl+P**), and **save projects** as separate `.kcap` files without changing the original capture.
 - **Mini window**: a small, light, always-on-top panel for capturing without the main window. It hides while the screen is captured.
 - **UI Spec Sheet**: turn a capture into a design spec with colours, contrast checks, text sizes and layout, saved as Markdown, design tokens (JSON), Figma tokens or an AI handoff prompt. Made on your PC.
 - **Modern light look** for the main window and the mini window.
 - **Library** of all your captures with search and tags.
+- **File location**: right-click a capture or recording to open its folder or copy its path.
+- **Clipboard privacy**: copies are marked so Windows won't sync them to other devices, and you can exclude them from clipboard history.
 - **AI assistant connector**: assistants can capture, read and annotate your screen with your permission (see below).
-- Optional offline **voice commands**, nine skins, and adjustable text size.
+- Optional offline **voice commands**, nine themes, and adjustable text size.
 
 ## Use with AI assistants
 
@@ -524,6 +527,8 @@ This installer is not yet code-signed. Windows SmartScreen may show "Windows pro
 ## Privacy
 
 Snipwell is offline. It has no telemetry, no account and no network connections. The only link to the internet is the LinkedIn link on the About page, which opens in your browser only when you click it. See [PRIVACY.md](PRIVACY.md).
+
+**Clipboard.** Every image, text and colour copy from Snipwell is marked with Windows clipboard flags (`CanUploadToCloudClipboard` = 0) so Windows won't sync it to your other devices. **Settings > Keep captures in clipboard history** is on by default, so you can paste earlier copies with **Win+V** on this PC. Turn it off to exclude new copies from clipboard history as well, using `CanIncludeInClipboardHistory` = 0 and `ExcludeClipboardContentFromMonitorProcessing`.
 
 ## Connect
 

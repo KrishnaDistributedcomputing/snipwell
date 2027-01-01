@@ -337,6 +337,8 @@ flowchart TD
 
 - **Do:** before you paste a capture into a ticket, a chat or a public issue, ask the assistant to redact it, then look at the result yourself.
 - **Why:** screenshots often hold emails, account names, card numbers, keys and URLs. Snipwell's `edit_capture` tool finds text with on-device OCR and covers it with a solid block. It always makes a new file and leaves the original alone. Redaction depends on OCR, so check the result, and for secrets prefer solid redaction over blur.
+- **In the Editor:** select the blurred area and click **Use solid fill** (100%). Blur below 100% can leave text readable. Share an exported image, not a `.kcap` project, because the project keeps the original image.
+- **Clipboard:** turn off **Settings > Keep captures in clipboard history** if you copy sensitive captures. Snipwell marks all its copies so Windows won't sync them to other devices.
 
 Sample prompt:
 

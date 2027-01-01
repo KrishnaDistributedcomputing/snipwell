@@ -190,6 +190,8 @@ flowchart LR
 
 Limits: 1 to 100 operations per call, 2000 points per freehand stroke, 500 characters per text, and results up to 16384 pixels on the longest side and about 16.7 million pixels in total (64 MB of image data). After a crop, resize, rotate or border, later operations use the new size. Text is drawn with a built-in 5x7 pixel font, so it is plain and blocky (see [Known gaps](#known-gaps)).
 
+**Editor in 1.3.18.** The Editor toolbar groups tools into Edit, Annotate, View and File, with one zoom readout. **Save project** writes a separate `.kcap` file beside the original capture and never overwrites the original. A project keeps the original image; Copy, Save copy and Print flatten the marks into the output.
+
 ## 6. Library, ownership and the Recycle Bin (new in 1.3)
 
 Every file an assistant makes carries the auto tag `ai-assistant`, written by Snipwell. A tool argument can never add or remove it. That tag decides what the assistant may do later.
@@ -216,7 +218,7 @@ flowchart TD
 ```
 
 - Deletes go to the **Windows Recycle Bin** (through the shell's "allow undo" delete). There is no permanent delete tool. The capture's sidecar file (`.kcap.json`) goes with it.
-- Renames and tag changes also move or update the sidecar and the Library index entry.
+- Renames and tag changes also move or update the sidecar and the Library index entry. Library rename refuses reserved Windows names: CON, PRN, AUX, NUL, COM1–COM9 and LPT1–LPT9. Choose another name. Library writes stay inside the Library folder, even through folder links.
 - New files get unique names: " (2)", " (3)" and so on are added instead of overwriting.
 
 ## 7. Opening a capture in the app (new in 1.3)
@@ -242,6 +244,8 @@ sequenceDiagram
 ```
 
 The app only opens files with the extensions `png`, `jpg`, `jpeg`, `bmp` or `gif`, and only if the file exists.
+
+**From 1.3.18**, an open request opens only an image inside the captures folder, and requests older than 60 seconds are ignored. Images above 64 megapixels are not decoded. Helper programs (FFmpeg, Notepad and File Explorer) start by their full paths.
 
 ## 8. Connecting an assistant (1.2)
 

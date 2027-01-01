@@ -1,6 +1,6 @@
 # Ask Copilot to find tagged screenshots
 
-Part of Snipwell for VS Code 0.2.3, which works with the Snipwell Windows app 1.3.12.
+Part of Snipwell for VS Code 0.2.3, which works with the Snipwell Windows app 1.3 or newer (current release 1.3.18).
 
 1. Open Copilot Chat in **Agent** mode.
 2. Make sure the **Find Snipwell spec images** tool (`#specImages`) is enabled in the tools list.

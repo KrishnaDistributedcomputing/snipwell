@@ -2,7 +2,7 @@
 
 ## 0.2.3
 
-Works with the Snipwell Windows app 1.3 or newer. The current app release is Snipwell 1.3.12.
+Works with the Snipwell Windows app 1.3 or newer. The current app release is Snipwell 1.3.18.
 
 - New icon: the Snipwell capture frame with a sparkle, four small assistant heads, scissors and a dashed cut line. The icon is now 256 x 256 with transparent corners and stays readable at small sizes.
 - New title: "Snipwell: Snip & Share Screenshots with AI Agents". The extension ID is unchanged.
