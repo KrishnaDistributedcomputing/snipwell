@@ -109,9 +109,9 @@ The Editor opens your capture fitted to the window and centred. It refits when y
 
 - **Arrow, Line, Rectangle, Ellipse, Pen, Highlight**: drag on the image.
 - **Step**: click the image to place the next numbered stamp (1, 2, 3...).
-- **Text and Tag**: click the image to place them, then type (see [Add text](#how-do-i-add-text)).
+- **Text and Tag**: click the image to place them, then type (see [Add text](#add-text)).
 - **Callout**: a note box with a pointer.
-- **Blur and Pixelate** (Blur: **B**): drag a box over what to hide (see [Hide private details](#how-do-i-hide-private-details-with-blur-or-pixelate)).
+- **Blur and Pixelate** (Blur: **B**): drag a box over what to hide (see [Hide private details](#hide-private-details-blur-and-pixelate)).
 - **Crop**: drag the area to keep.
 - **Select**: click an item to move it, change it or delete it.
 
@@ -140,6 +140,7 @@ The active tool has a stronger shade and an underline. Hover over a button to se
 
 **Undo and redo.** Ctrl+Z and Ctrl+Y (or Ctrl+Shift+Z), or the Undo and Redo buttons. **Colour** is a simple dropdown of preset colours. **Move boxes** by dragging their edge; a move can be undone too. **Flatten** (Ctrl+Alt+F) merges the annotations into the image.
 
+<a id="how-do-i-hide-private-details-with-blur-or-pixelate"></a>
 <a id="hide-private-details-blur-and-pixelate"></a>
 
 ### How do I hide private details with Blur or Pixelate?
@@ -169,6 +170,7 @@ Blur below 100% can leave text readable, in every style. Whenever the Blur tool 
 
 Rounded corners leave the area outside the rounded shape unchanged. Draw the box a little larger than the text, and open the saved copy once to check that nothing readable is left. The original capture file is never changed, so keep it private or delete it.
 
+<a id="how-do-i-add-text"></a>
 <a id="add-text"></a>
 
 ### How do I add text?

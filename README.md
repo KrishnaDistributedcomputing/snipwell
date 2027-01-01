@@ -20,6 +20,8 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 | AI assistants | Optional local MCP connector over stdio; off by default, and you approve every capture |
 | Downloads | Windows installer and portable zip on GitHub, plus the Store listing linked under Download & set up; the VS Code extension is a preview |
 
+<a id="download"></a>
+
 ## Download & set up
 
 | Get | Download |
@@ -29,6 +31,8 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 | **Snipwell for VS Code (preview)** | [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.12/snipwell-0.2.3.vsix) |
 
 The Windows installer and portable zip are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest), and Snipwell is also in the [Microsoft Store](https://apps.microsoft.com/detail/9NCD0FTCD9GN). The VS Code extension 0.2.3 is attached to the [1.3.12 release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.3.12). Microsoft Store updates roll out gradually; the GitHub release page always has the latest installer. The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
+
+The installer is 38 MB (40,164,301 bytes) and the portable zip is 52 MB (54,840,017 bytes). Earlier versions are on the [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases). The installer installs per user to `%LOCALAPPDATA%\Programs\Snipwell`, adds a Start menu shortcut and an uninstaller, and includes the .NET and Windows App SDK runtimes, so nothing else needs to be installed.
 
 **Guides:** [Help guide for the VS Code extension](vscode/media/help/help.md) · [Extension README](vscode/README.md) · [New developer guide](docs/NEW-DEVELOPER-GUIDE.md) · [VS Code and Visual Studio security](docs/VSCODE-SECURITY.md) · [Security best practices](docs/SECURITY-BEST-PRACTICES.md) · [Publishing the VS Code extension](docs/PUBLISHING-VSCODE.md) · [Install the VS Code extension: picture guide](docs/INSTALL-VSCODE-EXTENSION.md) · [User guide](docs/GUIDE.md)
 
@@ -95,21 +99,11 @@ Snipwell has no telemetry and sends nothing from your PC, so GitHub Issues is ho
 
 Details are in [docs/FEEDBACK.md](docs/FEEDBACK.md).
 
+<a id="whats-new-in-1318"></a>
+
 ## Release notes
 
 The current published release is Snipwell 1.3.18. It keeps the original capture when you save a project, adds safer file handling and groups the Editor toolbar by colour. See the [changelog](CHANGELOG.md) for the full history.
-
-<a id="whats-new-in-1318"></a>
-
-## Download
-
-**[Download Snipwell-Setup-1.3.18.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-Setup-1.3.18.exe)** (Windows x64, 38 MB, 40,164,301 bytes). The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions.
-
-[Download Snipwell-1.3.18-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-1.3.18-win-x64.zip) (Windows x64, 52 MB, 54,840,017 bytes).
-
-All releases: https://github.com/KrishnaDistributedcomputing/snipwell/releases
-
-The installer needs no administrator rights. It installs per user to `%LOCALAPPDATA%\Programs\Snipwell`, adds a Start menu shortcut and an uninstaller, and includes the .NET and Windows App SDK runtimes, so nothing else needs to be installed.
 
 ## What it looks like
 
@@ -122,7 +116,7 @@ The installer needs no administrator rights. It installs per user to `%LOCALAPPD
 | ![Clipboard settings](docs/images/snipwell-1.3.18-clipboard-settings.png) | ![File location menu](docs/images/snipwell-1.3.18-file-location.png) |
 | **Settings**: start in the Mini window and keep captures in clipboard history. | **Library**: right-click to find a file or copy its path. |
 
-The screenshots above are from Snipwell 1.3.18 and use sample images. The AI assistant screenshots below are from earlier versions: the Connect screenshot is from Snipwell 1.2.0, and the other AI assistant screenshots are from Snipwell 1.1.0 (the Recent captures thumbnails are pixelated for privacy).
+*Note: These screenshots show sample images in Snipwell 1.3.18; the AI assistant screenshots below are from 1.1.0–1.2.0, with thumbnails pixelated for privacy.*
 
 ## What it does
 

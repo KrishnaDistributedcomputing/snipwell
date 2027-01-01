@@ -15,7 +15,7 @@ Short answers about Snipwell and its AI assistant connector. They describe Snipw
 
 ### What is Snipwell?
 
-A screen capture and screen recording app for Windows 10 and 11 by Krishna Venkataraman. You can capture a region, window or full screen, mark it up in the editor, run on-device OCR and record the screen. Its key feature is a **local connector for AI assistants**, so that tools such as Claude Desktop, Cursor, VS Code and Claude Code can see your screen, with your permission. The tagline: *The screenshot tool your AI assistant can safely use.*
+Snipwell is a free, offline screen capture and screen recording app for Windows 10 and 11 by Krishna Venkataraman. You can capture a region, window or full screen, mark it up in the editor, run on-device OCR and record the screen. Its key feature is a **local connector for AI assistants**, so that tools such as Claude Desktop, Cursor, VS Code and Claude Code can see your screen, with your permission. The tagline: *The screenshot tool your AI assistant can safely use.*
 
 ### What is MCP?
 
