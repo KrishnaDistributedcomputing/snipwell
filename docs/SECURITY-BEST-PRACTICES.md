@@ -7,7 +7,7 @@ It builds on two other documents and does not replace them:
 - [VS Code and Visual Studio security](VSCODE-SECURITY.md): Workspace Trust, MCP trust, tool approvals and MCP policies in the editors.
 - [Snipwell security](SECURITY.md): the threat model, consent design, sandbox, rate limits and audit log.
 
-If anything here seems to differ from those two, they are the reference. The Snipwell policy names, switches and file names below come from the Snipwell 1.3.17 documentation and code. The VS Code setting names were checked against the VS Code documentation and policy list (VS Code 1.150 was used for testing). Where a name or format could not be verified, this guide says so (see [Things not verified](#things-not-verified)).
+If anything here seems to differ from those two, they are the reference. The Snipwell policy names, switches and file names below come from the Snipwell 1.3.18 documentation and code. The VS Code setting names were checked against the VS Code documentation and policy list (VS Code 1.150 was used for testing). Where a name or format could not be verified, this guide says so (see [Things not verified](#things-not-verified)).
 
 ## Contents
 
@@ -481,15 +481,15 @@ With the Store version, the connector sees the packaged view of the same locatio
 
 ```powershell
 cd $HOME\Downloads
-Get-FileHash .\Snipwell-Setup-1.3.17.exe -Algorithm SHA256
+Get-FileHash .\Snipwell-Setup-1.3.18.exe -Algorithm SHA256
 
 # Compare with the published .sha256 file (format: <hash>  <file name>)
-$expected = (Get-Content .\Snipwell-Setup-1.3.17.exe.sha256).Split(' ')[0]
-$actual   = (Get-FileHash .\Snipwell-Setup-1.3.17.exe -Algorithm SHA256).Hash
+$expected = (Get-Content .\Snipwell-Setup-1.3.18.exe.sha256).Split(' ')[0]
+$actual   = (Get-FileHash .\Snipwell-Setup-1.3.18.exe -Algorithm SHA256).Hash
 if ($actual -eq $expected) { 'MATCH: safe to run' } else { 'MISMATCH: do not run this file' }
 ```
 
-The published SHA-256 for 1.3.17 is `b116ba009690bfe1c11d3a49d18e7d748028db4b97dba6f11edd4ba80a88c3d1`, also on the release page. Do the same for the VS Code extension package if you install it from a file (`Get-FileHash .\snipwell-<version>.vsix -Algorithm SHA256` against the value in the release notes), or install it from the Marketplace (see the [picture guide to installing the VS Code extension](INSTALL-VSCODE-EXTENSION.md)). If Windows SmartScreen warns about the installer and the checksum matched, choose **More info**, then **Run anyway**. On a managed PC, ask IT instead of turning security features off.
+The published SHA-256 for 1.3.18 is `69b59727f956a0b7ac092cccb1114315360bb8759909e039fe6b2f00b8e17c66`, also on the release page. Do the same for the VS Code extension package if you install it from a file (`Get-FileHash .\snipwell-<version>.vsix -Algorithm SHA256` against the value in the release notes), or install it from the Marketplace (see the [picture guide to installing the VS Code extension](INSTALL-VSCODE-EXTENSION.md)). If Windows SmartScreen warns about the installer and the checksum matched, choose **More info**, then **Run anyway**. On a managed PC, ask IT instead of turning security features off.
 
 ### Step 18. If something looks wrong
 

@@ -10,8 +10,8 @@ Snipwell is also a complete screen capture and screen recording app for Windows 
 
 | Get | Download |
 | --- | --- |
-| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.17.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.17.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.17.exe.sha256) |
-| **Snipwell for Windows 10/11 (portable zip)** | [Snipwell-1.3.17-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.17-win-x64.zip) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.17-win-x64.zip.sha256) |
+| **Snipwell for Windows 10/11 (installer)** | [Snipwell-Setup-1.3.18.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.18.exe) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.18.exe.sha256) |
+| **Snipwell for Windows 10/11 (portable zip)** | [Snipwell-1.3.18-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.18-win-x64.zip) · [checksum](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.18-win-x64.zip.sha256) |
 | **Snipwell for VS Code (preview)** | [snipwell-0.2.3.vsix](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/snipwell-0.2.3.vsix) |
 
 All downloads are on the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest). The installer needs no administrator rights. It isn't code-signed yet, so Windows SmartScreen may warn you; check the SHA-256 in [Verify the download](#verify-the-download) first.
@@ -88,6 +88,26 @@ Snipwell has no telemetry and sends nothing from your PC, so GitHub Issues is ho
 - Security problems: do not use a public issue. See [docs/SECURITY.md](docs/SECURITY.md).
 
 Details are in [docs/FEEDBACK.md](docs/FEEDBACK.md).
+
+## What's new in 1.3.18
+
+### Highlights: Original captures kept, safer file handling and a grouped Editor toolbar
+
+This release keeps the original capture safe when you save a project, tightens a few file and launch checks, and gives the Editor toolbar grouped tools.
+
+- **Save project keeps the original.** Saving a project no longer writes over the capture's PNG. The original file stays as it was, and the project is written beside it as a .kcap file.
+- **Safer file handling.** ffmpeg, Notepad and Explorer are started by their full path. Images are decoded only up to a size limit. An "open in Snipwell" request from an assistant opens only an image inside the captures folder, and old requests are ignored. Library rename refuses reserved Windows names such as CON, PRN, AUX, NUL, COM1-9 and LPT1-9. Saving into the library stays inside the library folder, even through links.
+- **Editor toolbar.** Tools are grouped on soft coloured pills: Edit, Annotate, View and File. Buttons are 36x36. Blur shows an icon and the word "Blur". The active tool has a stronger shade and a 2px underline. Tooltips read "Name (Shortcut)" and open under their button. Undo, Redo and Select stay visible when the window is narrow; other tools move into the "..." menu. Copy stays the only solid teal button.
+- **Blur options and zoom.** At 100% strength, Style and Rounded are disabled and the label reads "Solid fill, square corners". "Delete region" is at the far right in red. One zoom readout sits between - and +; click the percentage to return to 100%.
+- **Assistants and the Library.** Assistants still open saved Library captures without asking first, as before.
+
+
+![Snipwell 1.3.18 Editor toolbar with grouped tools, Blur and Copy](docs/images/snipwell-1.3.18-editor-wide.png)
+
+![Blur options at 100%: Style and Rounded disabled, solid fill with square corners](docs/images/snipwell-1.3.18-blur-100.png)
+
+![Snipwell 1.3.18 Editor in a narrow window, with Undo, Redo and Select still visible](docs/images/snipwell-1.3.18-editor-narrow.png)
+
 
 ## What's new in 1.3.17
 
@@ -288,7 +308,9 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## Download
 
-**[Download Snipwell-Setup-1.3.17.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.17.exe)** (Windows x64, 38 MB, 40,111,614 bytes). The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions.
+**[Download Snipwell-Setup-1.3.18.exe](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.18.exe)** (Windows x64, 38 MB, 40,164,301 bytes). The [releases page](https://github.com/KrishnaDistributedcomputing/snipwell/releases) keeps the notes for earlier versions.
+
+[Download Snipwell-1.3.18-win-x64.zip](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-1.3.18-win-x64.zip) (Windows x64, 52 MB, 54,840,017 bytes).
 
 All releases: https://github.com/KrishnaDistributedcomputing/snipwell/releases
 
@@ -470,16 +492,30 @@ Organisations can block the feature with the Group Policy value `DisableAiAssist
 In PowerShell, in the folder where you saved the file:
 
 ```powershell
-Get-FileHash .\Snipwell-Setup-1.3.17.exe -Algorithm SHA256
+Get-FileHash .\Snipwell-Setup-1.3.18.exe -Algorithm SHA256
 ```
 
 The hash should be:
 
 ```
-b116ba009690bfe1c11d3a49d18e7d748028db4b97dba6f11edd4ba80a88c3d1
+69b59727f956a0b7ac092cccb1114315360bb8759909e039fe6b2f00b8e17c66
 ```
 
-The same checksum is published as `Snipwell-Setup-1.3.17.exe.sha256` on the release page.
+The same checksum is published as `Snipwell-Setup-1.3.18.exe.sha256` on the release page.
+
+For the portable zip (52 MB, 54,840,017 bytes):
+
+```powershell
+Get-FileHash .\Snipwell-1.3.18-win-x64.zip -Algorithm SHA256
+```
+
+The hash should be:
+
+```
+5e5634c6467fb70b21c12c4ac9abf52b0104fab7125dfcc8f209f1e66c860ca5
+```
+
+The checksums are published with the release: [Snipwell-Setup-1.3.18.exe.sha256](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-Setup-1.3.18.exe.sha256) and [Snipwell-1.3.18-win-x64.zip.sha256](https://github.com/KrishnaDistributedcomputing/snipwell/releases/download/v1.3.18/Snipwell-1.3.18-win-x64.zip.sha256).
 
 ## A note about SmartScreen
 

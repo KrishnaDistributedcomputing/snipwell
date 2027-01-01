@@ -11,6 +11,19 @@ AI assistants are great at explaining errors, reviewing designs and walking you 
 - **Captures stay on your PC**, in folders you control.
 - **A SHA-256 checksum is published for every release**, so you can check your download.
 
+## What's new in 1.3.18
+
+### Highlights: Original captures kept, safer file handling and a grouped Editor toolbar
+
+This release keeps the original capture safe when you save a project, tightens a few file and launch checks, and gives the Editor toolbar grouped tools.
+
+- **Save project keeps the original.** Saving a project no longer writes over the capture's PNG. The original file stays as it was, and the project is written beside it as a .kcap file.
+- **Safer file handling.** ffmpeg, Notepad and Explorer are started by their full path. Images are decoded only up to a size limit. An "open in Snipwell" request from an assistant opens only an image inside the captures folder, and old requests are ignored. Library rename refuses reserved Windows names such as CON, PRN, AUX, NUL, COM1-9 and LPT1-9. Saving into the library stays inside the library folder, even through links.
+- **Editor toolbar.** Tools are grouped on soft coloured pills: Edit, Annotate, View and File. Buttons are 36x36. Blur shows an icon and the word "Blur". The active tool has a stronger shade and a 2px underline. Tooltips read "Name (Shortcut)" and open under their button. Undo, Redo and Select stay visible when the window is narrow; other tools move into the "..." menu. Copy stays the only solid teal button.
+- **Blur options and zoom.** At 100% strength, Style and Rounded are disabled and the label reads "Solid fill, square corners". "Delete region" is at the far right in red. One zoom readout sits between - and +; click the percentage to return to 100%.
+- **Assistants and the Library.** Assistants still open saved Library captures without asking first, as before.
+
+
 ## What's new in 1.3.17
 
 ### Highlights: Privacy, honest blur and a cleaner layout
@@ -227,14 +240,14 @@ In the Microsoft Store (packaged) version, turning on "Start with Windows" could
 
 ## 1. Install and verify
 
-1. Download `Snipwell-Setup-1.3.17.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.17.exe).
+1. Download `Snipwell-Setup-1.3.18.exe` from the [latest release](https://github.com/KrishnaDistributedcomputing/snipwell/releases/latest/download/Snipwell-Setup-1.3.18.exe).
 2. **Verify it (recommended).** In PowerShell, in the folder you saved it to, run:
 
    ```powershell
-   Get-FileHash .\Snipwell-Setup-1.3.17.exe -Algorithm SHA256
+   Get-FileHash .\Snipwell-Setup-1.3.18.exe -Algorithm SHA256
    ```
 
-   The result must be `b116ba009690bfe1c11d3a49d18e7d748028db4b97dba6f11edd4ba80a88c3d1`. If it is different, do not run the file.
+   The result must be `69b59727f956a0b7ac092cccb1114315360bb8759909e039fe6b2f00b8e17c66`. If it is different, do not run the file.
 3. Double-click the installer. The installer is not code-signed yet, so Windows SmartScreen may show **Windows protected your PC**. If the checksum matched, click **More info**, then **Run anyway**.
 4. Follow the installer. It does not need administrator rights and installs to `%LOCALAPPDATA%\Programs\Snipwell`. It adds a Start menu shortcut, and offers an optional desktop shortcut.
 5. Leave **Launch Snipwell** ticked on the last page, or start it from the Start menu.
@@ -452,7 +465,7 @@ Snipwell is the new name of Krishna Capture (version 1.0.0). To upgrade:
 2. Start Snipwell. On first run it copies your settings from `%APPDATA%\Krishna Capture`, your logs and history from `%LOCALAPPDATA%\Krishna Capture`, and your captures from `Pictures\Krishna Capture` into new `Snipwell` folders.
 3. Nothing is deleted. The old folders stay where they are. Once you have checked that your captures are in `Pictures\Snipwell`, you can delete the old folder yourself.
 
-If you chose your own capture folder in Settings, Snipwell keeps using it. The [1.0.0 release notes](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) stay on the releases page, but the old 1.0.0 installer is no longer offered; use the current 1.3.17 installer.
+If you chose your own capture folder in Settings, Snipwell keeps using it. The [1.0.0 release notes](https://github.com/KrishnaDistributedcomputing/snipwell/releases/tag/v1.0.0) stay on the releases page, but the old 1.0.0 installer is no longer offered; use the current 1.3.18 installer.
 
 ## 16. Hands-on practice (10 minutes)
 

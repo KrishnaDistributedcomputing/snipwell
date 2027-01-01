@@ -13,6 +13,7 @@ flowchart LR
     H --> I["1.3.15<br/>31 Dec<br/>File location<br/>menu"]
     I --> J["1.3.16<br/>31 Dec<br/>Blur strength<br/>and styles"]
     J --> K["1.3.17<br/>31 Dec<br/>Privacy, blur<br/>and UI polish"]
+    K --> L["1.3.18<br/>31 Dec<br/>Safer saving<br/>and Editor toolbar"]
     F -.-> E["1.4 planned<br/>Recording and<br/>scroll capture"]
     class A,B,C safe
     class D core
@@ -22,6 +23,7 @@ flowchart LR
     class I core
     class J core
     class K core
+    class L core
     class E ext
     classDef core fill:#E8F1FF,stroke:#2F6FDB,stroke-width:1.5px,color:#0B1F44
     classDef safe fill:#E6F6EC,stroke:#2E8B57,stroke-width:1.5px,color:#0B3D20
@@ -29,6 +31,18 @@ flowchart LR
     classDef bad fill:#FDE8E8,stroke:#C73B3B,stroke-width:1.5px,color:#4A0F0F
     classDef ext fill:#F1F1F4,stroke:#6B6B7B,stroke-width:1.5px,color:#222233
 ```
+
+## 1.3.18 (December 31, 2026)
+
+This release keeps the original capture safe when you save a project, tightens a few file and launch checks, and gives the Editor toolbar grouped tools.
+
+### Changes
+
+- **Save project keeps the original.** Saving a project no longer writes over the capture's PNG. The original file stays as it was, and the project is written beside it as a .kcap file.
+- **Safer file handling.** ffmpeg, Notepad and Explorer are started by their full path. Images are decoded only up to a size limit. An "open in Snipwell" request from an assistant opens only an image inside the captures folder, and old requests are ignored. Library rename refuses reserved Windows names such as CON, PRN, AUX, NUL, COM1-9 and LPT1-9. Saving into the library stays inside the library folder, even through links.
+- **Editor toolbar.** Tools are grouped on soft coloured pills: Edit, Annotate, View and File. Buttons are 36x36. Blur shows an icon and the word "Blur". The active tool has a stronger shade and a 2px underline. Tooltips read "Name (Shortcut)" and open under their button. Undo, Redo and Select stay visible when the window is narrow; other tools move into the "..." menu. Copy stays the only solid teal button.
+- **Blur options and zoom.** At 100% strength, Style and Rounded are disabled and the label reads "Solid fill, square corners". "Delete region" is at the far right in red. One zoom readout sits between - and +; click the percentage to return to 100%.
+- **Assistants and the Library.** Assistants still open saved Library captures without asking first, as before.
 
 ## 1.3.17 (December 31, 2026)
 
